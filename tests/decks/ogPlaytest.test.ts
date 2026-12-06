@@ -40,7 +40,10 @@ describe('G-BT01 playtest decks', () => {
       'Oracle Think Tank',
       'Nova Grappler',
     ]);
-    const gc = ouApproved().filter((id) => registry.get(id).clan === 'Gear Chronicle');
+    // the G-BT01 pool these decks come from (v1.2 approved more Gear Chronicle from other sets)
+    const gc = ouApproved().filter(
+      (id) => id.startsWith('G-BT01-') && registry.get(id).clan === 'Gear Chronicle',
+    );
     expect(gc).toHaveLength(7);
     expect(gc.length * 4).toBeLessThan(50);
   });

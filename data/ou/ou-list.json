@@ -1,20 +1,20 @@
 {
   "name": "OU Compatibility List",
-  "version": "1.1",
-  "date": "2026-11-13",
+  "version": "1.3",
+  "date": "2026-11-30",
   "about": "G era cards usable in Original Era — Expanded (docs/design/SIX_WORKSTREAMS_AUDIT.md). Only status \"approved\" makes a card legal there (\"held\" cards only in a comparison test); \"proposed\" cards wait for the owner's review. Card records are not copied or moved: an entry only names a card id.",
   "cards": [
     {
       "id": "G-BT04-020",
-      "status": "proposed",
+      "status": "approved",
       "since": "1.0",
-      "notes": "Maiden of Rambling Rose: named in the brief as an example to investigate; not approved yet."
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, \"Included - Recommended\", Recommendation = Yes (was proposed). Provisional playtest pool, not a balance verdict."
     },
     {
       "id": "G-BT03-001",
-      "status": "proposed",
+      "status": "approved",
       "since": "1.0",
-      "notes": "Phantom Blaster Dragon (G-BT03): named in the brief as an example to investigate; not approved yet."
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, \"Included - Recommended\", Recommendation = Yes (was proposed). Provisional playtest pool, not a balance verdict."
     },
     {
       "id": "G-BT10-022",
@@ -278,43 +278,2245 @@
       "id": "G-BT01-011",
       "status": "held",
       "since": "1.1",
-      "notes": "Holy Knight Guardian: held out of the first G-BT01 playtest pool (workbook Recommend to include = No); kept for a later comparison test."
+      "notes": "Holy Knight Guardian: held out of the first G-BT01 playtest pool (workbook Recommend to include = No); kept for a later comparison test. Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner."
     },
     {
       "id": "G-BT01-013",
       "status": "held",
       "since": "1.1",
-      "notes": "Arbitrator, Ame-no-Sagiri: held out of the first G-BT01 playtest pool (workbook Recommend to include = No); kept for a later comparison test."
+      "notes": "Arbitrator, Ame-no-Sagiri: held out of the first G-BT01 playtest pool (workbook Recommend to include = No); kept for a later comparison test. Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner."
     },
     {
       "id": "G-BT01-016",
       "status": "held",
       "since": "1.1",
-      "notes": "Protect Orb Dragon: held out of the first G-BT01 playtest pool (workbook Recommend to include = No); kept for a later comparison test."
+      "notes": "Protect Orb Dragon: held out of the first G-BT01 playtest pool (workbook Recommend to include = No); kept for a later comparison test. Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner."
     },
     {
       "id": "G-BT01-018",
       "status": "held",
       "since": "1.1",
-      "notes": "Lady Cyclone: held out of the first G-BT01 playtest pool (workbook Recommend to include = No); kept for a later comparison test."
+      "notes": "Lady Cyclone: held out of the first G-BT01 playtest pool (workbook Recommend to include = No); kept for a later comparison test. Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner."
     },
     {
       "id": "G-BT01-021",
       "status": "held",
       "since": "1.1",
-      "notes": "Steam Maiden, Arlim: held out of the first G-BT01 playtest pool (workbook Recommend to include = No); kept for a later comparison test."
-    },
-    {
-      "id": "G-BT01-031",
-      "status": "held",
-      "since": "1.1",
-      "notes": "Energy Flame, Aethonic: held out of the first G-BT01 playtest pool (workbook Recommend to include = No); kept for a later comparison test."
+      "notes": "Steam Maiden, Arlim: held out of the first G-BT01 playtest pool (workbook Recommend to include = No); kept for a later comparison test. Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner."
     },
     {
       "id": "G-BT01-074",
       "status": "held",
       "since": "1.1",
-      "notes": "Perdition Dancer, Anna: held out of the first G-BT01 playtest pool (workbook Recommend to include = No); kept for a later comparison test."
+      "notes": "Perdition Dancer, Anna: held out of the first G-BT01 playtest pool (workbook Recommend to include = No); kept for a later comparison test. Claude review 2026-11-30: Needs Further Review - Soul Blast 1 (cheaper than the Soul Blast 2 precedents), and it needs a Perdition vanguard: the only Perdition card in the pool is Perdition Berserker, Preta (grade 2), so it would rarely work. Revisit if a Perdition grade 3 is approved. Final decision: owner."
+    },
+    {
+      "id": "G-BT02-012",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Legion Unit for Dragonic Vermillion Kaiser Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-017",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Aqua Force Legion Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-022",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-026",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Gear Chronicle Legion Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-027",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Gear Chronicle Legion Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-028",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Gear Chronicle Quintet Wall Sentinel Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-030",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Gear Chronicle Legion Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-034",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Great Nature Legion Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-035",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Great Nature Legion Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-038",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-044",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Jewel Knight Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-045",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Jewel Knight Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-047",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-048",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: 10k Vanilla G2 Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-050",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Eradicator Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-051",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Eradicator Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-052",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-053",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: 8k Vanilla G1 Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-054",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Eradicator Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-056",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-057",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-058",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Heal Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-059",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Critical Trigger with Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-063",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: OG era Damage Unflipper Skill Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-065",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-068",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-071",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Maelstrom Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-074",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-075",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-079",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-080",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Critical Trigger with Maelstrom Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-082",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: 10k Vanilla G2 Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-083",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-085",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: 8k Vanilla G1 Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-086",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: LB enabler Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-089",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-090",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-091",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Heal Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-094",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-097",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: LB enabler Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-101",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT02), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-015",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Murakumo Legion Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-018",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Deletor Support Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-023",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-027",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-029",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Bluish Flame Support/ Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-034",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-040",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Dark Irregulars Legion Unit, but do note the legion mate is a PR card from MB yet to be added Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-042",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: It is also printed in PR/0072 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-046",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: 10k Vanilla G2 Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-047",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: 8k Vanilla G1 Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-048",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: LB Enabler Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-051",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: G1 Damage Adder Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-053",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Witch Support / Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-057",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: 10k Vanilla G2 Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-059",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-060",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: 8k Vanilla G1 Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-061",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-065",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-066",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-067",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Heal Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-072",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Seal Dragon Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-075",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Seal Dragon Support / Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-078",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: LB Enabler Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-084",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-085",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-086",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Support for Unit using \"Я\" Unit - Grandiose Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-088",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-089",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Deletor Support / Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-090",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: 10k Vanilla G2 Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-091",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Amon Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-093",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: 8k Vanilla G1 Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-094",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: LB Enabler Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-095",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-097",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-099",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Amon Support / Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-100",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-101",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT03-102",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT03), Recommendation = Yes. Owner remark: Heal Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-012",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Metatron Crossride Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-025",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Angel Feather Legion Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-026",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Angel Feather Legion Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-028",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Quintet Wall Sentinel Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-038",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Megacolony Legion Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-039",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Megacolony Legion Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-044",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Simple Skill effect that fit and benefit all clans in OG era Note that it is an Cray Elemental unit. Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-045",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Sanctaury Guard Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-049",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Jewel Knight Support / Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-052",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-053",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: 8K G1 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-054",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: LB enabler Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-058",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-059",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-060",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Heal Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-061",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Celestial Support / Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-064",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Witch Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-066",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Witch Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-070",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Witch Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-072",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: 8K G1 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-073",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: LB enabler Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-075",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Witch Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-078",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-079",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-080",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Heal Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-081",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Witch Support / Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-083",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-084",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-086",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-089",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-090",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: 8K G1 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-092",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: LB enabler Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-093",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-095",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-096",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-097",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Heal Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-098",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Machining Support / Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-102",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT04-104",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT04), Recommendation = Yes. Owner remark: Simple Skill effect that fit and benefit all clans in OG era Note that it is an Cray Elemental unit. Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-009",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Nightmare Doll Alice Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-013",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-019",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-025",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Tsukuyomi Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-026",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Battle Sister Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-027",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-028",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Narukami Break Ride Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-031",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-033",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Chao Break Dragon Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-039",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Quintet Wall Sentinel Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-044",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Simple Skill effect that fit and benefit all clans in OG era Note that it is an Cray Elemental unit. Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-046",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-047",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Tsukuyomi Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-048",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Magus Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-050",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Magus Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-053",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Magus Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-055",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-058",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-059",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Detonix Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-060",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Eradicator Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-062",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Eradicator Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-063",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Brawler Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-065",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Eradicator Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-067",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Brawler Support / Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-070",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Chao Break Dragon Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-075",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-076",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Star-vader Support / Critical Trigger with skill Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-080",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Luquier Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-081",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Nightmare Doll Alice Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-084",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: LB enabler Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-085",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Luquier Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-086",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Nightmare Doll Alice Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-089",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-096",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: The issue now is from the Card Set that I have check till now, Gear Chronicle doesn't have any unit that is included the Expanded Era that have the ability to b Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-099",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-102",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT05-104",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT05), Recommendation = Yes. Owner remark: Nullify Legion Attack Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-024",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-029",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Raizer Legion Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-030",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Raizer Legion Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-038",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-048",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-051",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Critical Trigger with a restanding Blaster Blade Rearguard skill. Is it too strong? Or should we try it out first? Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-053",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-056",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-057",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Revenger Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-059",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Revenger Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-060",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Blaster Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-061",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-062",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-063",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-064",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Heal Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-067",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Beast Deity Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-071",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Raizer Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-072",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Beast Deity Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-074",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Raizer Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-075",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-077",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Stand Trigger with Skill Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-081",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-082",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Critical Trigger with Skill Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-084",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Seven Seas Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-086",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Seven Seas Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-088",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Seven Seas Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-089",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Seven Seas Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-091",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Seven Seas Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-092",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-093",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-096",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-101",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Maiden of Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT06-102",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G BT06), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-003",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Alfred Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-004",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Alfred Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-005",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Deletor G3 unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-006",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Alfred Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-007",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Alfred Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-008",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Deletor Legion Unit Reprint from BT16 ver. E Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-009",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Deletor Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-010",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Deletor Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-011",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Deletor Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-013",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Royal Paladin Legion Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-014",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: It's a Alternate Art of Classic RP KOK, Alfred Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-015",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Alfred Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-016",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-017",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Alfred Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-018",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Classic RP Sentinel Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-019",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Alfred Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-020",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-021",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Deletor Legion Unit Reprint from BT16 ver. E Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-022",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Deletor Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-023",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Grei Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-024",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-025",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Deletor Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-027",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Alfred Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-028",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Alfred Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-029",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Jewel Knight Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-030",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Alfred Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-032",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Jewel Knight Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-033",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-034",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Stand Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-035",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Heal Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-036",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-037",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-038",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: damage unflipper Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-039",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-040",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-041",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Simple Skill that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-042",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-043",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Stand Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-044",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Heal Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CMB01-045",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G CMB01), Recommendation = Yes. Owner remark: Critical Trigger with a skill Is the skill a bit strong? Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-DG01-006",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G DG01), Recommendation = Yes. Owner remark: A reprint card from OG DAIGO Special Set Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-DG01-007",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G DG01), Recommendation = Yes. Owner remark: A reprint card from G-BT04 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-DG01-009",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G DG01), Recommendation = Yes. Owner remark: A reprint card from OG PR 11 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-DG01-012",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G DG01), Recommendation = Yes. Owner remark: A reprint card from PR 13 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-DG01-013",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G DG01), Recommendation = Yes. Owner remark: A reprint card from G-TD02 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-DG01-014",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G DG01), Recommendation = Yes. Owner remark: A reprint card from PR 14 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-DG01-015",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G DG01), Recommendation = Yes. Owner remark: A reprint card from OG DAIGO Special Set Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-DG01-016",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G DG01), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-DG01-017",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G DG01), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-DG01-018",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G DG01), Recommendation = Yes. Owner remark: Critical Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-DG01-019",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G DG01), Recommendation = Yes. Owner remark: Heal Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-025",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Jewel Knight Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-026",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Witch Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-027",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Nociel Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-030",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Witch Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-031",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Seal Dragon Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-032",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-033",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Rex support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-034",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-035",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Kaiser Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-036",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Beast Deity Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-037",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Dimension Robo/Kaiser Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-038",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Star-vader/Infinite Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-039",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Bad End Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-040",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Another Blade Wing G3 unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-041",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-043",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Seven Seas support, although OG Era doesn’t have any G2 seven seas unit, but G-BT do have some G2 seven seas unit that is compatible with OG era, so this unit s Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-044",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Pacifica support OG era have 3 different Pacifica unit cards so this card skill can be activated Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-046",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Giraffa Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-047",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Simple Skill effect that fit in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-FC02-048",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list G-Booster.xlsx / G FC02), Recommendation = Yes. Owner remark: Maiden of Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CHB02-044",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes. Owner remark: Already included in the Game as G-CBH02 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CHB03-026",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes. Owner remark: Already included in the Game as G-CHB03 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT11-026",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes. Owner remark: Already included in the Game as G-BT11 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-CB07-044",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes. Owner remark: Already included in the Game as G-CB07 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT09-104",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "OG Expanded pool v1.2: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes. Owner remark: Already included in the Game as G-BT09 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT02-014",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Sentinel Unit, with an extra effect to countercharge if the dropzone have another of this card. OG sentinel dwarfed in f). Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT02-018",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Sentinel Unit, with an extra effect to countercharge if the dropzone have another of this card. OG sentinel dwarfed in f). Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT02-020",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Sentinel Unit, with an extra effect to countercharge if the dropzone have another of this card. OG sentinel dwarfed in f). Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT02-021",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Sentinel Unit, with an extra effect to countercharge if the dropzone have another of this card. OG sentinel dwarfed in f). Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT02-102",
+      "status": "proposed",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Critical Trigger with Musketeer Support But CC 2 seemed too powerful as previously mentioned in the same issue with Grad). Claude review 2026-11-30: Needs Further Review - A critical trigger with a free Counter Charge 2 when a Musketeer effect calls it. Original Era BT16/BT17 Musketeers call from the deck often, so it can repeat with no cost: stronger than the Soul Blast 2 precedents. Leaning exclude. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT03-011",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Sentinel Unit, with an extra effect to countercharge if the dropzone have another of this card. OG sentinel dwarfed in f). Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT03-013",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Sentinel Unit, with an extra effect to countercharge if the dropzone have another of this card. OG sentinel dwarfed in f). Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT03-017",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Sentinel Unit, with an extra effect to countercharge if the dropzone have another of this card. OG sentinel dwarfed in f). Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT03-019",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Sentinel Unit, with an extra effect to countercharge if the dropzone have another of this card. OG sentinel dwarfed in f). Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT03-022",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Sentinel Unit, with an extra effect to countercharge if the dropzone have another of this card. OG sentinel dwarfed in f). Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT04-014",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Sentinel Unit, with an extra effect to countercharge if the dropzone have another of this card. OG sentinel dwarfed in f). Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT04-017",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Same as Above). Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT04-019",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Same as Above). Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT05-020",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Sentinel Unit, with an extra effect to countercharge if the dropzone have another of this card. OG sentinel dwarfed in f). Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT05-049",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Skill Contains Clan Unique Keyword). Claude review 2026-11-30: Exclude - Draws 2, then discards an Oracle-ability card or two cards: no Oracle cards are in the pool, so it is always \"draw 2, discard 2\" for Counter Blast 1; a keyword support card. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT05-051",
+      "status": "proposed",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Ability seem too strong as it can CC 2. So to maintain Uniformity with other skill that can CC2, Not recommend to includ). Claude review 2026-11-30: Needs Further Review - A free Counter Charge 2 on a correct declaration. On its own it is a guess, but Oracle Think Tank in Original Era can look at its top card first (Circle Magus, EB05/EB07), which turns it into a near-certain Counter Charge 2 on every call. Leaning exclude. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT05-056",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Critical Trigger with Skill Although the skill don't CC@ but it give other unit the skill when hit VG can CC2. So if sti). Claude review 2026-11-30: Exclude - Gives a unit the Oracle keyword ability \"Counter Charge 2 when it attacks a vanguard\", repeatable every attack, for no cost; and it is the Oracle keyword. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT05-064",
+      "status": "proposed",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Unit skill contain Unique Clan keyword). Claude review 2026-11-30: Needs Further Review - Self-contained clan keyword (Thunderstrike) that works without G units or Generation Break, so it is not unusable; your criterion 7 keeps keywords out to keep OG simple. Your call. Narukami needs cards in the opponent's bind zone. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT05-072",
+      "status": "proposed",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Unit Skill seemed Overpowering SC 2/ CC 2). Claude review 2026-11-30: Needs Further Review - Works in OG Expanded (Star-vader, Chaosbringer is in the pool and Link Joker locks), but it is Counter Charge 2 AND Soul Charge 2 for only putting itself into the soul: clearly stronger than the Soul Blast 2 precedents. Leaning exclude. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT05-078",
+      "status": "proposed",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Unit skill contain Unique Clan keyword). Claude review 2026-11-30: Needs Further Review - Self-contained clan keyword (Magia) that works without G units or Generation Break, so it is not unusable; your criterion 7 keeps keywords out to keep OG simple. Your call. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT05-082",
+      "status": "proposed",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Unit skill contain Unique Clan keyword). Claude review 2026-11-30: Needs Further Review - Self-contained clan keyword (Magia) that works without G units or Generation Break, so it is not unusable; your criterion 7 keeps keywords out to keep OG simple. Your call. Calls a grade 2 or less from the soul with +5000 for CB1 & SB1. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT05-087",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Unit skill contain Unique Clan keyword). Claude review 2026-11-30: Exclude - Only does something with Magia cards, and none are in the Expanded pool: it would be a dead card. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT05-093",
+      "status": "proposed",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Unit skill contain Unique Clan keyword). Claude review 2026-11-30: Needs Further Review - Self-contained clan keyword (Time Leap) that works without G units or Generation Break, so it is not unusable; your criterion 7 keeps keywords out to keep OG simple. Your call. Calls a grade +1 card from the deck on a grade 3 drive check. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT06-020",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Sentinel Unit, with an extra effect to countercharge if the dropzone have another of this card. OG sentinel dwarfed in f). Claude review 2026-11-30: Exclude - Perfect guard plus a free Counter Charge 1 when another copy is in the drop zone (easy by the second guard): strictly better than every Original Era perfect guard, which is the \"sentinel with an extra ability\" case the guidance says to treat with care. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT06-046",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Unit skill contain Unique Clan keyword). Claude review 2026-11-30: Exclude - Only does something with brave cards, and none are in the Expanded pool: it would be a dead card. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT06-073",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Unit skill contain Unique Clan keyword). Claude review 2026-11-30: Exclude - Only does something with rush cards, and none are in the Expanded pool: it would be a dead card. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT06-099",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Unit skill contain Unique Clan keyword). Claude review 2026-11-30: Exclude - Only does something with bloom cards, and none are in the Expanded pool: it would be a dead card. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-CMB01-012",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Sentinel Unit with an extra skill which is quite overpower it will not be in line with the other Sentinel that we purpos). Claude review 2026-11-30: Exclude - Perfect guard plus \"delete all your opponent's vanguards\": the delete mechanic is G era (Deletors are not in the pool), and it is a sentinel with an extra ability. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-FC02-045",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Trans-core support The skill might be a bit too strong, also this unit have keyword \"Wave\" browsing through other clan u). Claude review 2026-11-30: Exclude - Wave keyword, and its second ability rides \"Trans-core\" cards from the bind zone; no Trans-core cards are in the pool. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-CB04-022",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Unit Skill required Generation Break). Claude review 2026-11-30: Exclude - Generation Break needs a face-up G unit, which Original Era - Expanded never has: the ability can never be active. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT06-039",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Unit Skill Related to Stride, Which all units same as this were omited). Claude review 2026-11-30: Exclude - Searches a \"Nightrose\" grade 3, and none is in the pool; its game text also has a [Stride] cost clause (your remark was right). Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-BT09-029",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Unit Skill contains Unique Clan Keyword). Claude review 2026-11-30: Exclude - Searches \"Luard\" cards (none in the pool) and has Ritual 3. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-CB07-024",
+      "status": "rejected",
+      "since": "1.2",
+      "notes": "Owner workbook: No (Unit Skill contains Unique Clan Keyword). Claude review 2026-11-30: Exclude - Harmony keyword payoff. Final decision: owner (not legal until approved)."
+    },
+    {
+      "id": "G-FC02-028",
+      "status": "proposed",
+      "since": "1.2",
+      "notes": "Owner workbook: Yes (Included - Recommended). Not approved by the 2026-11-30 import: the ability counts two or more cards on your (VC), which the script reads as a G unit's heart; whether a Legion should count in OG Expanded needs your ruling. Final decision: owner."
+    },
+    {
+      "id": "G-FC02-029",
+      "status": "proposed",
+      "since": "1.2",
+      "notes": "Owner workbook: Yes (Included - Recommended). Not approved by the 2026-11-30 import: the ability counts two or more cards on your (VC), which the script reads as a G unit's heart; whether a Legion should count in OG Expanded needs your ruling. Final decision: owner."
+    },
+    {
+      "id": "PR16-0396",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (G-RC01/017EN, from OG expanded list Bushiroad Monthly and G / G RC01), Recommendation = Yes; imported with the PR16 list on 2026-11-30. Owner remark: Reprint of Classic Unit from PR/396 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR16-0482",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (G-RC01/024EN, from OG expanded list Bushiroad Monthly and G / G RC01), Recommendation = Yes; imported with the PR16 list on 2026-11-30. Owner remark: Reprint of Classic Unit from PR/482 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR16-0481",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (G-RC01/026EN, from OG expanded list Bushiroad Monthly and G / G RC01), Recommendation = Yes; imported with the PR16 list on 2026-11-30. Owner remark: Reprint of Classic Unit from PR/481 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR15-0374",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (G-RC01/029EN, from OG expanded list Bushiroad Monthly and G / G RC01), Recommendation = Yes; imported with the PR15 list on 2026-11-30. Owner remark: Reprint of Classic Unit from PR/374 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR16-0432",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (**G-RC01/040EN, from OG expanded list Bushiroad Monthly and G / G RC01), Recommendation = Yes; imported with the PR16 list on 2026-11-30. Owner remark: Reprint of Classic Unit from PR/432 Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR15-0308",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/308, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR15 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR15-0309",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/309, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR15 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR15-0310",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/310, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR15 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR15-0326",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/326, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR15 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR15-0334",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/334, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR15 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR15-0337",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/337, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR15 list on 2026-11-30. Owner remark: Deletor Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR15-0338",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/338, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR15 list on 2026-11-30. Owner remark: Raizer Support Draw Trigger Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR15-0343",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/343, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR15 list on 2026-11-30. Owner remark: Maelstrom Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR15-0346",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/346, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR15 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR15-0352",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/352, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR15 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR15-0353",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/353, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR15 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR16-0369",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/369, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR16 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR15-0372",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/372, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR15 list on 2026-11-30. Owner remark: Star-vader Support Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR16-0381",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/381, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR16 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR16-0382",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/382, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR16 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR16-0383",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/383, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR16 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR16-0384",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/384, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR16 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR16-0388",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/388, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR16 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0395",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/395, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR16-0439",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/439, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR16 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR16-0490",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/490 PR/492, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR16 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR16-0491",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/491 PR/493, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR16 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0585",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/585, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0587",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/587, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0592",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/592, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0593",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/593, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0594",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/594, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0595",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/595, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0596",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/596, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0597",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/597, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0598",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/598, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0599",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/599, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0600",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/600, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0601",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/601, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0602",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/602, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0603",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/603, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0606",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/606, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0607",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/607, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0608",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/608, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0609",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/609, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0610",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/610, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0612",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/612, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0613",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/613, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0642",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/642, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0675",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/675, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0676",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/676, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0677",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/677, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0678",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/678, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0679",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/679, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0680",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/680, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0681",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/681, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0682",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/682, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0683",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/683, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR17-0684",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/684, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR17 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR18-0701",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/701, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR18 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR18-0702",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/702, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR18 list on 2026-11-30. Owner remark: Super Counter to Megacolony Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR18-0704",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/704, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR18 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR18-0706",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/706, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR18 list on 2026-11-30. Owner remark: Simple Skill that fits in OG era Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR18-0714",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/714, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR18 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "PR18-0715",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "OG Expanded pool v1.3: OG_Expanded_Era_Consolidated_Card_Pool.xlsx, sheet \"Included - Recommended\" (PR/715, from OG expanded list Bushiroad Monthly and G / G PR from PR297 to PR859), Recommendation = Yes; imported with the PR18 list on 2026-11-30. Owner remark: 10K G2 Vanilla Unit Provisional playtest pool, not a balance verdict."
+    },
+    {
+      "id": "G-BT01-031",
+      "status": "approved",
+      "since": "1.1",
+      "notes": "Owner 2026-11-30: 'add what feels right for the extended mode'; approved on Claude's Include recommendation. Energy Flame, Aethonic: Counter Charge 2 paid by putting itself into the soul after an opponent rear-guard is dropped by your effect; comparable to Grom (BT15-063)."
+    },
+    {
+      "id": "G-CMB01-031",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "Owner 2026-11-30: 'add what feels right for the extended mode'; approved on Claude's Include recommendation. Paccgal: identical to Anemone Musketeer, Susanna (BT16-100)."
+    },
+    {
+      "id": "G-BT06-076",
+      "status": "approved",
+      "since": "1.2",
+      "notes": "Owner 2026-11-30: 'add what feels right for the extended mode'; approved on Claude's Include recommendation. Training Therapist: a plain heal trigger."
+    },
+    {
+      "id": "PR15-0321",
+      "status": "approved",
+      "since": "1.3",
+      "notes": "Owner 2026-11-30: 'add what feels right for the extended mode'; approved on Claude's Include recommendation. Magical Yell, Nina: identical to Anemone Musketeer, Susanna (BT16-100); the workbook No for PR/321 is overridden by the owner's go-ahead."
     }
   ]
 }

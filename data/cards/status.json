@@ -18913,6 +18913,1230 @@
     "art": "present",
     "complete": true
   },
+  "PR15-0278": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0280": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0281": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0297": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0298": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0299": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0300": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0301": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0302": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0303": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0304": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0308": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0309": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0310": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0311": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0312": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0314": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0315": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0316": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0319": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0320": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0321": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0322": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0323": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0324": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0325": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0326": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0334": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0335": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0337": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0338": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0343": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0344": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0346": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0352": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0353": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0354": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0372": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR15-0374": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0369": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0373": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0375": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0376": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0378": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0379": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0381": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0382": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0383": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0384": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0388": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0389": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0394": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0396": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0397": {
+    "data": "needs_review",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Excite Battle Sister, Gelato: \"look at the same number of cards as your Battle Sister units\" (a variable look count)."
+  },
+  "PR16-0400": {
+    "data": "officially_verified",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Duo Absolute Sister, Meer: return, search, then reveal three cards and compare their names."
+  },
+  "PR16-0401": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0402": {
+    "data": "officially_verified",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Cheerfully Etoile, Olyvia: \"if all the revealed cards have different card names\" is not an engine condition yet."
+  },
+  "PR16-0404": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0432": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0433": {
+    "data": "needs_review",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Steam Maiden, Kullasina: both fighters may return a card, and the Counter Charge needs both to have done it."
+  },
+  "PR16-0434": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0438": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0439": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0440": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0441": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0442": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0444": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0445": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0446": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0447": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0448": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0477": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0478": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0479": {
+    "data": "officially_verified",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Furyminute Dragon: the time leap must call onto this unit's circle; the engine calls onto the bound unit's."
+  },
+  "PR16-0480": {
+    "data": "needs_review",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Arc Saver Dragon: \"up to one card each from your deck, soul, drop zone and damage zone, up to three\" in one call."
+  },
+  "PR16-0481": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0482": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0486": {
+    "data": "needs_review",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Steam Soldier, Gigil: the time leap must call onto this unit's circle; the engine calls onto the bound unit's."
+  },
+  "PR16-0489": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0490": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0491": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0512": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0513": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0514": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0521": {
+    "data": "needs_review",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Supreme Time Dragon, Altered Dragon: its alternative Stride cost (Counter Blast 1 and binding a card) is not supported."
+  },
+  "PR16-0525": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR16-0526": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0393": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0395": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0443": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0575": {
+    "data": "needs_review",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Knight of Devotion, Jeanne: intercepting from the back row and the end-of-turn move to an open back-row (RC)."
+  },
+  "PR17-0576": {
+    "data": "officially_verified",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Dragwizard, Uscias: \"increase this unit's [Power] by the chosen card's [Power]\" (a drop-zone card)."
+  },
+  "PR17-0577": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0578": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0579": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0581": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0582": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0583": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0584": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0585": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0587": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0588": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0592": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0593": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0594": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0595": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0596": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0597": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0598": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0599": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0600": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0601": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0602": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0603": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0606": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0607": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0608": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0609": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0610": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0612": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0613": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0642": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0649": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0650": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0651": {
+    "data": "officially_verified",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Battle Sister, Mont Blanc: \"draw a card for each different grade among them\" is not an engine step yet."
+  },
+  "PR17-0653": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0660": {
+    "data": "needs_review",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Messianic Lord Blaster: calls the drive-checked card and gains that unit's original [Power]."
+  },
+  "PR17-0661": {
+    "data": "needs_review",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Wandering Starhulk Ruler, Brandt: changes the opponent's trigger effects for the battle."
+  },
+  "PR17-0662": {
+    "data": "needs_review",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Time-grasping Gearcat: changes how time leap calls and returns it."
+  },
+  "PR17-0663": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0668": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0672": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0673": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0675": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0676": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0677": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0678": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0679": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0680": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0681": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0682": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0683": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0684": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR17-0685": {
+    "data": "officially_verified",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Masquerade Master, Harri: its Magia call of up to three units and the per-Harri bonus need checking against the engine."
+  },
+  "PR17-0686": {
+    "data": "officially_verified",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Pirate King of the Roseate Twilight, Nightrose: \"up to the number of face up G zone cards +1\" calls."
+  },
+  "PR17-0688": {
+    "data": "officially_verified",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Knight of Trembling Prowess, Druis: grants \"Boost\" to all other rear-guards."
+  },
+  "PR18-0691": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0692": {
+    "data": "needs_review",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Esteemed Champion: \"when this unit [Stand] due to your card's effect, its [Power] is doubled\"."
+  },
+  "PR18-0694": {
+    "data": "officially_verified",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Pulsar, Poppins Pony: \"retired from (GC), or put from (RC) or drop zone into your deck\" as one trigger."
+  },
+  "PR18-0699": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0701": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0702": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0703": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0704": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0705": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0706": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0707": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0708": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0709": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0710": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0711": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0712": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0713": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0714": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0715": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0737": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0738": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0739": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0740": {
+    "data": "officially_verified",
+    "effect": "implemented",
+    "tests": "covered",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0749": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
+  "PR18-0750": {
+    "data": "needs_review",
+    "effect": "needs_review",
+    "tests": "not_needed",
+    "art": "missing",
+    "complete": false,
+    "note": "Bear Clock: its alternative G guardian cost (binding rear-guards) is not supported."
+  },
+  "PR18-0751": {
+    "data": "needs_review",
+    "effect": "implemented",
+    "tests": "none",
+    "art": "missing",
+    "complete": false
+  },
   "VZ01-001": {
     "data": "officially_verified",
     "effect": "implemented",

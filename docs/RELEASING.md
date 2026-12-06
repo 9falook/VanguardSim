@@ -31,6 +31,7 @@ Releases are tagged `v<version>`:
 - `v0.46.0-alpha` — Android portrait battles, card movement like fight-club.dev, Neon Gyze fix, Online Code diagnosis (dead PeerJS relays), 13 card abilities (all of G-EB02), deck builder format dropdown.
 - `v0.47.0-alpha` — dominated attacks can be guarded, Lady Healer G guardian, Revelation shows its card, race in deck builder, placement ghost switch, portrait polish.
 - `v0.48.0-alpha` — owner feedback 2026-11-25: Hard AI perfect guards, Stride in Legion, Raging Rapt Dragon re-stride, Gyze art, Final Turn timing/button/rewards/Failed banner/aura.
+- `v0.49.0-alpha` — owner feedback 2026-11-30 (Dark Queen crash, Circle Magus, deck BOTTOM tag, 9K in Expanded, card-name search), G era PR cards 2015–2018, OU list v1.3.
 - `v0.36.0-alpha` — Battlefield 2.0 (Desktop/Mobile presentation profiles, step-by-step battles, drag by finger, backgrounds); G-TD06–08, G-BT06.
 - `v0.x.y-beta` — feature-complete for BT01–BT17 and the side sets, testing.
 - `v1.0.0` — the first stable release.

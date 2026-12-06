@@ -95,12 +95,13 @@ export const originalRules = (state: GameState): boolean =>
   state.formatId === EARLY_BT01_BT17_FORMAT.id || state.formatId === 'ORIGINAL_EXPANDED';
 
 /**
- * House rule C1 (`customRules.nineKGrade3`, Original era only): the vanguard whose printed grade is
- * 3 and printed power exactly 9000 gets the bonus while on (VC); in legion, the leader only.
+ * House rule C1 (`customRules.nineKGrade3`, Original era and Original Era - Expanded): the vanguard
+ * whose printed grade is 3 and printed power exactly 9000 gets the bonus while on (VC); in legion, the
+ * leader only. Expanded was left out until owner feedback 2026-11-30 (the picker offered it there).
  */
 export function nineKBonus(state: GameState, ctx: EngineContext, id: InstanceId): number {
   const bonus = state.customRules?.nineKGrade3;
-  if (!bonus || state.formatId !== EARLY_BT01_BT17_FORMAT.id) return 0;
+  if (!bonus || !originalRules(state)) return 0;
   const card = state.cards[id];
   if (!card || card.deleted) return 0;
   const p = state.players[card.owner];

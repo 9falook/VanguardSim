@@ -517,6 +517,214 @@ All cards complete.
 - PR14-0253 ジェイドネイル・ドラゴン — data
 - PR14-0257 りーばがる — data
 
+## PR15
+
+| Total | Officially verified | Effects implemented | Effects missing | Needs review | Tests covered | Art | Complete |
+| ----- | ------------------- | ------------------- | --------------- | ------------ | ------------- | --- | -------- |
+| 39    | 30                  | 39                  | 0               | 0            | 18            | 0   | 0        |
+
+### Incomplete
+
+- PR15-0278 Knight of Sincerity — no test, no art
+- PR15-0280 Desert Gunner, Shoran — no test, no art
+- PR15-0281 Divergence Dragon — no test, no art
+- PR15-0297 Steam Soldier, Alu — no art
+- PR15-0298 Coolgal — no test, no art
+- PR15-0299 Knight of Solemnity, Balberith — no test, no art
+- PR15-0300 Stealth Fiend, Nyudo Cloud — no test, no art
+- PR15-0301 Dimensional Robo Operator, Yuka — no test, no art
+- PR15-0302 Blast Monk of the Thundering Foot — no test, no art
+- PR15-0303 Visionary Gemini — no art
+- PR15-0304 Dark Knight, Grim Recruiter — no test, no art
+- PR15-0308 魔獣 デゴル — data, no test, no art
+- PR15-0309 人型魔導具 阿号 — data, no art
+- PR15-0310 黄金騎士ガロ翔 — data, no art
+- PR15-0311 Sabmyu — no art
+- PR15-0312 Fiercebau — no art
+- PR15-0314 Decipherer of Prohibited Books — no art
+- PR15-0315 Fhamgal — no test, no art
+- PR15-0316 Lizard Soldier, Bellog — no test, no art
+- PR15-0319 Flying Librarian — no art
+- PR15-0320 Mikazuki Munechika — no art
+- PR15-0321 Magical Yell, Nina — no art
+- PR15-0322 Medical Bomber Nurse — no test, no art
+- PR15-0323 Deity of Smithing, Hephaestus — no test, no art
+- PR15-0324 Cosmic Hero, Grandranger — no test, no art
+- PR15-0325 Brasschain Dragon — no art
+- PR15-0326 Brillian Blister — no test, no art
+- PR15-0334 大阪府広報担当副知事もずやん — data, no test, no art
+- PR15-0335 Light Elemental, Sunny — no art
+- PR15-0337 Waving Deletor, Greidhol — no art
+- PR15-0338 ゲイシャライザー — data, no art
+- PR15-0343 Blue Storm Battle Princess, Koralia — no test, no art
+- PR15-0344 Daydream Tone, Arny — no test, no art
+- PR15-0346 清き（毎日の）１票を！ ヴァンガ郎 — data, no test, no art
+- PR15-0352 KIRIMIちゃん． — data, no art
+- PR15-0353 護衛艦「いずも」 — data, no art
+- PR15-0354 Interdimensional Dragon, Lost Age Dragon — no art
+- PR15-0372 Star-vader, Mulepton — no test, no art
+- PR15-0374 変転の賢者 ライロン — data, no art
+
+## PR16
+
+| Total | Officially verified | Effects implemented | Effects missing | Needs review | Tests covered | Art | Complete |
+| ----- | ------------------- | ------------------- | --------------- | ------------ | ------------- | --- | -------- |
+| 48    | 24                  | 40                  | 0               | 8            | 19            | 0   | 0        |
+
+### Incomplete
+
+- PR16-0369 Chocolatier, Ronne — no test, no art
+- PR16-0373 Cheer Girl, Lucy — no test, no art
+- PR16-0375 Stealth Rogue of Running Off, Ichinose — no test, no art
+- PR16-0376 Savage Foxy — no test, no art
+- PR16-0378 Golden Dragon, Rising Shine Dragon — no test, no art
+- PR16-0379 ドラゴンナイト ルーレン — data, no test, no art
+- PR16-0381 先導アイチ役 大平峻也 — data, no art
+- PR16-0382 櫂トシキ役 健人 — data, no art
+- PR16-0383 雀ヶ森レン役 染谷俊之 — data, no art
+- PR16-0384 立凪コーリン役 三森すずこ — data, no art
+- PR16-0388 Devildom Chemist — no test, no art
+- PR16-0389 サンクチュアリガード・DAIGO — data, no art
+- PR16-0394 Soniccgal — no art
+- PR16-0396 レーブンヘアードエイゼル — data, no test, no art
+- PR16-0397 エキサイトバトルシスター じぇらーと — data, needs review: Excite Battle Sister, Gelato: "look at the same number of cards as your Battle Sister units" (a variable look count)., no art
+- PR16-0400 Duo Absolute Sister, Meer — needs review: Duo Absolute Sister, Meer: return, search, then reveal three cards and compare their names., no art
+- PR16-0401 Dreaming Step, Shizuku — no test, no art
+- PR16-0402 Cheerfully Etoile, Olyvia — needs review: Cheerfully Etoile, Olyvia: "if all the revealed cards have different card names" is not an engine condition yet., no art
+- PR16-0404 Dragon Dancer, Karin — no test, no art
+- PR16-0432 バリバリ・ワーカー — data, no test, no art
+- PR16-0433 スチームメイデン クルラシナ — data, needs review: Steam Maiden, Kullasina: both fighters may return a card, and the Counter Charge needs both to have done it., no art
+- PR16-0434 Knight of Morning Sun, Edadus — no test, no art
+- PR16-0438 Cosmic Hero, Grandlady — no test, no art
+- PR16-0439 Eccentric Dissector — no test, no art
+- PR16-0440 天雷衝撃の時空巨神 — data, no test, no art
+- PR16-0441 Wonder Frill, Nanoka — no test, no art
+- PR16-0442 Steam Fighter, Mesh-he — no test, no art
+- PR16-0444 聖琴の奏者 ニマーヌ — data, no test, no art
+- PR16-0445 響き渡る琴の音 ミコト — data, no test, no art
+- PR16-0446 風斬の忍鬼 アラシマ — data, no test, no art
+- PR16-0447 黒鱗閃銃 パピルレイ — data, no test, no art
+- PR16-0448 Thunder Elemental, Gororo — no test, no art
+- PR16-0477 ストリッピング・シャドウ — data, no test, no art
+- PR16-0478 禁忌の凶眼 ブラン — data, no art
+- PR16-0479 Furyminute Dragon — needs review: Furyminute Dragon: the time leap must call onto this unit's circle; the engine calls onto the bound unit's., no art
+- PR16-0480 アークセイバー・ドラゴン — data, needs review: Arc Saver Dragon: "up to one card each from your deck, soul, drop zone and damage zone, up to three" in one call., no art
+- PR16-0481 船大工のまいく — data, no art
+- PR16-0482 ガジェットメイデン・マキ — data, no art
+- PR16-0486 スチームソルジャー ギギル — data, needs review: Steam Soldier, Gigil: the time leap must call onto this unit's circle; the engine calls onto the bound unit's., no art
+- PR16-0489 Dragwizard, Cian — no test, no art
+- PR16-0490 あいさいさん — data, no test, no art
+- PR16-0491 あいさいちゃん — data, no art
+- PR16-0512 Knight of Red Flash, Ferdiad — no art
+- PR16-0513 Demonic Sword Pirate, Dianne — no test, no art
+- PR16-0514 Battle Siren, Pantea — no test, no art
+- PR16-0521 超刻龍 オルタード・ドラゴン — data, needs review: Supreme Time Dragon, Altered Dragon: its alternative Stride cost (Counter Blast 1 and binding a card) is not supported., no art
+- PR16-0525 Catharsis Vivid — no test, no art
+- PR16-0526 Black Mixer, Hiniel — no test, no art
+
+## PR17
+
+| Total | Officially verified | Effects implemented | Effects missing | Needs review | Tests covered | Art | Complete |
+| ----- | ------------------- | ------------------- | --------------- | ------------ | ------------- | --- | -------- |
+| 59    | 17                  | 50                  | 0               | 9            | 44            | 0   | 0        |
+
+### Incomplete
+
+- PR17-0393 ヒドゥンエッジ・クロウ — data, no test, no art
+- PR17-0395 Endless Flare Dragon — no test, no art
+- PR17-0443 プチットリサイタル ナクル — data, no test, no art
+- PR17-0575 献身の騎士 ジャンヌ — data, needs review: Knight of Devotion, Jeanne: intercepting from the back row and the end-of-turn move to an open back-row (RC)., no art
+- PR17-0576 Dragwizard, Uscias — needs review: Dragwizard, Uscias: "increase this unit's [Power] by the chosen card's [Power]" (a drop-zone card)., no art
+- PR17-0577 Knight of Spring Sun, Conanus — no test, no art
+- PR17-0578 Collision Dragon, Charging Pachycephalo — no art
+- PR17-0579 Stealth Rogue of Concealment, Tanba — no test, no art
+- PR17-0581 散水の乙女 スターシャ — data, no test, no art
+- PR17-0582 Tapering Beaver — no test, no art
+- PR17-0583 Sage of Plans, Mail — no test, no art
+- PR17-0584 青閃の騎士 アドルフ — data, no art
+- PR17-0585 Raychell — data, no art
+- PR17-0587 あいさいちゃん2017 — data, no art
+- PR17-0588 迫撃の騎士 ディパテル — data, no art
+- PR17-0592 戸倉ミサキ役 能條愛未(乃木坂46) — data, no art
+- PR17-0593 葛木カムイ役 相馬眞太 — data, no art
+- PR17-0594 三和タイシ役 石渡真修 — data, no art
+- PR17-0595 鳴海アサカ役 柴 小聖 — data, no art
+- PR17-0596 新城テツ役 坂垣怜次 — data, no art
+- PR17-0597 新田シン役 森嶋秀太 — data, no art
+- PR17-0598 石田ナオキ役 佐川大樹 — data, no art
+- PR17-0599 小茂井シンゴ役 佐野真白 — data, no art
+- PR17-0600 立凪タクト役 上村海成 — data, no art
+- PR17-0601 蒼龍レオン役 丸目聖人 — data, no art
+- PR17-0602 ジリアン・チェン役 MIO — data, no art
+- PR17-0603 シャーリーン・チェン役 YAE — data, no art
+- PR17-0606 Pleasure Stride　三森すずこ — data, no art
+- PR17-0607 Pleasure Stride　徳井青空 — data, no art
+- PR17-0608 Pleasure Stride　佐々木未来 — data, no art
+- PR17-0609 Pleasure Stride　橘田いずみ — data, no art
+- PR17-0610 わいどがる — data, no art
+- PR17-0612 Milla Jovovich — data, no art
+- PR17-0613 オカダ・カズチカ — data, no art
+- PR17-0642 スチームスカラー シン・マギル — data, no art
+- PR17-0649 Sweetie Thirteen — no test, no art
+- PR17-0650 Marine Athlete, Larraya — no test, no art
+- PR17-0651 Battle Sister, Mont Blanc — needs review: Battle Sister, Mont Blanc: "draw a card for each different grade among them" is not an engine step yet., no art
+- PR17-0653 Deimos Bear — no test, no art
+- PR17-0660 メサイアニック・ロード・ブラスター — data, needs review: Messianic Lord Blaster: calls the drive-checked card and gains that unit's original [Power]., no art
+- PR17-0661 遊星骸王者 ブラント — data, needs review: Wandering Starhulk Ruler, Brandt: changes the opponent's trigger effects for the battle., no art
+- PR17-0662 時を掴むギアキャット — data, needs review: Time-grasping Gearcat: changes how time leap calls and returns it., no art
+- PR17-0663 炎の料理人 ディー — data, no test, no art
+- PR17-0668 Brisk Medical, Iruel — no test, no art
+- PR17-0672 Blue Wave Soldier, Scope Sailor — no test, no art
+- PR17-0673 Brilliant Honey — no test, no art
+- PR17-0675 一色日和-朧月夜- — data, no art
+- PR17-0676 一色日和-情ノ華- — data, no art
+- PR17-0677 遠海准司-朧月夜- — data, no art
+- PR17-0678 遠海准司-情ノ華- — data, no art
+- PR17-0679 黒崎眞弥-朧月夜- — data, no art
+- PR17-0680 黒崎眞弥-情ノ華- — data, no art
+- PR17-0681 酒井参輝-朧月夜- — data, no art
+- PR17-0682 酒井参輝-情ノ華- — data, no art
+- PR17-0683 九条武政-朧月夜- — data, no art
+- PR17-0684 九条武政-情ノ華- — data, no art
+- PR17-0685 Masquerade Master, Harri — needs review: Masquerade Master, Harri: its Magia call of up to three units and the per-Harri bonus need checking against the engine., no art
+- PR17-0686 Pirate King of the Roseate Twilight, Nightrose — needs review: Pirate King of the Roseate Twilight, Nightrose: "up to the number of face up G zone cards +1" calls., no art
+- PR17-0688 Knight of Trembling Prowess, Druis — needs review: Knight of Trembling Prowess, Druis: grants "Boost" to all other rear-guards., no art
+
+## PR18
+
+| Total | Officially verified | Effects implemented | Effects missing | Needs review | Tests covered | Art | Complete |
+| ----- | ------------------- | ------------------- | --------------- | ------------ | ------------- | --- | -------- |
+| 26    | 6                   | 23                  | 0               | 3            | 17            | 0   | 0        |
+
+### Incomplete
+
+- PR18-0691 忍獣 ムソウビャッコ — data, no test, no art
+- PR18-0692 エスティームド・チャンピオン — data, needs review: Esteemed Champion: "when this unit [Stand] due to your card's effect, its [Power] is doubled"., no art
+- PR18-0694 Pulsar, Poppins Pony — needs review: Pulsar, Poppins Pony: "retired from (GC), or put from (RC) or drop zone into your deck" as one trigger., no art
+- PR18-0699 Cosmic Hero, Grandaider — no art
+- PR18-0701 あいさいちゃん2018 — data, no art
+- PR18-0702 モーニング・タイマー — data, no test, no art
+- PR18-0703 インブリウム・ドラゴン — data, no test, no art
+- PR18-0704 Chouchou パラル — data, no test, no art
+- PR18-0705 Chouchou アリム — data, no test, no art
+- PR18-0706 Chouchou ナナネ — data, no test, no art
+- PR18-0707 ソウ — data, no art
+- PR18-0708 ユリア — data, no art
+- PR18-0709 モーリス — data, no art
+- PR18-0710 美景 — data, no art
+- PR18-0711 フィン — data, no art
+- PR18-0712 エマ — data, no art
+- PR18-0713 フェリシテイト・タロー — data, no test, no art
+- PR18-0714 なかのん — data, no art
+- PR18-0715 ファイアワークフェニックス — data, no art
+- PR18-0737 Battle Sister, Polvoron — no art
+- PR18-0738 Fertility Eradicator, Youki — no art
+- PR18-0739 Hopping Balloon — no art
+- PR18-0740 Dewey the Ghostie — no art
+- PR18-0749 シンバル・モンキー — data, no test, no art
+- PR18-0750 熊時計 — data, needs review: Bear Clock: its alternative G guardian cost (binding rear-guards) is not supported., no art
+- PR18-0751 暴餓の魔忍獣 モウス — data, no test, no art
+
 ## VZ01
 
 | Total | Officially verified | Effects implemented | Effects missing | Needs review | Tests covered | Art | Complete |

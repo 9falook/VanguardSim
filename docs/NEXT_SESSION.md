@@ -15,7 +15,63 @@
 
 Checks: `npm run check` passes. Version 0.19.0-alpha.
 
-## ▶ HANDOVER 2026-11-25 — owner feedback file (unreleased, branch fix/feedback-2026-11-25)
+## ▶ HANDOVER 2026-11-30 (later) — PR15–PR18 imported (G era promos), OU list v1.3
+
+Branch `sets/g-pr15-18` (built on `fix/feedback-2026-11-30`; neither merged nor published). Owner:
+"yes do the PR15-PR18 import next". Commits 74cf63c (PR15), 39f8890 (PR16), 3d2936a (PR17),
+034cf78 (PR18), then OU v1.3 + docs.
+
+- **Sets** PR15–PR18 = the official 【2015–2018年度】PR lists, ids `PR15-0321` (Japanese number).
+  `collectionOf` (src/cards/collections.ts) shows every card as **G-PR** (G era legal, not Original
+  Era). 172 cards: 39 + 48 + 59 + 26. English pairs only from reviewed `PR_PAIRS` (import.ts; the
+  scan's wrong candidates are listed in comments). Japanese-only cards: data/translations/unofficial.json
+  (owner workbook names/texts where present, otherwise translated). Archived G era text for updated
+  cards (Lost Age Dragon, Youki from the wiki: `NO_OFFICIAL_ARCHIVE`).
+- **20 pending** (`PENDING` → collection **PR-PENDING**, in no format; scripts are `needsReview` with
+  the reason): PR16 Gelato, Meer, Olyvia, Kullasina, Furyminute, Arc Saver Dragon, Gigil, Altered
+  Dragon; PR17 Jeanne, Uscias, Mont Blanc, Messianic Lord Blaster, Brandt, Gearcat, Harri, Nightrose,
+  Druis; PR18 Esteemed Champion, Poppins Pony, Bear Clock. Each needs an engine feature (see the
+  reasons). Scripting one = add its abilities, remove it from `PENDING`, add a test.
+- **Engine:** trigger `removed_for_g_assist`; `retired` + `byYou` / `causeFilter`; a `shuffle` step
+  clears the frame's looked-at cards (`look` prompt). Importer/validator accept PR15–PR18 and
+  "PR/0471 B" numbers. Cards with identical text to another card use a local `copy()` (not `sameAs`,
+  which `cards:validate` keeps for reprints).
+- **OU list v1.3:** + 66 workbook Yes cards now in the game (matched by **name**: the workbook's PR
+  numbers are not always the Japanese ones, e.g. PR/651). 373 approved. Nina (PR15-0321) stays
+  proposed (workbook: No for PR/321, Yes only for the reprint PR/716). 37 Yes cards still not in the
+  game: 31 MB promos and a few G-RC01 cards not on the 2015–2018 lists (other products), plus
+  workbook typos ("Arc Saver Dragron", "Tidal Assualt" = BT13-038, already legal).
+- Known issue: Mulepton lets the opponent choose the open (RC) (KNOWN_ISSUES).
+
+## ▶ HANDOVER 2026-11-30 — owner feedback (Dark Queen, Revelation, deck pile, 9K, search, OG pool)
+
+Branch `fix/feedback-2026-11-30` (not merged, not published). From the owner's pasted brief, in
+their priority order; each fix has regression tests:
+
+| #   | Item                                    | Root cause / fix                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| --- | --------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Dark Queen of Nightmareland blue screen | `attackPreview.ts` added `battle.booster`'s power after the booster left its circle; BT03-047/054/061 return themselves to the deck mid-battle → HIDDEN in the viewer's state → `registry.get('HIDDEN')` threw. Booster counts only while on `boosterCircle`. app/tests/darkQueenHidden.test.ts reproduces the exact error without the fix.                                                                                                                                                                                                                                                                                      |
+| 2   | Circle Magus never shows the top card   | `look_top` only bound the cards. New choice kind `look` (one option 'ok', min 0 so it is not auto-answered): `end_frame` (now a choice task) calls `showLooked` when `__looked` cards are still on top of the master's deck and no prompt of the frame showed them (`ask` records `__shown`). AIs answer 'ok'. tests/abilities/lookShown.test.ts.                                                                                                                                                                                                                                                                                |
+| 3   | Card sticking out under the deck        | Designed that way in v0.30 (`.deck-known.bottom`: picture 22px below, rotated). Now a BOTTOM tag inside the pile; `nameOf` guards unknown ids. app/tests/deckBottomTag.test.tsx.                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| 4   | 9K Grade 3 off in OG Expanded           | Picker allowed it (format !== 'g') but `nineKBonus` required `EARLY_BT01_BT17` and the panel only counted Original Era. Both use `originalRules` / both formats now. Tests in tests/abilities/houseRules.test.ts and app/tests/houseRules.test.tsx.                                                                                                                                                                                                                                                                                                                                                                              |
+| 5   | OTT declaration search                  | prompts/CardSearch.tsx: `NameDeclarePrompt` (kind `name`) and `PickGrid` (8+ off-board options) with `useCardSearch`; filters engine options only. app/tests/cardSearch.test.tsx (real Stellar Magus declaration).                                                                                                                                                                                                                                                                                                                                                                                                               |
+| 6   | OG Expanded pool                        | Workbook `Downloads/OG_Expanded_Era_Consolidated_Card_Pool.xlsx` (the brief's "Bushiroad Monthly and G PR" file is one of its two sources; the originals and their yellow highlights are not on this PC). OU list v1.2: 308 approved (all Yes / Auto Included cards in the game, checked by `ouBlockers`); G-FC02-028/029 refused (heart cards) → proposed. The 112 No + 64 unclassified rows reviewed individually: docs/ou/OG_Expanded_Review_2026-11-30.csv (owner recommendation, Claude assessment, final decision column empty, implementation status). Proposed/rejected entries carry the notes; held entries unchanged. |
+
+**Waiting on the owner:** final decisions in the review CSV (Include: Aethonic [held], Paccgal,
+Training Therapist; Needs Further Review: Anna [held], Alain, Cone Magus, Bernadette, Zinc, Fullsmile
+Wyvern, Hellsgate Magician, Heavy Ironhammer Colossus; whether a Legion counts as "two cards on
+(VC)" for G-FC02-028/029). **Not in the game:** 120 Yes cards (79 G-era PR, 31 MB, 10 G-RC01
+originals) plus the KAD/CG01 exclusives: a card import batch (docs/ou/OG_Expanded_Included_Status_2026-11-30.csv).
+Old seed replays that pass a Circle Magus-style look now have an extra `look` prompt.
+
+## ▶ HANDOVER 2026-11-25 — v0.48.0-alpha published (owner feedback file)
+
+**Published** (owner: "release it as 0.48 and update my pc and phone"): dev master 7510cb5 + tag,
+public 53ca9a4 + tag, GitHub pre-release with zip, portable exe, signed update files (no deletions;
+release/prev held 0.47's manifest) and APK; `dist:smoke` and `release:verify` passed. Installed
+Windows copy updated by robocopy (art kept, app.asar hash matches); phone updated by `adb install
+-r` over Wi-Fi debugging (mdns found 192.168.1.230). For the next release download 0.48's manifest
+into release/prev first. Updater tests time out under load on this PC (not re-run on master).
 
 From the Desktop file "Cardfight_Vanguard_Latest_Feedback_for_Claude_Code.docx" (7 items), all
 reproduced and fixed with regression tests; nothing published:
@@ -28,7 +84,14 @@ reproduced and fixed with regression tests; nothing published:
 | 6   | G4 Gyze blank art                                          | `artUrl` (renderer) and `artPath.cjs` (vgart://) did not accept the `F` suffix; artUrl now uses manifest `imagePath`. The image was in the installed copy all along.                                                                                                                  |
 | 1–3 | Final Turn placement, timing, rewards, Failed banner, aura | `finalTurnAction` separate from the bar (FinalTurnButton: red, 700 ms arming); start of main only (`mainActed`); `finalTurnFailed`, `finalTurnActive` (.ft-aura); `finalTurnFailed` match record → 0 EXP (D-042).                                                                     |
 
-Next: owner playtest, then release as 0.48.0 when asked.
+After publishing: GitHub's "Release build" workflow (tag push) failed in `dist:smoke`:
+Expand-Archive broke on the runner ("Cannot find an overload for ExtractToDirectory"). The release
+was unaffected (the workflow only drafts when no release exists). `scripts/release-smoke.mjs` now
+unpacks with Windows' tar.exe (dev 11a4a86, public 5045dfd). The owner had all 12 leftover draft
+releases (v0.27–v0.46, made by that workflow) deleted by id; 33 published releases remain.
+
+Next: owner playtest of 0.48. Desktop handover: OneDrive Desktop "VanguardSim HANDOVER 2026-11-25
+(v0.48 published).md".
 
 ## ▶ HANDOVER 2026-11-18 (later) — v0.47.0-alpha published
 

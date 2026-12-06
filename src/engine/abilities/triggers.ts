@@ -154,6 +154,9 @@ function matchTrigger(ec: EvalContext, t: TriggerCondition, e: GameEvent): Match
     case 'retired': {
       // CR 10.1.3.2: moved from the field to the drop zone.
       if (e.type !== 'CARD_MOVED' || !isFieldZone(e.from) || e.to.zone !== 'drop') return null;
+      if (t.byYou && e.by !== ec.master) return null;
+      if (t.causeFilter && (e.cause === undefined || !matches(ec, e.cause, t.causeFilter)))
+        return null;
       // the card is already in the drop zone: column filters use the circle it left
       const at =
         e.from.zone === 'circle'
@@ -361,6 +364,14 @@ function matchTrigger(ec: EvalContext, t: TriggerCondition, e: GameEvent): Match
       const hit = e.discarded.find((id) => subjectIs(ec, t.who, id, e.player));
       return hit === undefined ? null : { eventCard: hit };
     }
+    case 'removed_for_g_assist':
+      return e.type === 'CARD_MOVED' &&
+        e.reason === 'g_assist' &&
+        e.from.zone === 'hand' &&
+        e.to.zone === 'removed' &&
+        subjectIs(ec, t.who, e.instanceId, e.from.player)
+        ? { eventCard: e.instanceId }
+        : null;
     case 'g_guardian_discarded':
       return e.type === 'G_GUARDIAN_CALLED' &&
         e.discarded !== undefined &&

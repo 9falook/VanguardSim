@@ -872,6 +872,8 @@ export class SmartController implements PlayerController {
         return ['yes'];
       case 'top_or_bottom':
         return ['top'];
+      case 'look':
+        return ['ok'];
       case 'soul_or_drop':
         return ['soul']; // more soul for Soul Blast costs
       case 'name':

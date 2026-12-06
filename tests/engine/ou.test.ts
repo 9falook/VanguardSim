@@ -38,21 +38,31 @@ function withCard(id: string): DeckList {
 }
 
 describe('the OU list', () => {
-  it('v1.1: the G-BT01 playtest pool is approved, seven cards are held, the brief examples only proposed', () => {
-    expect(OU_LIST.version).toBe('1.1');
-    expect(OU_LIST.cards.map((c) => c.id)).toEqual(
-      expect.arrayContaining(['G-BT04-020', 'G-BT03-001', 'G-BT10-022']),
-    );
-    expect(OU_LIST.cards.filter((c) => c.status === 'proposed').map((c) => c.id)).toEqual([
-      'G-BT04-020',
-      'G-BT03-001',
-      'G-BT10-022',
-    ]);
+  // v1.2 (owner 2026-11-30, OG_Expanded_Era_Consolidated_Card_Pool.xlsx): every "Yes" / "Auto
+  // Included" card that is in the game is approved; the "No" cards Claude reviewed are proposed or
+  // rejected (never legal until the owner approves); the held cards stay held.
+  it('v1.2/v1.3: the workbook pool is approved, six cards are held, reviewed "No" cards are not legal', () => {
+    expect(OU_LIST.version).toBe('1.3');
     const approved = ouApproved();
-    expect(approved).toHaveLength(42);
-    expect(approved.every((id) => id.startsWith('G-BT01-'))).toBe(true);
+    // v1.3 (2026-11-30): + the workbook's Yes cards imported with PR15-PR18, + the owner's go-ahead
+    // for Claude's Include picks (Aethonic, Paccgal, Training Therapist, Nina)
+    expect(approved).toHaveLength(377);
+    expect(approved.filter((id) => id.startsWith('G-BT01-'))).toHaveLength(43);
+    // the brief's examples: two are in the workbook's pool now; Vollmond stays proposed
+    expect(approved).toEqual(expect.arrayContaining(['G-BT04-020', 'G-BT03-001']));
+    const status = (id: string) => OU_LIST.cards.find((c) => c.id === id)?.status;
+    expect(status('G-BT10-022')).toBe('proposed');
+    // the owner said No: Claude recommends some, but none is legal without the owner's approval
+    for (const id of ['G-CMB01-031', 'G-BT01-031', 'G-BT06-076', 'PR15-0321'])
+      expect(approved).toContain(id);
+    for (const id of ['G-BT05-051', 'G-BT05-072', 'G-BT02-102', 'G-BT02-014'])
+      expect(approved).not.toContain(id);
+    expect(status('G-BT02-014')).toBe('rejected');
+    // Witch / Liberator count cards on (VC) as a G unit's heart: blocked, left for the owner
+    for (const id of ['G-FC02-028', 'G-FC02-029']) expect(status(id)).toBe('proposed');
     const held = ['G-BT01-011', 'G-BT01-013', 'G-BT01-016', 'G-BT01-018', 'G-BT01-021'];
-    held.push('G-BT01-031', 'G-BT01-074');
+    // Aethonic (G-BT01-031) was approved on 2026-11-30; Anna stays held
+    held.push('G-BT01-074');
     expect(OU_LIST.cards.filter((c) => c.status === 'held').map((c) => c.id)).toEqual(held);
     for (const id of held) expect(approved).not.toContain(id);
     expect(ouApproved(OU_LIST, { includeHeld: true })).toEqual(

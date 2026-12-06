@@ -1,5 +1,42 @@
 # Changelog
 
+## 0.49.0-alpha — 2026-11-30
+
+- **Fix: "Something went wrong on screen — Unknown card ID HIDDEN" after Dark Queen of
+  Nightmareland** (and Rainbow Magician, BT03-061: same ability). The engine was right; the attack
+  preview kept adding the booster's power after she Soul-Charged and returned herself to the deck
+  mid-battle, where your view sees her as a hidden card. A booster now counts only while it is on
+  its circle (CR 7.3.1.7), for any booster that leaves the field during the battle.
+- **Fix: Circle Magus shows you the top card.** "Look at the top card … put it on top" only
+  remembered the card. Any ability that ends with looked-at cards still hidden on top of your deck,
+  not shown by one of its prompts, now shows them to you (an OK prompt; the opponent never sees
+  them). Revelation cards that already ask about the card are not shown it twice.
+- **Fix: no more card sticking out under the deck** after a bottom-of-deck effect (Murakumo, Dark
+  Irregulars, any clan). The known bottom card is a BOTTOM tag inside the pile (hover for its name
+  on Windows) instead of a tilted picture below it. Deck order and count were always right.
+- **Fix: 9K Grade 3 works in Original Era — Expanded.** The setup offered it there but the game
+  only applied it in Original Era, and the in-game Custom Rules panel showed it as off. Same limits
+  in both: printed grade 3 and printed power exactly 9000, on (VC), +1000 or +2000.
+- **Card-name search** in "Declare a card name" (Oracle Think Tank) and in any card list of 8 or
+  more (deck searches): type part of a name, any case, words in any order. It filters only the
+  cards the effect allows.
+- **OG Expanded card pool, OU list v1.2** (owner workbook "OG_Expanded_Era_Consolidated_Card_Pool"):
+  every card marked Yes / Auto Included that is in the game is now legal in Original Era —
+  Expanded (308 approved, up from 42). The cards marked No were reviewed one by one under the
+  corrected guidance (Counter Charge 2 is not an automatic exclusion): recommendations are stored as
+  "proposed" or "rejected" notes and none became legal without the owner's approval. Review files:
+  docs/ou/.
+- **G era PR cards 2015–2018** (sets PR15–PR18, shown as the G-PR collection): 172 new cards from
+  the official yearly PR lists, scripted and tested; the Japanese-only ones have unofficial English
+  (the owner's workbook names where it had them). 20 cards whose abilities the engine cannot do
+  exactly yet are imported but in no format (PR-PENDING) instead of playing with abilities missing.
+- **OU list v1.3:** the workbook's Yes cards among them are approved for Original Era — Expanded
+  (377 approved), plus Claude's Include picks on the owner's go-ahead: Energy Flame, Aethonic,
+  Paccgal, Training Therapist and Magical Yell, Nina.
+- Engine: a `removed_for_g_assist` trigger (Light Elemental, Sunny); `retired` triggers can require
+  your card's effect or cost (`byYou`) and a cause card (`causeFilter`); a shuffle forgets the cards
+  an ability looked at (no "look" prompt after it).
+
 ## 0.48.0-alpha — 2026-11-25
 
 - **Fix: the Hard CPU's perfect guards always stop the attack.** It decided "Pay the cost (Discard

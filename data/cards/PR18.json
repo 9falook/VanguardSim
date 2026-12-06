@@ -1,0 +1,1202 @@
+{
+  "set": "PR18",
+  "importedAt": "2026-11-30T23:01:14.461Z",
+  "importerVersion": 2,
+  "cards": [
+    {
+      "id": "PR18-0691",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0691",
+        "name": "忍獣 ムソウビャッコ",
+        "text": "【自】：[【カウンターブラスト】(1)，【ソウルブラスト】(1)]このユニットが(V)か(R)に登場した時、コストを払ってよい。払ったら、あなたの山札の上から７枚見て、支配能力を持つカードを１枚まで公開し、手札に加え、山札をシャッフルする。\n【自】【(R)】【Gブレイク】(1)：このユニットがヴァンガードにアタックした時、あなたの手札の枚数が相手より多いなら、そのバトル中、このユニットのパワー＋3000。",
+        "clan": "ぬばたま",
+        "race": "ワービースト",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0691.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 8000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0691"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0691",
+          "fetchedAt": "2026-11-30T22:58:55.484Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0692",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0692",
+        "name": "エスティームド・チャンピオン",
+        "text": "闘魂-【自】【(R)】【ターン1回】【Gブレイク】(1)：[【カウンターブラスト】(1)，【ソウルブラスト】(1)]あなたのカードの効果で、このユニットが【スタンド】した時、コストを払ってよい。払ったら、そのターン中、このユニットのパワーを２倍に増やす。（選んだ時のパワー分、増加する）",
+        "clan": "ノヴァグラップラー",
+        "race": "エイリアン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0692.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 7000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0692"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0692",
+          "fetchedAt": "2026-11-30T22:58:54.300Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0694",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0694",
+        "name": "刻獣 ポピンズ・ポニー",
+        "text": "【自】：このカードが(G)から退却するか、(R)かドロップゾーンから山札に置かれた時、あなたの山札の上から１枚を表でバインドしてよい。",
+        "clan": "ギアクロニクル",
+        "race": "ギアビースト/十二支刻獣",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0694.png"
+      },
+      "en": {
+        "number": "PR/0416EN",
+        "name": "Pulsar, Poppins Pony",
+        "text": "[AUTO]:When this card is retired from (GC), or put from (RC) or drop zone into your deck, you may bind the top card of your deck.",
+        "clan": "Gear Chronicle",
+        "race": "Gear Beast/Zodiac Time Beast",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0416.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 7000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0694", "PR/0416EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0694",
+          "fetchedAt": "2026-11-30T22:58:51.634Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0416EN",
+          "fetchedAt": "2026-11-04T17:35:56.682Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR18-0699",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0699",
+        "name": "宇宙勇機 グランエイダー",
+        "text": "【起】【(R)】【Gブレイク】(1)：[このユニットを【レスト】する，あなたの他のリアガード１枚を【レスト】する]あなたのヴァンガードを１枚選び、そのターン中、パワー＋10000。",
+        "clan": "ディメンジョンポリス",
+        "race": "バトロイド",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0699.png"
+      },
+      "en": {
+        "number": "PR/0413EN",
+        "name": "Cosmic Hero, Grandaider",
+        "text": "[ACT](RC)[Generation Break 1]:[[Rest] this unit & Rest] one of your other rear-guards] Choose one of your vanguards, and it gets [Power] +10000 until end of turn.",
+        "clan": "Dimension Police",
+        "race": "Battleroid",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0413.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 7000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0699", "PR/0413EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0699",
+          "fetchedAt": "2026-11-30T22:58:47.985Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0413EN",
+          "fetchedAt": "2026-11-04T17:35:52.966Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR18-0701",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0701",
+        "name": "あいさいちゃん2018",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0701.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0701"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0701",
+          "fetchedAt": "2026-11-30T22:57:55.231Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0702",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0702",
+        "name": "モーニング・タイマー",
+        "text": "【自】【(R)】：[このユニットを退却させる]あなたのバトルフェイズ開始時、コストを払ってよい。払ったら、あなたのリアガードすべてを【スタンド】する。",
+        "clan": "ノヴァグラップラー",
+        "race": "ワーカロイド",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0702.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 7000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0702"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0702",
+          "fetchedAt": "2026-11-30T22:57:27.611Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0703",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0703",
+        "name": "インブリウム・ドラゴン",
+        "text": "【永】【(R)】【Gブレイク】(1)：あなたのターン中、相手のリアガードがいないなら、このユニットのパワー＋10000。",
+        "clan": "リンクジョーカー",
+        "race": "サイバードラゴン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0703.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 9000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0703"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0703",
+          "fetchedAt": "2026-11-30T22:57:24.468Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0704",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0704",
+        "name": "Chouchou パラル",
+        "text": "【自】【(V)/(R)】【ターン1回】：[【カウンターブラスト】(1)]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、あなたの他のリアガードを１枚選び、手札に戻し、相手のリアガードを１枚選び、相手はそのユニットを自分の手札に戻す。",
+        "clan": "バミューダ△",
+        "race": "マーメイド",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0704.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 3,
+      "power": 11000,
+      "shield": 0,
+      "critical": 1,
+      "skillIcon": "twin_drive",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0704"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0704",
+          "fetchedAt": "2026-11-30T22:58:28.952Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0705",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0705",
+        "name": "Chouchou アリム",
+        "text": "【自】【(R)】【ターン1回】【Gブレイク】(1)：[【ソウルブラスト】(1)]あなたのカードの効果で、あなたの他のリアガードが山札に置かれた時、コストを払ってよい。払ったら、【カウンターチャージ】(1)。",
+        "clan": "バミューダ△",
+        "race": "マーメイド",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0705.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 6000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0705"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0705",
+          "fetchedAt": "2026-11-30T22:58:27.785Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0706",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0706",
+        "name": "Chouchou ナナネ",
+        "text": "【自】【(R)】【ターン1回】：あなたの他のリアガードが山札に置かれた時、そのターン中、このユニットのパワー＋3000。",
+        "clan": "バミューダ△",
+        "race": "マーメイド",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0706.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 9000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0706"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0706",
+          "fetchedAt": "2026-11-30T22:58:26.364Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0707",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0707",
+        "name": "ソウ",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0707.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 3,
+      "power": 333,
+      "shield": 0,
+      "critical": 1,
+      "skillIcon": "triple_drive",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0707"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0707",
+          "fetchedAt": "2026-11-30T22:58:25.619Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0708",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0708",
+        "name": "ユリア",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0708.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 3,
+      "power": 333,
+      "shield": 0,
+      "critical": 1,
+      "skillIcon": "triple_drive",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0708"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0708",
+          "fetchedAt": "2026-11-30T22:58:23.696Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0709",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0709",
+        "name": "モーリス",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0709.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 3,
+      "power": 333,
+      "shield": 0,
+      "critical": 1,
+      "skillIcon": "triple_drive",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0709"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0709",
+          "fetchedAt": "2026-11-30T22:58:22.534Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0710",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0710",
+        "name": "美景",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0710.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 3,
+      "power": 333,
+      "shield": 0,
+      "critical": 1,
+      "skillIcon": "triple_drive",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0710"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0710",
+          "fetchedAt": "2026-11-30T22:58:21.370Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0711",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0711",
+        "name": "フィン",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0711.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 3,
+      "power": 333,
+      "shield": 0,
+      "critical": 1,
+      "skillIcon": "triple_drive",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0711"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0711",
+          "fetchedAt": "2026-11-30T22:58:20.625Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0712",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0712",
+        "name": "エマ",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0712.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 3,
+      "power": 333,
+      "shield": 0,
+      "critical": 1,
+      "skillIcon": "triple_drive",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0712"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0712",
+          "fetchedAt": "2026-11-30T22:58:19.436Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0713",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0713",
+        "name": "フェリシテイト・タロー",
+        "text": "【自】：天啓-(R)（指定サークルに登場時、山札の上を見て、そのカードをソウルに置いてよい。置いたら、あなたの【スタンド】のリアガードを１枚【レスト】する）\n【起】【(R)】：[【カウンターブラスト】(1)，このユニットを山札の下に置く]あなたの山札の上から１枚見て、山札の上かソウルに置く。あなたのユニットを１枚選び、そのターン中、パワー＋5000。",
+        "clan": "ジェネシス",
+        "race": "ハイビースト",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0713.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 9000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0713"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0713",
+          "fetchedAt": "2026-11-30T22:58:12.395Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0714",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0714",
+        "name": "なかのん",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ドリアード",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0714.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0714"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0714",
+          "fetchedAt": "2026-11-30T22:57:54.062Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0715",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0715",
+        "name": "ファイアワークフェニックス",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ハイビースト",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0715.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0715"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0715",
+          "fetchedAt": "2026-11-30T22:57:52.881Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0737",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0737",
+        "name": "バトルシスター ぽるぼろん",
+        "text": "アップデート：シールド、トリガー\n【自】：【Ｇガーディアン】をコールするコストで、このカードを手札から捨てた時、【コスト】[このカードを表でバインドする，ドロップゾーンから他の【治】トリガーを１枚選び、表でバインドする]ことで、【カウンターチャージ】(1)か【ソウルチャージ】(1)。",
+        "clan": "オラクルシンクタンク",
+        "race": "エルフ",
+        "image": "/wordpress/wp-content/images/cardlist/D-PV01UP/pr_0737up.png"
+      },
+      "en": {
+        "number": "PR/0448EN",
+        "name": "Battle Sister, Polvoron",
+        "text": "[AUTO]:When this card is discarded from hand for the cost of calling a [G Guardian], [COST][bind this card face up & choose another card with \"[Heal] Heal\" from your drop zone, and bind it face up], and [Counter-Charge 1] or [Soul-Charge 1].",
+        "clan": "Oracle Think Tank",
+        "race": "Elf",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0448.png"
+      },
+      "cardType": "trigger_unit",
+      "grade": 0,
+      "power": 4000,
+      "shield": 10000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": "heal",
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0737", "PR/0448EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0737",
+          "fetchedAt": "2026-11-30T22:58:07.783Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0448EN",
+          "fetchedAt": "2026-11-04T17:36:32.425Z",
+          "regulation": "G-Regulation"
+        },
+        "enArchive": {
+          "url": "https://web.archive.org/web/20191023173917/https://en.cf-vanguard.com/cardlist/?cardno=PR/0448EN",
+          "fetchedAt": "2019-10-23T17:39:17Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": [],
+        "updatedText": "Updated: Shield, Trigger\n[AUTO]:When this card is discarded from hand for the cost of calling a [G Guardian], [COST][bind this card face up & choose another card with \"[Heal] Heal\" from your drop zone, and bind it face up], and [Counter-Charge 1] or [Soul-Charge 1]."
+      }
+    },
+    {
+      "id": "PR18-0738",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0738",
+        "name": "豊穣の抹消者 ヨウキ",
+        "text": "アップデート：シールド、トリガー\n【自】：【Ｇガーディアン】をコールするコストで、このカードを手札から捨てた時、【コスト】[このカードを表でバインドする，ドロップゾーンから他の【治】トリガーを１枚選び、表でバインドする]ことで、【カウンターチャージ】(1)か【ソウルチャージ】(1)。",
+        "clan": "なるかみ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/D-PV01UP/pr_0738up.png"
+      },
+      "en": {
+        "number": "PR/0451EN",
+        "name": "Fertility Eradicator, Youki",
+        "text": "[AUTO]:[Bind this card face up & Choose another card with \"Heal\" from your drop zone, and bind it face up] When this card is discarded from your hand for the cost of calling a [G Guardian], you may pay the cost. If you do, [Counter-Charge 1] or [Soul-Charge 1].",
+        "clan": "Narukami",
+        "race": "Human",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0451.png"
+      },
+      "cardType": "trigger_unit",
+      "grade": 0,
+      "power": 4000,
+      "shield": 15000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": "heal",
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0738", "PR/0451EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0738",
+          "fetchedAt": "2026-11-30T22:58:06.619Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0451EN",
+          "fetchedAt": "2026-11-04T17:36:35.737Z",
+          "regulation": "G-Regulation"
+        },
+        "enArchive": {
+          "url": "https://web.archive.org/web/20191121204553/https://cardfight.fandom.com/wiki/Fertility_Eradicator,_Youki",
+          "fetchedAt": "2019-11-21T20:45:53.000Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": [],
+        "updatedText": "Updated: Shield, Trigger\n[AUTO]:When this card is discarded from hand for the cost of calling a [G Guardian], [COST][bind this card face up & choose another card with \"[Heal] Heal\" from your drop zone, and bind it face up], and [Counter-Charge 1] or [Soul-Charge 1]."
+      }
+    },
+    {
+      "id": "PR18-0739",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0739",
+        "name": "ホッピング・バルーン",
+        "text": "アップデート：シールド、トリガー\n【自】：【Ｇガーディアン】をコールするコストで、このカードを手札から捨てた時、【コスト】[このカードを表でバインドする，ドロップゾーンから他の【治】トリガーを１枚選び、表でバインドする]ことで、【カウンターチャージ】(1)か【ソウルチャージ】(1)。",
+        "clan": "ペイルムーン",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/D-PV01UP/pr_0739up.png"
+      },
+      "en": {
+        "number": "PR/0452EN",
+        "name": "Hopping Balloon",
+        "text": "[AUTO]:When this card is discarded from hand for the cost of calling a [G Guardian], [COST][bind this card face up & choose another card with \"[Heal] Heal\" from your drop zone, and bind it face up], and [Counter-Charge 1] or [Soul-Charge 1].",
+        "clan": "Pale Moon",
+        "race": "Human",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0452.png"
+      },
+      "cardType": "trigger_unit",
+      "grade": 0,
+      "power": 4000,
+      "shield": 10000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": "heal",
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0739", "PR/0452EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0739",
+          "fetchedAt": "2026-11-30T22:58:04.491Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0452EN",
+          "fetchedAt": "2026-11-04T17:36:36.969Z",
+          "regulation": "G-Regulation"
+        },
+        "enArchive": {
+          "url": "https://web.archive.org/web/20191114213000/https://en.cf-vanguard.com/cardlist/?cardno=PR/0452EN",
+          "fetchedAt": "2019-11-14T21:30:00Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": [],
+        "updatedText": "Updated: Shield, Trigger\n[AUTO]:When this card is discarded from hand for the cost of calling a [G Guardian], [COST][bind this card face up & choose another card with \"[Heal] Heal\" from your drop zone, and bind it face up], and [Counter-Charge 1] or [Soul-Charge 1]."
+      }
+    },
+    {
+      "id": "PR18-0740",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0740",
+        "name": "お化けのでゅーい",
+        "text": "アップデート：シールド、トリガー\n【自】：【Ｇガーディアン】をコールするコストで、このカードを手札から捨てた時、【コスト】[このカードを表でバインドする，ドロップゾーンから他の【治】トリガーを１枚選び、表でバインドする]ことで、【カウンターチャージ】(1)か【ソウルチャージ】(1)。",
+        "clan": "グランブルー",
+        "race": "ゴースト",
+        "image": "/wordpress/wp-content/images/cardlist/D-PV01UP/pr_0740up.png"
+      },
+      "en": {
+        "number": "PR/0449EN",
+        "name": "Dewey the Ghostie",
+        "text": "[AUTO]:When this card is discarded from hand for the cost of calling a [G Guardian], [COST][bind this card face up & choose another card with \"[Heal] Heal\" from your drop zone, and bind it face up], and [Counter-Charge 1] or [Soul-Charge 1].",
+        "clan": "Granblue",
+        "race": "Ghost",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0449.png"
+      },
+      "cardType": "trigger_unit",
+      "grade": 0,
+      "power": 4000,
+      "shield": 10000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": "heal",
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0740", "PR/0449EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0740",
+          "fetchedAt": "2026-11-30T22:58:03.289Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0449EN",
+          "fetchedAt": "2026-11-04T17:36:33.596Z",
+          "regulation": "G-Regulation"
+        },
+        "enArchive": {
+          "url": "https://web.archive.org/web/20190916161159/https://en.cf-vanguard.com/cardlist/?cardno=PR/0449EN",
+          "fetchedAt": "2019-09-16T16:11:59Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": [],
+        "updatedText": "Updated: Shield, Trigger\n[AUTO]:When this card is discarded from hand for the cost of calling a [G Guardian], [COST][bind this card face up & choose another card with \"[Heal] Heal\" from your drop zone, and bind it face up], and [Counter-Charge 1] or [Soul-Charge 1]."
+      }
+    },
+    {
+      "id": "PR18-0749",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0749",
+        "name": "シンバル・モンキー",
+        "text": "【Ｇガーディアン】-相手ターンのガードステップ-【コスト】[手札から【治】を１枚捨てる]ことで、裏のこのカードを(G)にコールする。\n【自】【(G)】：登場時、そのターン中、他のユニットすべてのパワー－5000。",
+        "clan": "グレートネイチャー",
+        "race": "ハイビースト",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0749.png"
+      },
+      "en": null,
+      "cardType": "g_unit",
+      "grade": 4,
+      "power": 0,
+      "shield": 15000,
+      "critical": 0,
+      "skillIcon": null,
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0749"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0749",
+          "fetchedAt": "2026-11-30T22:57:06.865Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0750",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0750",
+        "name": "熊時計",
+        "text": "【Ｇガーディアン】-相手ターンのガードステップ-【コスト】[手札から【治】を１枚捨てる]ことで、裏のこのカードを(G)にコールする。\n【永】【Ｇゾーン】【Gブレイク】(1)：裏のこのカードは『グレードが合計３以上になるようにリアガードを１枚以上バインドする』でもコールできる。\n【自】【(G)】：登場時、コールするコストでバインドされたカード１枚につき、このユニットのシールド＋5000。",
+        "clan": "ギアクロニクル",
+        "race": "ギアビースト",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0750.png"
+      },
+      "en": null,
+      "cardType": "g_unit",
+      "grade": 4,
+      "power": 0,
+      "shield": 15000,
+      "critical": 0,
+      "skillIcon": null,
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0750"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0750",
+          "fetchedAt": "2026-11-30T22:57:06.114Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR18-0751",
+      "set": "PR18",
+      "jp": {
+        "number": "PR/0751",
+        "name": "暴餓の魔忍獣 モウス",
+        "text": "【Ｇガーディアン】-相手ターンのガードステップ-【コスト】[手札から【治】を１枚捨てる]ことで、裏のこのカードを(G)にコールする。\n【自】【(G)】：登場時、あなたの手札が２枚以下なら、そのバトル中、このユニットのシールド＋15000。",
+        "clan": "ぬばたま",
+        "race": "ワービースト",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0751.png"
+      },
+      "en": null,
+      "cardType": "g_unit",
+      "grade": 4,
+      "power": 0,
+      "shield": 15000,
+      "critical": 0,
+      "skillIcon": null,
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0751"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0751",
+          "fetchedAt": "2026-11-30T22:57:04.926Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    }
+  ],
+  "reprints": [
+    {
+      "number": "PR/0664",
+      "id": "PR17-0660"
+    },
+    {
+      "number": "PR/0665",
+      "id": "PR17-0661"
+    },
+    {
+      "number": "PR/0666",
+      "id": "PR17-0662"
+    },
+    {
+      "number": "PR/0667",
+      "id": "PR17-0663"
+    },
+    {
+      "number": "PR/0689",
+      "id": "G-CHB01-012"
+    },
+    {
+      "number": "PR/0690",
+      "id": "BT15-021"
+    },
+    {
+      "number": "PR/0693",
+      "id": "PR15-0319"
+    },
+    {
+      "number": "PR/0695",
+      "id": "G-CHB02-017"
+    },
+    {
+      "number": "PR/0696",
+      "id": "G-BT09-014"
+    },
+    {
+      "number": "PR/0697",
+      "id": "G-BT11-024"
+    },
+    {
+      "number": "PR/0698",
+      "id": "G-CB05-019"
+    },
+    {
+      "number": "PR/0700",
+      "id": "G-TD10-003"
+    },
+    {
+      "number": "PR/0716",
+      "id": "PR15-0321"
+    },
+    {
+      "number": "PR/0717",
+      "id": "PR16-0401"
+    },
+    {
+      "number": "PR/0718",
+      "id": "G-CHB01-017"
+    },
+    {
+      "number": "PR/0719",
+      "id": "G-CHB01-017"
+    },
+    {
+      "number": "PR/0720",
+      "id": "G-FC03-049"
+    },
+    {
+      "number": "PR/0721",
+      "id": "G-BT07-016"
+    },
+    {
+      "number": "PR/0722",
+      "id": "G-CHB02-004"
+    },
+    {
+      "number": "PR/0723",
+      "id": "G-BT13-047"
+    },
+    {
+      "number": "PR/0724",
+      "id": "G-LD01-001"
+    },
+    {
+      "number": "PR/0725",
+      "id": "G-BT06-024"
+    },
+    {
+      "number": "PR/0726",
+      "id": "G-BT01-032"
+    },
+    {
+      "number": "PR/0727",
+      "id": "G-BT14-098"
+    },
+    {
+      "number": "PR/0728",
+      "id": "G-EB02-009"
+    },
+    {
+      "number": "PR/0729",
+      "id": "G-BT14-013"
+    },
+    {
+      "number": "PR/0730",
+      "id": "G-BT12-012"
+    },
+    {
+      "number": "PR/0731",
+      "id": "G-BT14-006"
+    },
+    {
+      "number": "PR/0732",
+      "id": "G-BT13-006"
+    },
+    {
+      "number": "PR/0733",
+      "id": "G-BT12-008"
+    },
+    {
+      "number": "PR/0734",
+      "id": "G-BT14-014"
+    },
+    {
+      "number": "PR/0735",
+      "id": "G-BT14-008"
+    },
+    {
+      "number": "PR/0736",
+      "id": "G-BT10-006"
+    },
+    {
+      "number": "PR/0741",
+      "id": "G-EB02-002"
+    },
+    {
+      "number": "PR/0742",
+      "id": "G-TCB01-003"
+    },
+    {
+      "number": "PR/0743",
+      "id": "G-TCB01-006"
+    },
+    {
+      "number": "PR/0744",
+      "id": "G-CB07-044"
+    },
+    {
+      "number": "PR/0745",
+      "id": "G-CB07-024"
+    },
+    {
+      "number": "PR/0746",
+      "id": "G-BT12-029"
+    },
+    {
+      "number": "PR/0747",
+      "id": "G-CB02-020"
+    },
+    {
+      "number": "PR/0748",
+      "id": "G-BT03-054"
+    },
+    {
+      "number": "PR/0752",
+      "id": "G-LD03-004"
+    },
+    {
+      "number": "PR/0753",
+      "id": "G-LD03-004"
+    }
+  ],
+  "enOnly": []
+}

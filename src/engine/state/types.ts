@@ -349,7 +349,12 @@ export interface PendingChoice {
     /** A card name to declare (options are card names). */
     | 'name'
     /** Delayed Legion: where the Legion Mate goes (options 'soul', 'drop'). */
-    | 'soul_or_drop';
+    | 'soul_or_drop'
+    /**
+     * Cards the player looked at (`shown`) that no other prompt showed them, before the ability
+     * ends (Circle Magus, owner feedback 2026-11-30). One option, 'ok'.
+     */
+    | 'look';
   /**
    * Card instance IDs, or 'yes'/'no', circle names, standby IDs, or `${instanceId}/${abilityId}`
    * (kind 'ability'), depending on `kind`.
@@ -382,7 +387,7 @@ export interface CustomRules {
    */
   readonly delayedLegion?: boolean;
   /**
-   * 9K grade 3 (the user's house rule C1, Original era only): the vanguard whose printed grade is 3
+   * 9K grade 3 (the user's house rule C1, both Original era formats): the vanguard whose printed grade is 3
    * and printed power exactly 9000 gets this much power while it is on (VC). Eligibility comes from
    * the card's printed values, never from its current power. In legion, the leader only.
    */

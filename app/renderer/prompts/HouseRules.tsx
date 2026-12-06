@@ -26,8 +26,13 @@ export function houseRules(view: GameState): RuleLine[] {
     },
     {
       name: '9K Grade 3',
-      on: !!r.nineKGrade3 && original,
-      value: !original ? 'Original era only' : r.nineKGrade3 ? `+${r.nineKGrade3} power` : 'Off',
+      // both Original era formats (owner feedback 2026-11-30: Expanded showed it as off)
+      on: !!r.nineKGrade3 && originalFormats,
+      value: !originalFormats
+        ? 'Original era only'
+        : r.nineKGrade3
+          ? `+${r.nineKGrade3} power`
+          : 'Off',
       help: 'A vanguard with printed grade 3 and printed power exactly 9000 gets the bonus on the vanguard circle.',
     },
     {

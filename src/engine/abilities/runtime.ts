@@ -3,7 +3,7 @@
  * and the interpreter for effect steps. An ability resolves inside a Frame; its steps are queued
  * as atomic tasks so no check timing interrupts it, and any step may pause for a choice.
  */
-import { ask } from '../game/choice';
+import { ask, SHOWN } from '../game/choice';
 import { nextInt } from '../rng';
 import { emit, type Draft } from '../game/context';
 import type { EngineContext } from '../game/context';
@@ -1648,6 +1648,8 @@ export function runStep(d: Draft, task: Extract<Task, { kind: 'step' }>): boolea
       return true;
     case 'shuffle': {
       shuffleDeck(d, frame.master, frame.master);
+      // the cards looked at are no longer known to be on top (`look`, showLooked)
+      delete frame.bindings[LOOKED];
       const f = s.turnFlags;
       if (!(f.shuffledByEffect ?? []).includes(frame.master))
         f.shuffledByEffect = [...(f.shuffledByEffect ?? []), frame.master];
@@ -1923,6 +1925,39 @@ function dominate(d: Draft, units: readonly InstanceId[], frame: Frame): void {
     card.dominatedIn = frame.id;
   }
   emit(d, { type: 'DOMINATED', player: frame.master, instanceIds: units });
+}
+
+/**
+ * "Look at the top card of your deck, and put that card on top" (Circle Magus): the master looked
+ * at cards that are still hidden in their deck and no prompt of this ability showed them. Before
+ * the ability ends they see them (`look`, shown to the master only, view.ts). Owner feedback
+ * 2026-11-30: the log said the ability resolved, but the card was never shown.
+ */
+export function showLooked(d: Draft, task: Extract<Task, { kind: 'end_frame' }>): boolean {
+  const s = d.state;
+  const frame = s.frames.find((f) => f.id === task.frame);
+  if (!frame) return true;
+  const shown = new Set(frame.bindings[SHOWN] ?? []);
+  const looked = frame.bindings[LOOKED] ?? [];
+  // still on top of the deck (not drawn, moved or shuffled away), and not shown by a prompt yet
+  const top = s.players[frame.master].deck.slice(0, looked.length);
+  const unseen = looked.filter((id) => top.includes(id) && !shown.has(id));
+  if (unseen.length === 0) return true;
+  return (
+    ask(d, task, {
+      player: frame.master,
+      kind: 'look',
+      options: ['ok'],
+      // min 0: a single required option would be answered automatically, and never shown
+      min: 0,
+      max: 1,
+      prompt:
+        unseen.length === 1
+          ? 'You look at the top card of your deck'
+          : `You look at the top ${unseen.length} cards of your deck`,
+      shown: unseen,
+    }) !== null
+  );
 }
 
 export function endFrame(d: Draft, frameId: number): void {

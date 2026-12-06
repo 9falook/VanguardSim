@@ -59,7 +59,31 @@ The original planning documents (the blueprint) are copied into `docs/blueprint/
 - `docs/research/sources/` — official Comprehensive Rules PDFs + extracted text (ver. 1.29 is the target, ver. 1.19 for comparison). Git-ignored and not redistributed (D-025): see `docs/research/README.md`.
   Grep the `.txt` for rule numbers.
 
-## Latest (2026-11-18): v0.47.0-alpha published
+## Latest (2026-11-30, later): PR15–PR18 on branch sets/g-pr15-18 (unpublished)
+
+The 2015–2018 PR lists as G era promos (collection G-PR, 172 cards; 20 pending in PR-PENDING, in no
+format, until the engine can do their abilities) and OU list v1.3 (373 approved). Read "HANDOVER
+2026-11-30 (later)" at the top of `docs/NEXT_SESSION.md`. The branch builds on
+fix/feedback-2026-11-30: merge both, then release.
+
+## Earlier (2026-11-30): owner feedback on branch fix/feedback-2026-11-30 (unpublished)
+
+Dark Queen HIDDEN crash (attack preview booster), `look` choice for unseen looked-at cards
+(Circle Magus), BOTTOM tag instead of the protruding deck picture, 9K Grade 3 in OG Expanded,
+card-name search (prompts/CardSearch.tsx), OU list v1.2 (308 approved) with a per-card review of
+the owner's "No" cards in docs/ou/. Read "HANDOVER 2026-11-30" at the top of `docs/NEXT_SESSION.md`.
+Waiting on the owner: final decisions in docs/ou/OG_Expanded_Review_2026-11-30.csv; next big job is
+importing the 120 workbook cards not in the game (G-era PR, MB, G-RC01).
+
+## Earlier (2026-11-25): v0.48.0-alpha published
+
+From the owner's feedback file: Hard AI perfect guards always resolve, Stride in Legion
+(`activeLegion`), Raging Rapt Dragon/Reit re-stride (`restrideCopy`), Gyze art (`F` suffix),
+Final Turn timing/button/Failed banner/aura and 0 EXP for a loss after declaring (D-042). Read the
+"HANDOVER 2026-11-25" section at the top of `docs/NEXT_SESSION.md` and the OneDrive Desktop
+"VanguardSim HANDOVER 2026-11-25 (v0.48 published).md". Next: the owner's playtest.
+
+## Earlier (2026-11-18): v0.47.0-alpha published
 
 v0.46 (portrait battles, card motion, Neon Gyze, Online Code diagnosis + Cloudflare TURN relay built
 but off, 13 engine gaps) and v0.47 (Dominate guard fix, Lady Healer G guardian, Revelation shows its

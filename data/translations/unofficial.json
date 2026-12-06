@@ -832,6 +832,576 @@
       "text": "[CONT](Hand):If you have a vanguard with \"Machining\" in its card name, while you are paying the cost for [Stride], this card may be discarded as a grade 3.\n[AUTO]:[Soul-Blast 1] When this card is discarded from your hand for the cost of [Stride] of a G unit with \"Machining\" in its original card name, you may pay the cost. If you do, choose one of your opponent's rear-guards, and that unit cannot [Stand] during your opponent's next stand phase.",
       "clan": "Megacolony",
       "race": "Insect"
+    },
+    "PR15-0308": {
+      "name": "Demonic Beast, Degoru",
+      "text": "[ACT](VC/RC):[Counter-Blast 2] This unit gets [Power] +4000 until end of turn.",
+      "clan": "Etranger",
+      "race": "Demon"
+    },
+    "PR15-0309": {
+      "name": "Humanoid Magical Tool, Ago",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Demon"
+    },
+    "PR15-0310": {
+      "name": "Golden Knight, Garo Sho",
+      "text": "[AUTO](VC)[Limit-Break 4](This ability is active if you have four or more damage):When this unit attacks a vanguard, this unit gets [Power] +5000 until end of that battle.\n[CONT](VC):If you have a card named \"Golden Knight, Garo\" in your soul, this unit gets [Power] +1000.",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR15-0334": {
+      "name": "Osaka Spokesman Lieutenant Governor Mozuyan",
+      "text": "[AUTO]:When this unit is put into the drop zone from (GC), put this card into your soul.",
+      "clan": "Etranger",
+      "race": "High Beast"
+    },
+    "PR15-0338": {
+      "name": "Geisharaizer",
+      "text": "",
+      "clan": "Nova Grappler",
+      "race": "Battroid"
+    },
+    "PR15-0346": {
+      "name": "A (Daily) Blue Vote! Vangaro",
+      "text": "[AUTO]:When this unit is put into the drop zone from (GC), put this card into your soul.",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR15-0352": {
+      "name": "KIRIMI-chan.",
+      "text": "[AUTO]:When this unit is put into the drop zone from (GC), put this card into your soul.",
+      "clan": "Etranger",
+      "race": "Salmon Fillet"
+    },
+    "PR15-0353": {
+      "name": "Escort Ship \"Izumo\"",
+      "text": "",
+      "clan": "Etranger",
+      "race": "JMSDF"
+    },
+    "PR15-0374": {
+      "name": "Sage of Transition, Lyron",
+      "text": "[AUTO]:[Soul-Blast 2] When this unit is placed on (RC), you may pay the cost. If you do, draw a card.",
+      "clan": "Royal Paladin",
+      "race": "Giant"
+    },
+    "PR16-0379": {
+      "name": "Dragon Knight, Rulen",
+      "text": "[AUTO][Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone):When this unit intercepts, choose one of your vanguards, and until end of that battle, it gets \"[AUTO](VC):At the end of the battle that this unit was attacked, if the attack did not hit, choose one of your opponent's rear-guards at [Rest], and retire it.\".",
+      "clan": "Kagero",
+      "race": "Human"
+    },
+    "PR16-0381": {
+      "name": "Role of Aichi Sendou, Shunya Ohira",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR16-0382": {
+      "name": "Role of Toshiki Kai, Kento",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR16-0383": {
+      "name": "Role of Ren Suzugamori, Toshiyuki Someya",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR16-0384": {
+      "name": "Role of Kourin Tatsunagi, Suzuko Mimori",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR16-0389": {
+      "name": "Sanctuary Guard, DAIGO",
+      "text": "[Stride](Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] [Stride] this card on your (VC) from face down.",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR16-0396": {
+      "name": "Raven-haired Ezel",
+      "text": "[AUTO][Limit-Break 5](This ability is active if you have five or more damage):When this unit is placed on (VC) by riding from a grade 3 or greater unit with \"Ezel\" in its card name, until end of turn, this unit gets [Power] +10000, and your opponent cannot call cards other than grade 1 from hand to (GC).",
+      "clan": "Gold Paladin",
+      "race": "Human"
+    },
+    "PR16-0397": {
+      "name": "Excite Battle Sister, Gelato",
+      "text": "[Stride](Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] [Stride] this card on your (VC) from face down.\n[AUTO]:[Soul-Blast 1] When this unit is placed on (VC), if you have a heart card with \"Battle Sister\" in its card name, you may pay the cost. If you do, look at the same number of cards from the top of your deck as the number of your units with \"Battle Sister\" in its card name, search for a card from among them, put it into your hand, and put the rest on the bottom of your deck in any order.",
+      "clan": "Oracle Think Tank",
+      "race": "Elf"
+    },
+    "PR16-0432": {
+      "name": "Zippy Zippy Worker",
+      "text": "[AUTO]:When this unit is placed on (RC), you may have this unit get grade -1 until end of turn.\n[AUTO]:When this unit is placed on (RC), you may have this unit get grade +1 until end of turn.",
+      "clan": "Gear Chronicle",
+      "race": "Workeroid"
+    },
+    "PR16-0433": {
+      "name": "Steam Maiden, Kullasina",
+      "text": "[AUTO]:When this unit is placed on (RC), all fighters choose a card from their drop zone, and may return it to their deck. If they do, they shuffle their deck. If all fighters returned a card to their deck, [Counter-Charge 1].",
+      "clan": "Gear Chronicle",
+      "race": "Gearoid"
+    },
+    "PR16-0440": {
+      "name": "Spacetime Colossus of Heavenly Thunder Impact",
+      "text": "[Stride](Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] [Stride] this card on your (VC) from face down.\n[AUTO]:[Counter-Blast 1] When this unit is put into your G zone from (VC), you may pay the cost. If you do, choose up to one other face up card from your G zone, and turn it face down.",
+      "clan": "Gear Chronicle",
+      "race": "Gear Colossus"
+    },
+    "PR16-0444": {
+      "name": "Player of the Holy Harp, Nimane",
+      "text": "[CONT](GC)Unite (Active if you have called two or more units to (RC) or (GC) during this turn):This unit gets [Shield] +5000.",
+      "clan": "Gold Paladin",
+      "race": "Human"
+    },
+    "PR16-0445": {
+      "name": "Resounding Koto Melody, Mikoto",
+      "text": "[AUTO][Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone):When this unit is placed on (RC), choose up to one grade 1 or less card from your hand, and call it to (RC) in the same column as this unit.\n[AUTO]:[Counter-Blast 1] When this unit is returned to your hand from (RC), you may pay the cost. If you do, choose one of your units in the back row, and return it to your hand.",
+      "clan": "Bermuda Triangle",
+      "race": "Mermaid"
+    },
+    "PR16-0446": {
+      "name": "Wind-slicing Stealth Rogue, Arashima",
+      "text": "Shadowstitch-[AUTO](RC):[Counter-Blast 1 & Soul-Blast 1] At the end of the battle that this unit attacked a vanguard, if the attack did not hit, you may pay the cost. If you do, return this unit to your hand.",
+      "clan": "Murakumo",
+      "race": "Demon"
+    },
+    "PR16-0447": {
+      "name": "Black-spotted Flash Gun, Papilrae",
+      "text": "[AUTO]:When this unit is placed on (RC), choose one of your other units in the same column as this unit, and it gets [Power] +2000 until end of turn. Then, if that unit has the dark device ability, choose one of your units, and it gets [Power] +2000 until end of turn.",
+      "clan": "Megacolony",
+      "race": "Insect"
+    },
+    "PR16-0477": {
+      "name": "Stripping Shadow",
+      "text": "[AUTO](RC):When your other unit is placed on (RC) from your soul, this unit gets [Power] +1000 until end of turn. Then, if it was placed due to the effect of a magia ability, this unit gets [Power] +1000 until end of turn.",
+      "clan": "Pale Moon",
+      "race": "Human"
+    },
+    "PR16-0478": {
+      "name": "Forbidden Evil Eye, Bran",
+      "text": "[AUTO](RC)[Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone):[Counter-Blast 1] When this unit's attack hits a vanguard, you may pay the cost. If you do, draw a card.",
+      "clan": "Shadow Paladin",
+      "race": "Elf"
+    },
+    "PR16-0480": {
+      "name": "Arc Saver Dragon",
+      "text": "[AUTO](VC):[Counter-Blast 3 & Soul-Blast 3] At the beginning of your main phase, you may pay the cost. If you do, choose up to one card each from your deck, soul, drop zone, and damage zone, up to a total of three cards, call them to separate (RC), and shuffle your deck.\n[CONT]:This card cannot be called to (RC). (It cannot be superior called as well)",
+      "clan": "Royal Paladin",
+      "race": "Cosmo Dragon"
+    },
+    "PR16-0481": {
+      "name": "Mike the Shipwright",
+      "text": "[CONT]:You may have up to sixteen \"Mike the Shipwright\" in your deck.\n[ACT](VC/RC):[Choose one of your other \"Mike the Shipwright\" on (RC), and put it into your soul] Increase this unit's [Power] by this unit's [Power] until end of turn.",
+      "clan": "Granblue",
+      "race": "Skeleton"
+    },
+    "PR16-0482": {
+      "name": "Gadget Maiden Maki",
+      "text": "[AUTO]:When this unit is placed on (VC) or (RC), [Soul-Charge 1].",
+      "clan": "Gear Chronicle",
+      "race": "Gearoid"
+    },
+    "PR16-0486": {
+      "name": "Steam Soldier, Gigil",
+      "text": "Time Leap-[AUTO](RC)[Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone):When this unit's attack hits a vanguard, choose one of your other rear-guards, and you may time leap it. The unit called from your deck by this effect can only be called to the (RC) this unit is on. (Bind it, call a grade +1 card from your deck, and shuffle your deck. At the end of the turn, put the called unit on the bottom of your deck, and call the bound card)",
+      "clan": "Gear Chronicle",
+      "race": "Gearoid"
+    },
+    "PR16-0490": {
+      "name": "Aisai-san",
+      "text": "[AUTO]:When this unit is put into the drop zone from (GC), put this card into your soul.",
+      "clan": "Etranger",
+      "race": "Dryad"
+    },
+    "PR16-0491": {
+      "name": "Aisai-chan",
+      "text": "[ACT](VC/RC):[Counter-Blast 1] This unit gets [Power] +1000 until end of turn.",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR16-0521": {
+      "name": "Supreme Time Dragon, Altered Dragon",
+      "text": "[Stride](Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] [Stride] this card on your (VC) from face down.\n[CONT]:You may also pay the cost of [Stride] for this card with \"[Counter-Blast 1] & Choose a <Gear Colossus> or <Zodiac Time Beast> from your hand, and bind it face up\".\n[ACT](VC)[1/Turn]:[Choose a face down card from your G zone, and turn it face up] Look at five cards from the top of your deck, search for up to two cards from among them, bind them face up, shuffle your deck, and this unit gets [Power] +2000 until end of turn for each card in your bind zone. If you have five or more cards in your bind zone, [Counter-Charge 1].",
+      "clan": "Gear Chronicle",
+      "race": "Gear Colossus"
+    },
+    "PR17-0585": {
+      "name": "Raychell",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0587": {
+      "name": "Aisai-chan 2017",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0592": {
+      "name": "Role of Misaki Tokura, Ami Noujou (Nogizaka46)",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0593": {
+      "name": "Role of Kamui Katsuragi, Shinta Souma",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0594": {
+      "name": "Role of Taishi Miwa, Mashu Ishiwatari",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0595": {
+      "name": "Role of Asaka Narumi, Konona Shiba",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0596": {
+      "name": "Role of Tetsu Shinjou, Reiji Sakagaki",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0597": {
+      "name": "Role of Shin Nitta, Shuta Morishima",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0598": {
+      "name": "Role of Naoki Ishida, Daiki Sagawa",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0599": {
+      "name": "Role of Shingo Komoi, Mashiro Sano",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0600": {
+      "name": "Role of Takuto Tatsunagi, Kaisei Kamimura",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0601": {
+      "name": "Role of Leon Soryu, Kiyohito Marume",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0602": {
+      "name": "Role of Jillian Chen, MIO",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0603": {
+      "name": "Role of Sharlene Chen, YAE",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0606": {
+      "name": "Pleasure Stride, Suzuko Mimori",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0607": {
+      "name": "Pleasure Stride, Sora Tokui",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0608": {
+      "name": "Pleasure Stride, Mikoi Sasaki",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0609": {
+      "name": "Pleasure Stride, Izumi Kitta",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0612": {
+      "name": "Milla Jovovich",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0613": {
+      "name": "Kazuchika Okada",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0675": {
+      "name": "Isshiki Hiyori -Oborozukiyo-",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0676": {
+      "name": "Isshiki Hiyori -Jo no Ka-",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0677": {
+      "name": "Tokai Junji -Oborozukiyo-",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0678": {
+      "name": "Tokai Junji -Jo no Ka-",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0679": {
+      "name": "Kurosaki Mahiro -Oborozukiyo-",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0680": {
+      "name": "Kurosaki Mahiro -Jo no Ka-",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0681": {
+      "name": "Sakai Mitsuki -Oborozukiyo-",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0682": {
+      "name": "Sakai Mitsuki -Jo no Ka-",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0683": {
+      "name": "Kujo Takemasa -Oborozukiyo-",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0684": {
+      "name": "Kujo Takemasa -Jo no Ka-",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR17-0393": {
+      "name": "Hidden Edge Crow",
+      "text": "[AUTO](RC)[Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone):When this unit boosts, if you have fewer rear-guards than your opponent, the boosted unit gets [Power] +4000 until end of that battle.",
+      "clan": "Shadow Paladin",
+      "race": "High Beast"
+    },
+    "PR17-0443": {
+      "name": "Mini Recital, Nakuru",
+      "text": "[AUTO](VC/RC):Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)\n[ACT](VC/RC):[Counter-Blast 1] If this unit is in harmony, this unit gets [Power] +2000 until end of turn.",
+      "clan": "Bermuda Triangle",
+      "race": "Mermaid"
+    },
+    "PR17-0575": {
+      "name": "Knight of Devotion, Jeanne",
+      "text": "[CONT](RC)Brave (Active when you have three or less cards in your hand):If you have a vanguard with \"Altmile\" in its card name, this unit can intercept from the back row.\n[AUTO][Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone)Brave:When this unit is placed on (RC), if you have a vanguard with \"Altmile\" in its card name, this unit gets [Power] +5000 until end of turn, and at the end of that turn, choose one of your open (RC) in the back row, and move this unit there. (Move it if this unit is on (RC))",
+      "clan": "Royal Paladin",
+      "race": "Human"
+    },
+    "PR17-0581": {
+      "name": "Sprinkling Maiden, Starsha",
+      "text": "Bloom-[AUTO](RC):[Soul-Blast 1 & [Rest] this unit] When your other unit with the same card name as this unit is placed on (RC), you may pay the cost. If you do, [Counter-Charge 1], choose up to two of your units, and they get [Power] +4000 until end of turn.\n[CONT](RC in the front row)[Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone):If you have a vanguard with \"Ranunculus\" in its card name, this unit gets [Power] +2000.",
+      "clan": "Neo Nectar",
+      "race": "Bioroid"
+    },
+    "PR17-0584": {
+      "name": "Knight of Blue Flash, Adolf",
+      "text": "[AUTO](RC)[Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone):When this unit's attack hits a vanguard, [Counter-Charge 2].",
+      "clan": "Shadow Paladin",
+      "race": "Human"
+    },
+    "PR17-0588": {
+      "name": "Knight of Bombardment, Dipatel",
+      "text": "[AUTO](RC)[Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone):[Counter-Blast 1] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets [Power] +5000 until end of that battle.",
+      "clan": "Royal Paladin",
+      "race": "Human"
+    },
+    "PR17-0610": {
+      "name": "Widegal",
+      "text": "[AUTO]:When this unit is placed on (VC) or (RC), [Soul-Charge 1].",
+      "clan": "Royal Paladin",
+      "race": "High Beast"
+    },
+    "PR17-0642": {
+      "name": "Steam Scalar, Sin-magir",
+      "text": "[AUTO]:[Soul-Blast 2] When this unit is placed on (RC), you may pay the cost. If you do, draw a card.",
+      "clan": "Gear Chronicle",
+      "race": "Gearoid"
+    },
+    "PR17-0660": {
+      "name": "Messianic Lord Blaster",
+      "text": "[AUTO](VC):When your drive check reveals a grade 2 or greater card with \"Blaster\" in its card name, you may call that card to (RC). If you call it, this unit gets that unit's original [Power] until end of turn. If you called a unit with \"Blaster Blade\" in its card name, this unit gets [Critical] +1 until end of turn.",
+      "clan": "Royal Paladin",
+      "race": "Human"
+    },
+    "PR17-0661": {
+      "name": "Wandering Starhulk Ruler, Brandt",
+      "text": "[AUTO](VC):[Counter-Blast 2] When this unit attacks, or when it is attacked, if the number of cards in your damage zone is the same as or greater than your opponent's, you may pay the cost. If you do, until end of that battle, your opponent's trigger effects other than [Power] +5000 become \"[Critical] Choose all of your vanguards, and they get [Critical] -1 until end of that battle.\", \"[Draw] Choose one of your rear-guards, and retire it.\", \"[Stand] Choose one of your [Stand] rear-guards, and [Rest] it.\", and \"[Heal] Deal one damage to your vanguard. (Perform a damage check)\".",
+      "clan": "Link Joker",
+      "race": "Alien"
+    },
+    "PR17-0662": {
+      "name": "Time-grasping Gearcat",
+      "text": "[CONT](Deck)[Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone):When calling this card from your deck by time leap, you may call it ignoring its grade.\n[CONT](RC):With time leap, this unit does not have to be put on the bottom of your deck.",
+      "clan": "Gear Chronicle",
+      "race": "Gear Beast"
+    },
+    "PR17-0663": {
+      "name": "Flame Chef, Dee",
+      "text": "[AUTO][Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone):[Counter-Blast 1 & Choose a card from your hand, and discard it] When this unit is retired from (RC) by the effect or cost of your card, you may pay the cost. If you do, draw a card, choose one of your rear-guards, and it gets [Power] +2000 until end of turn.",
+      "clan": "Granblue",
+      "race": "Zombie"
+    },
+    "PR18-0691": {
+      "name": "Stealth Beast, Musou Byakko",
+      "text": "[AUTO]:[Counter-Blast 1 & Soul-Blast 1] When this unit is placed on (VC) or (RC), you may pay the cost. If you do, look at seven cards from the top of your deck, reveal up to one card with the dominate ability from among them, put it into your hand, and shuffle your deck.\n[AUTO](RC)[Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone):When this unit attacks a vanguard, if you have more cards in your hand than your opponent, this unit gets [Power] +3000 until end of that battle.",
+      "clan": "Nubatama",
+      "race": "Warbeast"
+    },
+    "PR18-0692": {
+      "name": "Esteemed Champion",
+      "text": "Fighting Spirit-[AUTO](RC)[1/Turn][Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone):[Counter-Blast 1 & Soul-Blast 1] When this unit [Stand] due to the effect of your card, you may pay the cost. If you do, this unit's [Power] is doubled until end of turn. (It increases by its [Power] at the time it is chosen)",
+      "clan": "Nova Grappler",
+      "race": "Alien"
+    },
+    "PR18-0701": {
+      "name": "Aisai-chan 2018",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR18-0702": {
+      "name": "Morning Timer",
+      "text": "[AUTO](RC):[Retire this unit] At the beginning of your battle phase, you may pay the cost. If you do, [Stand] all of your rear-guards.",
+      "clan": "Nova Grappler",
+      "race": "Workeroid"
+    },
+    "PR18-0703": {
+      "name": "Imbrium Dragon",
+      "text": "[CONT](RC)[Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone):During your turn, if your opponent has no rear-guards, this unit gets [Power] +10000.",
+      "clan": "Link Joker",
+      "race": "Cyber Dragon"
+    },
+    "PR18-0704": {
+      "name": "Chouchou, Parral",
+      "text": "[AUTO](VC/RC)[1/Turn]:[Counter-Blast 1] When this unit attacks a vanguard, you may pay the cost. If you do, choose one of your other rear-guards, return it to your hand, choose one of your opponent's rear-guards, and your opponent returns it to his or her hand.",
+      "clan": "Bermuda Triangle",
+      "race": "Mermaid"
+    },
+    "PR18-0705": {
+      "name": "Chouchou, Alim",
+      "text": "[AUTO](RC)[1/Turn][Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone):[Soul-Blast 1] When your other rear-guard is put into your deck due to the effect of your card, you may pay the cost. If you do, [Counter-Charge 1].",
+      "clan": "Bermuda Triangle",
+      "race": "Mermaid"
+    },
+    "PR18-0706": {
+      "name": "Chouchou, Nanane",
+      "text": "[AUTO](RC)[1/Turn]:When your other rear-guard is put into your deck, this unit gets [Power] +3000 until end of turn.",
+      "clan": "Bermuda Triangle",
+      "race": "Mermaid"
+    },
+    "PR18-0707": {
+      "name": "Sou",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR18-0708": {
+      "name": "Julia",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR18-0709": {
+      "name": "Maurice",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR18-0710": {
+      "name": "Mikage",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR18-0711": {
+      "name": "Finn",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR18-0712": {
+      "name": "Emma",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Human"
+    },
+    "PR18-0713": {
+      "name": "Felicitate Taro",
+      "text": "[AUTO]:Revelation-(RC) (When this unit is placed on the specified circle, look at the top card of your deck, and you may put that card into your soul. If you do, [Rest] one of your [Stand] rear-guards)\n[ACT](RC):[Counter-Blast 1 & Put this unit on the bottom of your deck] Look at the top card of your deck, and put it on the top of your deck or into your soul. Choose one of your units, and it gets [Power] +5000 until end of turn.",
+      "clan": "Genesis",
+      "race": "High Beast"
+    },
+    "PR18-0714": {
+      "name": "Nakanon",
+      "text": "",
+      "clan": "Etranger",
+      "race": "Dryad"
+    },
+    "PR18-0715": {
+      "name": "Fireworks Phoenix",
+      "text": "",
+      "clan": "Etranger",
+      "race": "High Beast"
+    },
+    "PR18-0749": {
+      "name": "Cymbal Monkey",
+      "text": "[G Guardian]-Opponent Turn's Guard Step-[Choose a card with \"Heal\" from your hand, and discard it] Call this card from face down to (GC).\n[AUTO](GC):When placed, all other units get [Power] -5000 until end of turn.",
+      "clan": "Great Nature",
+      "race": "High Beast"
+    },
+    "PR18-0750": {
+      "name": "Bear Clock",
+      "text": "[G Guardian]-Opponent Turn's Guard Step-[Choose a card with \"Heal\" from your hand, and discard it] Call this card from face down to (GC).\n[CONT](G zone)[Generation Break 1](This ability is active if you have one or more face up G units in total on your (VC) or G zone):You may also call this face down card by \"binding one or more rear-guards with the sum of their grades being 3 or greater\".\n[AUTO](GC):When placed, this unit gets [Shield] +5000 for each card bound for the cost of calling it.",
+      "clan": "Gear Chronicle",
+      "race": "Gear Beast"
+    },
+    "PR18-0751": {
+      "name": "Ravenous Demonic Stealth Beast, Mouth",
+      "text": "[G Guardian]-Opponent Turn's Guard Step-[Choose a card with \"Heal\" from your hand, and discard it] Call this card from face down to (GC).\n[AUTO](GC):When placed, if you have two or less cards in your hand, this unit gets [Shield] +15000 until end of that battle.",
+      "clan": "Nubatama",
+      "race": "Warbeast"
     }
   }
 }

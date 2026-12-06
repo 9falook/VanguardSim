@@ -85,8 +85,14 @@ export function attackPreview(
     const attacking = battle !== null && battle.attacker === attacker;
     let booster: InstanceId | null = null;
     if (selected) booster = selection.booster;
-    else if (attacking) booster = battle.booster;
-    else if (option) booster = defaultBooster(option);
+    else if (attacking) {
+      // a booster adds power only while it stays on its circle (CR 7.3.1.7). Dark Queen of
+      // Nightmareland returns herself to the deck mid-battle; the viewer then sees her as HIDDEN,
+      // and reading her power threw "Unknown card ID HIDDEN" (owner feedback 2026-11-30).
+      const b = battle.booster;
+      const c = battle.boosterCircle;
+      booster = b !== null && c !== null && mine.circles[c].includes(b) ? b : null;
+    } else if (option) booster = defaultBooster(option);
     const attack =
       attacker === null ? 0 : stats.power(attacker) + (legion ? stats.power(legion.mate) : 0);
     const boost = booster === null ? 0 : stats.power(booster);

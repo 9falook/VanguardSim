@@ -3854,12 +3854,15 @@ input.text {
 .table .panel-body:has(.deck-known) .panel-count {
   z-index: 2;
 }
+/* the known bottom card: a tag inside the pile's outline (no picture sticking out, 2026-11-30) */
 .deck-known.bottom {
   position: absolute;
-  left: 50%;
-  top: 22px;
-  transform: translateX(-50%) rotate(-7deg) translateX(-10px);
-  filter: brightness(0.8);
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+.deck-known.bottom .deck-known-tag {
+  pointer-events: auto;
 }
 .deck-known.top {
   z-index: 1;
@@ -3881,6 +3884,8 @@ input.text {
   background: #ffd66e;
 }
 .deck-known.bottom .deck-known-tag {
+  top: 2px;
+  bottom: auto;
   color: #fff;
   background: #51607a;
 }
@@ -7094,4 +7099,38 @@ button.looked-card {
 /* portrait: the phone's cutout and rounded-corner margins take the battle's colour, not a plain band */
 .viewport:has(.stage.portrait) {
   background: linear-gradient(180deg, #08102a, #050a18);
+}
+
+/* card-name search over long choice lists (prompts/CardSearch.tsx, owner feedback 2026-11-30) */
+.card-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0 10px;
+}
+.card-search-input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 12px;
+  font: 600 calc(16px * var(--text-boost, 1)) var(--font-body);
+  color: var(--text);
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+  outline: none;
+}
+.card-search-input:focus {
+  border-color: #ffd66e;
+  box-shadow: 0 0 0 2px rgba(255, 214, 110, 0.35);
+}
+.card-search .card-search-clear {
+  padding: 6px 12px;
+  font-size: 15px;
+}
+.card-search-count {
+  min-width: 4.5em;
+  text-align: right;
+  font-size: 13px;
+  opacity: 0.75;
+  white-space: nowrap;
 }

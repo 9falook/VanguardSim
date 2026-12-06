@@ -52,6 +52,20 @@ describe('house rules in a game', () => {
     });
   });
 
+  // owner feedback 2026-11-30: in Original Era - Expanded the panel said off / Original era only
+  it.each([1000, 2000] as const)(
+    'Original Era - Expanded keeps 9K Grade 3 +%i and the panel shows it on',
+    (bonus) => {
+      const view = new GameSession({ ...config, format: 'classic_ou', nineKGrade3: bonus }).view;
+      expect(view.formatId).toBe('ORIGINAL_EXPANDED');
+      expect(view.customRules?.nineKGrade3).toBe(bonus);
+      expect(houseRules(view).find((l) => l.name === '9K Grade 3')).toMatchObject({
+        on: true,
+        value: `+${bonus} power`,
+      });
+    },
+  );
+
   it('the game menu opens the panel, which shows what is on', () => {
     render(
       <BattleScreen

@@ -891,7 +891,14 @@ export type TriggerCondition =
       readonly vanguard?: CardFilter;
     }
   /** CR 10.1.3: moved from the field to the drop zone. */
-  | { readonly on: 'retired'; readonly who: Subject }
+  /** `byYou`: "retired … for the effect or cost of your card" (PR/0512 Ferdiad). */
+  /** `causeFilter`: "… of your unit with X in its card name" (PR/0578 Charging Pachycephalo). */
+  | {
+      readonly on: 'retired';
+      readonly who: Subject;
+      readonly byYou?: boolean;
+      readonly causeFilter?: CardFilter;
+    }
   /** "At the beginning of …" (whose = whose turn it must be). */
   | {
       readonly on: 'step_start';
@@ -1017,6 +1024,8 @@ export type TriggerCondition =
   | { readonly on: 'becomes_blazing' }
   /** "When this card is put into the drop zone from your hand for the cost of [Stride]" (G-BT06). */
   | { readonly on: 'stride_discarded'; readonly who: Subject }
+  /** "When this card is removed from your hand for G assist" (PR/0335 Light Elemental, Sunny). */
+  | { readonly on: 'removed_for_g_assist'; readonly who: Subject }
   /** "When this card is discarded for the cost of calling a [G Guardian]" (G-BT13 heal triggers). */
   /** `called`: "for the cost of calling "<name>" from the G zone" (G-FC04): the G guardian's name. */
   | { readonly on: 'g_guardian_discarded'; readonly who: Subject; readonly called?: string }
