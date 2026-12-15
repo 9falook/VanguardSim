@@ -1981,7 +1981,8 @@ input.text {
   align-items: center;
   justify-content: center;
   gap: 20px;
-  background: rgba(0, 0, 0, 0.75);
+  /* dark enough to read the summary over a full board (2026-12-15) */
+  background: rgba(3, 6, 14, 0.93);
 }
 .game-over {
   animation: event-in calc(0.4s * var(--anim)) ease-out;
@@ -3706,8 +3707,8 @@ input.text {
   padding: 4px 14px;
   font: 600 15px var(--font-body);
   color: var(--opp-strong);
-  background: rgba(6, 12, 24, 0.55);
-  border: 1px solid rgba(255, 120, 100, 0.35);
+  background: rgba(6, 12, 24, 0.94);
+  border: 1px solid rgba(255, 120, 100, 0.6);
   border-radius: 14px;
   pointer-events: none;
   white-space: nowrap;
@@ -3835,12 +3836,21 @@ input.text {
 /* CPU demonstration (v0.28) */
 .thinking.me {
   top: auto;
-  bottom: 160px;
+  bottom: 134px;
   color: var(--me);
   border-color: rgba(51, 209, 255, 0.4);
 }
 .demo-summary .game-summary {
   max-width: 980px;
+}
+.demo-summary h1 {
+  font-size: 88px;
+}
+.demo-summary .buttons .menu-btn {
+  width: auto;
+  padding-left: 34px;
+  padding-right: 34px;
+  white-space: nowrap;
 }
 .demo-stats {
   margin: 10px auto;
@@ -3860,7 +3870,7 @@ input.text {
   color: var(--gold);
 }
 .demo-moments {
-  max-height: 210px;
+  max-height: 300px;
   overflow-y: auto;
   margin: 8px auto;
   text-align: left;
@@ -5457,6 +5467,20 @@ button.looked-card {
 .menu.setup-screen > * {
   flex-shrink: 0;
 }
+/* Back and Start stay in view while the decks and house rules scroll behind them (2026-12-15) */
+.menu.setup-screen > .menu-row {
+  position: sticky;
+  bottom: -48px;
+  z-index: 5;
+  justify-content: center;
+  width: 100%;
+  padding: 14px 0 18px;
+  background: linear-gradient(transparent, rgb(5, 10, 22) 14%);
+}
+/* shorter lists leave room for the speed, seed and house rules above the buttons */
+.setup-screen .deck-list {
+  max-height: 420px;
+}
 /* user, 2026-11-08 (3): with the right column free, your soul, drop and deck are larger and reach
    out into it; the hand at rest is larger, fully on the screen and a little further left */
 .m-piles.me.right {
@@ -5624,6 +5648,9 @@ button.looked-card {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
+  /* the box has no height: centre the row on the line instead of letting it hang below it, over
+     your vanguard (2026-12-15) */
+  align-content: center;
   column-gap: 18px;
 }
 .table-wrap ~ .battle-vs > .vs-plate:first-child {
@@ -5638,7 +5665,7 @@ button.looked-card {
   left: auto;
   top: auto;
   width: auto;
-  grid-template-columns: auto auto 96px;
+  grid-template-columns: auto auto minmax(96px, max-content);
   grid-template-rows: auto;
   align-items: center;
   column-gap: 10px;
@@ -5653,7 +5680,7 @@ button.looked-card {
   font-size: 30px;
 }
 .table-wrap ~ .battle-vs .vs-plate .sub {
-  font-size: 12px;
+  font-size: 16px;
   line-height: 1.1;
 }
 .table-wrap ~ .battle-vs .vs-mark {

@@ -15,15 +15,59 @@
 
 Checks: `npm run check` passes. Version 0.19.0-alpha.
 
-## ▶ HANDOVER 2026-12-11 — feedback brief + UI polish (branch `ui/polish-2026-12-11`, not merged)
+## ▶ HANDOVER 2026-12-15 — Legion Mate and Delayed Legion fixes (not published)
 
-Owner's brief: `Downloads\Cardfight_Vanguard_Consolidated_Claude_Code_Feedback.docx`. Every item is
-classified in docs/design/FEEDBACK_2026-12-11_AUDIT.md. Fixed with regression tests: Crimson +
-Vermillion legion attack shape (battle.ts; log names both legion cards), Juge vs a grade 2 Legion
-Mate, Dogetts precedence over Delayed Legion, G-CMB01 Deletor identities, pool sort by name,
-Negromarl (VC) only; motion audit fixes (reduced-motion flicker). Owner: "keep going; questions at
-the end": the open questions are at the bottom of the audit doc (Legion layout edits not on this
-PC, OG workbook, Beginner mode design, "Neon Gyze"). Next: owner's answers, then merge + release.
+- `fix/mulepton-circle` is merged into master (local only).
+- **Legion Mate:** both cards of a legion are the attacking unit (`attackersOf` in state/types.ts; CR 10.1.24.5).
+  Causes, rules and the status of every card on the owner's list: docs/design/LEGION_MATE_AUDIT.md.
+  List every possible mate with `npx tsx scripts/cards/legionMates.ts`.
+- **Delayed Legion:** `legion` in game/play.ts records every legion made under the rule; the
+  `delay_legion_end` step is gone. Guilt Digger legions its heart card (`legionWithHeart`).
+- Tests: tests/abilities/legionMate.test.ts and delayedLegionAgain.test.ts.
+- **Hard CPU** no longer passes up a free legion (`pressWhenWinning`, 58.6% over 210 games against the
+  AI without it; docs/ai/AI_AUDIT_AND_PLAN.md 4d). Not measured for the G Era.
+- **Polish from a recorded play test:** battle log, attack plates, result screen, setup buttons,
+  thinking label (CHANGELOG, Unreleased).
+- **Seen in the real game** (library decks, seed 7009, Delayed Legion): Thing Saver legions twice in a
+  turn and the second legion ends at its next turn.
+- **This PC:** the first launch of a newly built exe can take minutes (about 6 on 2026-12-15, then 3 s;
+  held by Windows before our code runs, cause not proven). tests/updates time out when the PC is busy:
+  run them alone with `--no-file-parallelism` (170 of 170 passed that way).
+- The owner's phone has the Legion fixes (eab5797) but not the CPU change or the polish.
+- Open: the owner's play test of the Legion fixes; OG workbook; PR-PENDING engine work (left for now).
+
+## ▶ HANDOVER 2026-12-14 — Mulepton fix on branch `fix/mulepton-circle` (not merged, not published)
+
+- PR15-0372 Mulepton: **the master now picks the opponent's open (RC)** (new step `choose_opponent_circle`,
+  `ab.chooseOpponentCircle`; `superiorCall` gains `circleFrom`). The opponent then picks the grade 0 from hand to call there.
+  UI shows opponent circles as `opp:<circle>` choices. KNOWN_ISSUES entry removed; CHANGELOG "Unreleased"; new test in
+  `tests/cards/PR15.test.ts`. Typecheck, lint, vitest 237 files / 4011 tests green. Commit `47979a1`.
+- **Next:** merge to main (`git checkout main && git merge fix/mulepton-circle`), ship with the next release via
+  `..\VanguardSim-public` only. Still waiting: OG workbook (owner), PR-PENDING engine work (owner said leave it).
+
+## ▶ HANDOVER 2026-12-11 — v0.50.0-alpha published (owner feedback brief + UI polish)
+
+**Published** (owner: "merge and update the game"): dev master 0faf594 + tag, public 887051e + tag
+(same tree), GitHub pre-release with zip, portable exe, signed update files (no deletions; prev =
+0.49's manifest; same runtime id, so in-game updates use the 12 MB app package) and APK;
+`release:verify` passed. Installed Windows copy updated by robocopy (art kept, app.asar hash matches).
+Phone: the owner updates in the app.
+
+Contents: every brief item is classified in docs/design/FEEDBACK_2026-12-11_AUDIT.md. Fixed with
+tests: Legion attack shape (mate's "battles every front-row unit", battle.ts) + log names both legion
+cards; Juge vs a grade 2 Legion Mate; Dogetts replaces the Delayed Legion cost; G-CMB01 Deletors use
+the BT16 names; pool sort by name; Negromarl (VC) only; Legion side-by-side layout from the owner's
+screenshots; motion audit fixes (reduced-motion flicker, press feedback).
+
+**This PC from ~17:00:** newly built exes (updater test copies, the packaged game in a new folder)
+hang at start with 0 CPU and cannot be killed; Norton is running (Defender off). So `dist:smoke`
+could not run: the packaged app.asar was started with the dev Electron instead (menu rendered, no
+errors). tests/updates hang here; all 4143 other tests pass. Check after a reboot.
+The public mirror still needs the loose-object workaround (blobs and trees from dev via
+cat-file --batch + zlib) for `git add`/`write-tree`.
+
+Open: OG Expanded workbook (item 9); Beginner Training Mode not wanted for now. Next release: put
+0.50's manifest in release/prev first.
 
 ## ▶ HANDOVER 2026-12-06 — v0.49.0-alpha published
 

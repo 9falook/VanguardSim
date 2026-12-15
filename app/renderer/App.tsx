@@ -647,7 +647,7 @@ function Setup({
         </div>
       )}
       <HouseRulesPicker value={houseRules} onChange={setHouseRules} format={format} />
-      <div className="row" style={{ marginTop: 10 }}>
+      <div className="row menu-row" style={{ marginTop: 10 }}>
         <Button size="lg" style={{ width: 300 }} onClick={onBack}>
           BACK
         </Button>

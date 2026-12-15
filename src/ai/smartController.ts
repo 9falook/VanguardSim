@@ -102,6 +102,12 @@ export interface SmartOptions {
   readonly alwaysBoost?: boolean;
   /** Prefer the deck's finisher when riding grade 3. */
   readonly rideFinisher?: boolean;
+  /**
+   * When the lookahead sees a win whatever is done, every option ties and the phase used to end
+   * there, skipping even a free legion. The opponent may hold guards the samples did not: play
+   * what improves the position as it stands.
+   */
+  readonly pressWhenWinning?: boolean;
 }
 
 /** The current Hard AI. */
@@ -132,6 +138,7 @@ export const SMART_DEFAULTS: Required<SmartOptions> = {
   rideFinisher: true,
   valueStrideDiscard: true,
   alwaysGAssist: true,
+  pressWhenWinning: true,
 };
 /** The Hard AI as released up to v0.29, frozen for head-to-head measurements. */
 export const SMART_V29: Required<SmartOptions> = {
@@ -150,6 +157,7 @@ export const SMART_V29: Required<SmartOptions> = {
   rideFinisher: false,
   valueStrideDiscard: false,
   alwaysGAssist: false,
+  pressWhenWinning: false,
 };
 /** The Hard AI as of 0.13.0 (the stage 1 baseline), for comparisons. */
 export const SMART_BASELINE: Required<SmartOptions> = {
@@ -355,16 +363,50 @@ export class SmartController implements PlayerController {
     const end = candidates.find((c) => c.type === 'END_PHASE');
     let best: Command | null = end ?? null;
     let bestScore = end ? this.expected(me, [end]) + 60 : -Infinity;
+    const win = this.options.weights.terminal;
+    const sureWin = this.options.pressWhenWinning && end !== undefined && bestScore >= win;
+    const winning: Command[] = [];
     for (const c of candidates) {
       if (c === end) continue;
       const score = this.expected(me, [c]) + this.deckBonus(s, me, c);
       this.debug?.(`  try ${c.type} ${JSON.stringify(c)} = ${score.toFixed(0)}`);
+      if (sureWin && score >= win) winning.push(c);
+      if (score > bestScore) {
+        best = c;
+        bestScore = score;
+      }
+    }
+    return sureWin && best === end ? (this.improvement(me, winning) ?? end) : best;
+  }
+
+  /** The command that most improves the position as it stands, before any battle; null if none. */
+  private improvement(me: PlayerId, commands: readonly Command[]): Command | null {
+    const now = this.standing(me, null) + 60;
+    let best: Command | null = null;
+    let bestScore = now;
+    for (const c of commands) {
+      const score = this.standing(me, c);
+      this.debug?.(`  improve ${c.type} ${JSON.stringify(c)} = ${(score - now).toFixed(0)}`);
       if (score > bestScore) {
         best = c;
         bestScore = score;
       }
     }
     return best;
+  }
+
+  /** The average evaluation right after `c` and the choices it asks of me, without playing on. */
+  private standing(me: PlayerId, c: Command | null): number {
+    let total = 0;
+    for (const sample of this.samples) {
+      try {
+        const s = c ? this.resolveOwnChoices(applyCommand(sample, c, this.ctx).state, me) : sample;
+        total += this.evaluator.score(s, me);
+      } catch {
+        return -Infinity;
+      }
+    }
+    return total / this.samples.length;
   }
 
   /** What the deck's profile adds to a ride or call (nothing without a profile). */

@@ -166,6 +166,8 @@ export type GameEvent =
   | {
       /** CR 7.6.1.9: "when attack hits" abilities trigger now. */
       readonly type: 'ATTACK_HIT';
+      /** the Legion Mate attacking with a legion leader (CR 10.1.24.5) */
+      readonly attackerMate?: InstanceId | null;
       readonly attacker: InstanceId;
       readonly target: InstanceId;
       readonly targetWasVanguard: boolean;

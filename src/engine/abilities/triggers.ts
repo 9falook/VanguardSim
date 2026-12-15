@@ -7,6 +7,7 @@ import type { Draft } from '../game/context';
 import { controllerOf, locate } from '../game/locate';
 import type { GameEvent } from '../state/events';
 import {
+  attackersOf,
   isHeart,
   vanguardOf,
   type InstanceId,
@@ -57,6 +58,16 @@ function subjectIs(
   return matches(ec, card, subject.filter);
 }
 
+/**
+ * The attacking unit `subject` refers to, or null. Both units of a legion attack (CR 10.1.24.5):
+ * "when this unit attacks" is the mate's own when the mate has the ability, and "when your X
+ * attacks" looks at the leader, then the mate (one attack, so one match).
+ */
+const attackerThat = (
+  e: Extract<GameEvent, { type: 'ATTACK_DECLARED' | 'ATTACK_HIT' }>,
+  test: (id: InstanceId) => boolean,
+): InstanceId | null => attackersOf(e).find(test) ?? null;
+
 interface Match {
   /** The card the event is about (bound as `event_card`). */
   readonly eventCard: InstanceId | null;
@@ -99,14 +110,16 @@ function matchTrigger(ec: EvalContext, t: TriggerCondition, e: GameEvent): Match
       };
     }
     case 'attacks': {
-      if (e.type !== 'ATTACK_DECLARED' || !subjectIs(ec, t.who, e.attacker, e.player)) return null;
+      if (e.type !== 'ATTACK_DECLARED') return null;
+      const unit = attackerThat(e, (id) => subjectIs(ec, t.who, id, e.player));
+      if (unit === null) return null;
       if (t.target) {
         const onVC =
           locate(s, e.target).zone === 'circle' &&
           vanguardOf(s.players[masterOf(e.target)]) === e.target;
         if ((t.target === 'vanguard') !== onVC) return null;
       }
-      return { eventCard: e.attacker };
+      return { eventCard: unit };
     }
     case 'attacked':
       return e.type === 'ATTACK_DECLARED' && subjectIs(ec, t.who, e.target, masterOf(e.target))
@@ -115,8 +128,8 @@ function matchTrigger(ec: EvalContext, t: TriggerCondition, e: GameEvent): Match
     case 'boosts': {
       if (e.type !== 'ATTACK_DECLARED' || e.booster === null) return null;
       if (!subjectIs(ec, t.who, e.booster, e.player)) return null;
-      if (t.boosted && !matches(ec, e.attacker, t.boosted)) return null;
-      return { eventCard: e.attacker };
+      const unit = attackerThat(e, (id) => !t.boosted || matches(ec, id, t.boosted));
+      return unit === null ? null : { eventCard: unit };
     }
     case 'bound_to_hand':
       return e.type === 'CARD_MOVED' &&
@@ -146,7 +159,8 @@ function matchTrigger(ec: EvalContext, t: TriggerCondition, e: GameEvent): Match
     case 'attack_not_hit':
       return e.type === 'ATTACK_RESOLVED' && !e.hit ? { eventCard: e.target } : null;
     case 'attack_hits': {
-      if (e.type !== 'ATTACK_HIT' || !subjectIs(ec, t.who, e.attacker, s.activePlayer)) return null;
+      if (e.type !== 'ATTACK_HIT') return null;
+      if (attackerThat(e, (id) => subjectIs(ec, t.who, id, s.activePlayer)) === null) return null;
       if (t.target === 'vanguard' && !e.targetWasVanguard) return null;
       if (t.target === 'rear-guard' && e.targetWasVanguard) return null;
       return { eventCard: e.target };
@@ -166,7 +180,8 @@ function matchTrigger(ec: EvalContext, t: TriggerCondition, e: GameEvent): Match
     }
     case 'check_reveals': {
       if (e.type !== 'CHECK_REVEALED' || e.check !== t.check) return null;
-      // the checking unit: the attacking vanguard for a drive check, the vanguard for damage
+      // the checking unit: the attacking vanguard for a drive check (the leader of a legion, never
+      // its mate: CR 1.48.1 7.6.1.2.1), the vanguard for damage
       const checker =
         t.check === 'drive' ? (s.battle?.attacker ?? null) : vanguardOf(s.players[e.player]);
       if (!subjectIs(ec, t.who, checker, e.player)) return null;
@@ -175,7 +190,7 @@ function matchTrigger(ec: EvalContext, t: TriggerCondition, e: GameEvent): Match
     }
     case 'boosted': {
       if (e.type !== 'ATTACK_DECLARED' || e.booster === null) return null;
-      if (!subjectIs(ec, t.who, e.attacker, e.player)) return null;
+      if (attackerThat(e, (id) => subjectIs(ec, t.who, id, e.player)) === null) return null;
       if (t.by && !matches(ec, e.booster, t.by)) return null;
       return { eventCard: e.booster };
     }
@@ -183,10 +198,11 @@ function matchTrigger(ec: EvalContext, t: TriggerCondition, e: GameEvent): Match
       const booster = s.battle?.booster ?? null;
       if (e.type !== 'ATTACK_HIT' || booster === null) return null;
       if (!subjectIs(ec, t.who, booster, s.activePlayer)) return null;
-      if (t.boosted && !matches(ec, e.attacker, t.boosted)) return null;
+      const unit = attackerThat(e, (id) => !t.boosted || matches(ec, id, t.boosted));
+      if (unit === null) return null;
       if (t.target === 'vanguard' && !e.targetWasVanguard) return null;
       if (t.target === 'rear-guard' && e.targetWasVanguard) return null;
-      return { eventCard: e.attacker };
+      return { eventCard: unit };
     }
     case 'stands':
       if (e.type !== 'UNIT_STOOD' || !subjectIs(ec, t.who, e.instanceId, e.player)) return null;

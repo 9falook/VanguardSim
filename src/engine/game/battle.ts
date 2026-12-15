@@ -1,6 +1,7 @@
 import { isChoiceTask, type Task } from '../state/tasks';
 import {
   activeLegion,
+  attackersOf,
   other,
   unitsOf,
   vanguardOf,
@@ -47,8 +48,7 @@ export function declareAttack(
   // Kaiser Vermillion's "battles every unit in your opponent's front row", made free by Dragonic
   // Kaiser Crimson) is the legion's attack shape too.
   const shape = (p: Parameters<typeof hasPermission>[3]) =>
-    hasPermission(s, d.ctx, attacker, p) ||
-    (attackerMate !== null && hasPermission(s, d.ctx, attackerMate, p));
+    attackersOf({ attacker, attackerMate }).some((id) => hasPermission(s, d.ctx, id, p));
   s.battle = {
     attacker,
     attackerCircle: option.attackerCircle,

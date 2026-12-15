@@ -19175,7 +19175,7 @@
   "PR15-0372": {
     "data": "officially_verified",
     "effect": "implemented",
-    "tests": "none",
+    "tests": "covered",
     "art": "missing",
     "complete": false
   },

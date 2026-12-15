@@ -495,6 +495,17 @@ export const vanguardOf = (p: PlayerState): InstanceId | null =>
 export const activeLegion = (p: PlayerState): PlayerState['legion'] =>
   p.hearts.length > 0 ? null : p.legion;
 
+/**
+ * Every attacking unit of an attack, the Legion Leader first: "when a unit that is in legion
+ * attacks … both of them become the attacking unit" (CR 1.36 10.1.24.5, CR 1.48.1 10.25.5). Each
+ * keeps its own identity and abilities. What belongs to the leader alone reads `attacker`: the
+ * drive checks (CR 1.48.1 7.6.1.2.1), the critical and the summed power (10.25.6).
+ */
+export const attackersOf = (b: {
+  readonly attacker: InstanceId;
+  readonly attackerMate?: InstanceId | null | undefined;
+}): InstanceId[] => (b.attackerMate ? [b.attacker, b.attackerMate] : [b.attacker]);
+
 /** CR 10.27.3: is this card a heart (under a strided G unit)? Hearts are not units. */
 export const isHeart = (state: GameState, id: InstanceId): boolean =>
   state.players[0].hearts.includes(id) || state.players[1].hearts.includes(id);

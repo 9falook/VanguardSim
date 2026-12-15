@@ -4,8 +4,6 @@
   `src/cards/collections.ts` PENDING): their abilities need engine features that do not exist yet
   (each card's reason is its `needsReview` entry in src/cards/PR16-PR18.ts). They are in no format, so
   they cannot be put in a deck, rather than playing with abilities missing.
-- **Star-vader, Mulepton (PR15-0372)**: your opponent chooses the open (RC) for the locked card;
-  the card says you choose it (the engine cannot hand the opponent a circle you chose).
 
 - **Battlefield 2.0, step-by-step battles online** (docs/design/BATTLEFIELD_2_TESTPASS.md F3): the
   host's screen steps through a move while the guest sees the result at once, and a guest's command

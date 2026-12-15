@@ -274,6 +274,7 @@ export const superiorCall = (
     sameColumnAsEvent?: boolean;
     rested?: boolean;
     circlesOf?: string;
+    circleFrom?: string;
     frontRow?: boolean;
     notSourceCircle?: boolean;
     occupied?: boolean;
@@ -481,6 +482,12 @@ export const unlock = (target: Selector): Step => ({ op: 'unlock', target });
 export const del = (target: Selector): Step => ({ op: 'delete', target });
 export const legion = (mate: Selector, withVanguard = false): Step =>
   withVanguard ? { op: 'legion', target: mate, withVanguard } : { op: 'legion', target: mate };
+/** "put it on (VC) as a heart card that is Legion with that [heart] card" */
+export const legionWithHeart = (card: Selector): Step => ({
+  op: 'legion',
+  target: card,
+  withHeart: true,
+});
 /** "During the turn when your vanguard [Legion]" / "the turn this unit [Legion]" (with `of`). */
 export const legionedThisTurn = (of?: Selector): Condition =>
   of ? { cond: 'legioned_this_turn', of } : { cond: 'legioned_this_turn' };
@@ -508,6 +515,12 @@ export const extraDriveCheck = (): Step => ({ op: 'extra_drive_check' });
 export const drivePlus = (n = 1): Step => ({ op: 'drive_plus', n });
 /** Steps your opponent performs ("your opponent looks at …, searches …, calls …"). */
 export const asOpponent = (steps: Step[]): Step => ({ op: 'as_opponent', steps });
+/** "choose up to one of your opponent's (open) (RC)": binds the circle as `as` for `superiorCall(…, { circleFrom })`. */
+export const chooseOpponentCircle = (as: string, opts: { open?: boolean } = {}): Step => ({
+  op: 'choose_opponent_circle',
+  as,
+  ...opts,
+});
 /** "If <unit> has not become [Stand] during that turn" (stood by an effect). */
 export const notStoodThisTurn = (of: Selector = self()): Condition =>
   not({ cond: 'stood_this_turn', of });
@@ -801,7 +814,6 @@ export const seekMate = (a: {
       search('__seek_mate', { nameIn: a.names }, 1),
       legion(bound('__seek_mate')),
       shuffle(),
-      if_(delayedLegionRule(), [{ op: 'delay_legion_end' }]),
     ],
     text:
       a.text ??

@@ -521,7 +521,7 @@ All cards complete.
 
 | Total | Officially verified | Effects implemented | Effects missing | Needs review | Tests covered | Art | Complete |
 | ----- | ------------------- | ------------------- | --------------- | ------------ | ------------- | --- | -------- |
-| 39    | 30                  | 39                  | 0               | 0            | 18            | 0   | 0        |
+| 39    | 30                  | 39                  | 0               | 0            | 19            | 0   | 0        |
 
 ### Incomplete
 
@@ -562,7 +562,7 @@ All cards complete.
 - PR15-0352 KIRIMIちゃん． — data, no art
 - PR15-0353 護衛艦「いずも」 — data, no art
 - PR15-0354 Interdimensional Dragon, Lost Age Dragon — no art
-- PR15-0372 Star-vader, Mulepton — no test, no art
+- PR15-0372 Star-vader, Mulepton — no art
 - PR15-0374 変転の賢者 ライロン — data, no art
 
 ## PR16

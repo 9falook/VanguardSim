@@ -1,5 +1,6 @@
 import {
   activeLegion,
+  attackersOf,
   other,
   vanguardOf,
   type Circle,
@@ -101,6 +102,9 @@ export function attackOptions(state: GameState, ctx: EngineContext): AttackOptio
     // CR 10.1.24.5: a legion attacks as both units; the mate cannot attack alone
     const mate = circle === 'vanguard' ? (activeLegion(me)?.mate ?? null) : null;
     if (mate !== null && isRestricted(state, ctx, mate, 'cannot_attack')) return [];
+    // both units are the attacking unit: what either may or may not attack binds the legion
+    const either = (test: (id: InstanceId) => boolean) =>
+      attackersOf({ attacker, attackerMate: mate }).some(test);
     const backCircle = BACK_OF[circle];
     const back =
       backCircle === undefined ? undefined : (unitOn(state, me, backCircle) ?? undefined);
@@ -115,11 +119,12 @@ export function attackOptions(state: GameState, ctx: EngineContext): AttackOptio
     // Columns face each other: my left is the opponent's right (CR 4.6.2.1).
     const opposite = OPPOSING_BACK[circle];
     const backTarget =
-      opposite !== undefined && hasPermission(state, ctx, attacker, 'attack_back_row_same_column')
+      opposite !== undefined &&
+      either((id) => hasPermission(state, ctx, id, 'attack_back_row_same_column'))
         ? unitOn(state, opp, opposite)
         : null;
     // e.g. Boomerang Thrower: "it may instead attack an opponent's unit in the back row"
-    const backRow = hasPermission(state, ctx, attacker, 'attack_back_row')
+    const backRow = either((id) => hasPermission(state, ctx, id, 'attack_back_row'))
       ? BACK_ROW.flatMap((c) => {
           const id = unitOn(state, opp, c);
           return id === null ? [] : [{ id, circle: c }];
@@ -128,8 +133,8 @@ export function attackOptions(state: GameState, ctx: EngineContext): AttackOptio
         ? []
         : [{ id: backTarget, circle: opposite! }];
     const allowed = [...targets, ...backRow];
-    const onlyVanguard = isRestricted(state, ctx, attacker, 'cannot_attack_rear_guard');
-    const noVanguard = isRestricted(state, ctx, attacker, 'cannot_attack_vanguard');
+    const onlyVanguard = either((id) => isRestricted(state, ctx, id, 'cannot_attack_rear_guard'));
+    const noVanguard = either((id) => isRestricted(state, ctx, id, 'cannot_attack_vanguard'));
     const legalTargets = allowed.filter(
       (t) =>
         !(onlyVanguard && t.circle !== 'vanguard') &&

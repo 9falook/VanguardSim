@@ -5,9 +5,6 @@
  * English text: the official English printings (PR/0xxxEN), archived pages where the official text
  * was later updated (D-034), and data/translations/unofficial.json for the nine Japanese-only cards
  * (names and texts from the owner's workbook, checked against the Japanese text).
- *
- * Not exact: Star-vader, Mulepton lets your opponent choose the open (RC) for the locked card (the
- * engine cannot hand the opponent a circle you chose; KNOWN_ISSUES).
  */
 import data from '../../data/cards/PR15.json';
 import translations from '../../data/translations/unofficial.json';
@@ -470,11 +467,13 @@ export const PR15: SetAbilities = {
       cost: [ab.counterBlast(2, { nameIncludes: 'Star-vader' })],
       optional: true,
       effect: [
+        // you choose the open (RC); your opponent chooses the card from their hand
+        ab.chooseOpponentCircle('rc', { open: true }),
         ab.asOpponent([
           ab.choose('h', ab.cards('you', ['hand']), 1, {
-            prompt: 'Choose a card from your hand to put on an open (RC) as a locked card',
+            prompt: 'Choose a card from your hand to put on the chosen (RC) as a locked card',
           }),
-          ab.superiorCall(ab.bound('h'), { open: true }),
+          ab.superiorCall(ab.bound('h'), { open: true, circleFrom: 'rc' }),
           ab.lock(ab.bound('h')),
         ]),
       ],

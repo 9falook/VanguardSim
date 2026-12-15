@@ -13,6 +13,7 @@ import {
 import { gCtx } from '../fixtures/gEra';
 import {
   act,
+  answer,
   callFrom,
   drew,
   faceDownDamage,
@@ -259,4 +260,45 @@ describe('every scripted PR15 card is named', () => {
       expect(reg.get(id).abilities.length).toBeGreaterThan(0);
     },
   );
+});
+
+describe('PR15-0372 Star-vader, Mulepton', () => {
+  const LJ = maker('Link Joker', []);
+  it('you choose the open (RC); your opponent chooses the card from their hand and it is put there locked', () => {
+    const s0 = scene(
+      [LJ, LJ],
+      {
+        circles: { vanguard: 'BT12-005' },
+        hand: ['PR15-0372'],
+        damage: ['BT12-063', 'BT12-068'],
+      },
+      {
+        circles: { vanguard: 'BT13-007', back_left: 'BT12-014' },
+        hand: ['BT12-069', 'BT13-015'],
+      },
+      { at: 'main' },
+    );
+    // the opponent already has a locked card (the condition)
+    const s: GameState = structuredClone(s0);
+    const mark = s.players[1].circles.back_left[0]!;
+    s.cards[mark]!.locked = true;
+    s.cards[mark]!.faceUp = false;
+    const isOppCircle = (st: GameState) =>
+      st.pendingChoice?.kind === 'circle' &&
+      st.pendingChoice.options.every((o) => o.startsWith('opp:'));
+    let r = callFrom(s, 'PR15-0372', 'front_left', { stopWhen: isOppCircle });
+    const c = r.state.pendingChoice!;
+    expect(c.player).toBe(0);
+    // the open rear-guard circles of the opponent; never the lock circle
+    expect(c.options).toContain('opp:front_right');
+    expect(c.options).not.toContain('opp:back_left');
+    r = answer(r, 'opp:back_right');
+    r = settleOpen(r);
+    const placed = r.state.players[1].circles.back_right;
+    expect(placed).toHaveLength(1);
+    expect(r.state.cards[placed[0]!]!.locked).toBe(true);
+    // nothing went to the other open circles
+    expect(r.state.players[1].circles.front_right).toHaveLength(0);
+    expect(r.state.players[1].circles.front_left).toHaveLength(0);
+  });
 });

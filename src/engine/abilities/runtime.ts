@@ -37,8 +37,8 @@ import { abilitiesOf, grantAbilityId, holders } from './catalog';
 import { currentPower } from '../game/stats';
 import { activeZoneOf, isRestricted, limitBreakMet, zoneAllows } from './continuous';
 import { generationBreakMet, gyzeActive, stride } from '../game/generation';
-import { columnOf, evaluate, matches, select, type EvalContext } from './evaluate';
-import { currentGrade, currentName } from '../game/characteristics';
+import { columnOf, evaluate, matches, seekMateNames, select, type EvalContext } from './evaluate';
+import { currentGrade, currentName, namesOf } from '../game/characteristics';
 import { withoutOgAssist } from '../game/ogAssist';
 import type {
   AbilityDefinition,
@@ -936,14 +936,20 @@ export function runStep(d: Draft, task: Extract<Task, { kind: 'step' }>): boolea
       const eventColumn =
         step.sameColumnAsEvent && frame.eventCard ? columnOf(s, frame.eventCard) : null;
       // "to that (RC)": the circles where the bound cards are now, on the master's field
-      const circles = step.circlesOf
-        ? (frame.bindings[step.circlesOf] ?? []).flatMap((id) => {
-            const at = locate(s, id);
-            return at.zone === 'circle' && at.player === frame.master && at.circle !== 'vanguard'
-              ? [at.circle]
-              : [];
-          })
-        : null;
+      const circles = step.circleFrom
+        ? (frame.bindings[step.circleFrom] ?? []).filter((c): c is RearGuardCircle =>
+            (REAR_GUARD_CIRCLES as readonly string[]).includes(c),
+          )
+        : step.circlesOf
+          ? (frame.bindings[step.circlesOf] ?? []).flatMap((id) => {
+              const at = locate(s, id);
+              return at.zone === 'circle' && at.player === frame.master && at.circle !== 'vanguard'
+                ? [at.circle]
+                : [];
+            })
+          : null;
+      // "puts it on that (RC)": nothing happens when no circle was chosen
+      if (step.circleFrom && circles?.length === 0) return true;
       s.tasks.unshift(
         ...targets.map((card): Task => ({
           kind: 'call_one',
@@ -1019,6 +1025,30 @@ export function runStep(d: Draft, task: Extract<Task, { kind: 'step' }>): boolea
       battle.target = to;
       battle.targetCircle = at.circle;
       for (const g of s.players[at.player].guardian) battle.guarding[g] = to;
+      return true;
+    }
+    case 'choose_opponent_circle': {
+      const opp = s.players[other(frame.master)];
+      // a circle with a locked card is a lock circle, not a rear-guard circle (CR 4.6.7)
+      const options = REAR_GUARD_CIRCLES.filter(
+        (c) =>
+          !opp.circles[c].some((id) => s.cards[id]!.locked) &&
+          !(step.open && opp.circles[c].length > 0),
+      ).map((c) => `opp:${c}`);
+      if (options.length === 0) {
+        frame.bindings[step.as] = [];
+        return true;
+      }
+      const picked = ask(d, task, {
+        player: frame.master,
+        kind: 'circle',
+        options,
+        min: 0,
+        max: 1,
+        prompt: `Choose up to one of your opponent's ${step.open ? 'open ' : ''}rear-guard circles`,
+      });
+      if (picked === null) return false;
+      frame.bindings[step.as] = picked.map((o) => o.slice('opp:'.length));
       return true;
     }
     case 'place_top_locked': {
@@ -1787,16 +1817,19 @@ export function runStep(d: Draft, task: Extract<Task, { kind: 'step' }>): boolea
       // CR 10.1.24.1: next to the source, which must be a vanguard not already in legion
       const p = s.players[frame.master];
       const mate = targets[0];
+      if (step.withHeart) {
+        // CR 1.48.1 10.25.18: whichever of the two has the Seek Mate naming the other leads
+        const [heart, more] = p.hearts;
+        if (mate === undefined || heart === undefined || more !== undefined || p.legion !== null)
+          return true;
+        const wanted = seekMateNames(s, d.ctx, heart);
+        const heartLeads = namesOf(s, d.ctx, mate).some((n) => wanted.includes(n));
+        legion(d, frame.master, heartLeads ? heart : mate, heartLeads ? mate : heart, mate);
+        return true;
+      }
       const leader = step.withVanguard ? vanguardOf(p) : frame.source;
       if (mate !== undefined && leader !== null && vanguardOf(p) === leader && p.legion === null) {
         legion(d, frame.master, leader, mate);
-      }
-      return true;
-    }
-    case 'delay_legion_end': {
-      const lg = s.players[frame.master].legion;
-      if (lg !== null && lg.leader === frame.source) {
-        s.delayedLegions = [...(s.delayedLegions ?? []), { player: frame.master, ...lg }];
       }
       return true;
     }

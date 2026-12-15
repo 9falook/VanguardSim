@@ -1,5 +1,39 @@
 # Changelog
 
+## Unreleased
+
+## 0.51.0-alpha — 2026-12-15
+
+- **Hard CPU: no longer passes up a free Legion.** When its lookahead saw a win whatever it did,
+  every option scored the same and it went straight to battle, although the opponent could still
+  guard. It now plays what improves its position first.
+- **Battle log says what abilities do:** power and critical gained, what a cost was paid with, cards
+  put into the hand, Soul Charge, units stood or rested by an effect. An attack with enough power
+  that still misses says "it cannot be hit" (a perfect guard). A CPU demonstration no longer says
+  "your deck".
+- **Screens, from a recorded play test:** the attack and defence plates sit on the centre line
+  instead of over your vanguard, with larger text; the result screen is darker, so it reads over a
+  full board, and shows all its key moments; Back and Start stay in view in Game Setup and the CPU
+  demonstration's setup; "is thinking" has a solid background.
+- **Fix: a Legion Mate's own attack abilities work.** A legion attacks as both cards (CR 10.1.24.5),
+  but only the Legion Leader counted as the attacker, so the mate's "when this unit attacks", "when
+  this unit's attack hits" and "the battle that this unit attacked" never triggered. Fixed in the
+  shared engine: Dragonic Overlord the End stands again, Maiden of Trailing Rose calls, and Top
+  Idol, Riviere, CEO Amaterasu and Thundering Ripple, Genovious work in Legion. Boosters and other
+  cards that look for a name, clan or grade see both cards; abilities given to the mate work; a mate
+  that cannot deal damage or cannot attack a unit binds the legion. Drive checks and critical stay
+  the leader's. Audit of every possible mate: docs/design/LEGION_MATE_AUDIT.md.
+- **Fix: Delayed Legion and a second Legion (Seeker, Thing Saver Dragon).** The new Legion Mate is
+  now put into the soul or drop zone at your next turn too. The rule only covered legions made by
+  Seek Mate; it now covers every legion.
+- **Fix: Hyper Metalborg, Guilt Digger** really legions its heart card: the search finds a card that
+  can Legion with the heart, and the two are a legion when the G unit leaves.
+- **Fix: Star-vader, Mulepton (PR15-0372).** You now choose which of your opponent's open (RC) gets
+  the locked card, as the card says; your opponent still chooses the card from their hand. New
+  engine step `choose_opponent_circle` (circles on the opponent's field are offered as
+  `opp:<circle>` and glow on their side of the table) and `call` with `circleFrom`. Regression test
+  in tests/cards/PR15.test.ts.
+
 ## 0.50.0-alpha — 2026-12-11
 
 - **Fix: Dragonic Kaiser Crimson + Vermillion attacked only one unit.** Vermillion's "battles every
