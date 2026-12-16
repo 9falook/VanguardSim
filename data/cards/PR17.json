@@ -1,0 +1,2744 @@
+{
+  "set": "PR17",
+  "importedAt": "2026-11-30T22:51:04.523Z",
+  "importerVersion": 2,
+  "cards": [
+    {
+      "id": "PR17-0393",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0393",
+        "name": "ヒドゥンエッジ・クロウ",
+        "text": "【自】【(R)】【Gブレイク】(1)（あなたの(V)かＧゾーンに表のＧユニットが１枚以上で有効）：このユニットがブーストした時、あなたのリアガードが相手のリアガードより少ないなら、そのバトル中、ブーストされたユニットのパワー＋4000。",
+        "clan": "シャドウパラディン",
+        "race": "ハイビースト",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0393.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 6000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0393"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0393",
+          "fetchedAt": "2026-11-30T22:47:03.449Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0395",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0395",
+        "name": "エンドレスフレア・ドラゴン",
+        "text": "【自】【(V)/(R)】：[手札からグレード３以上の〈フレイムドラゴン〉を１枚選び、公開する]このユニットがアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットのパワー＋3000。",
+        "clan": "かげろう",
+        "race": "フレイムドラゴン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0395.png"
+      },
+      "en": {
+        "number": "PR/0264EN",
+        "name": "Endless Flare Dragon",
+        "text": "[AUTO](VC/RC):[Choose a grade 3 or greater <Flame Dragon> from your hand, and reveal it] When this unit attacks, you may pay the cost. If you do, this unit gets [Power] +3000 until end of that battle.",
+        "clan": "Kagero",
+        "race": "Flame Dragon",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0264.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 9000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0395", "PR/0264EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0395",
+          "fetchedAt": "2026-11-30T22:47:02.706Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0264EN",
+          "fetchedAt": "2026-11-04T17:33:03.323Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0443",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0443",
+        "name": "プチットリサイタル ナクル",
+        "text": "【自】【(V)/(R)】：♪♪（他のあなたのユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）\n【起】【(V)/(R)】：[【カウンターブラスト】(1)]このユニットが♪♪状態なら、そのターン中、このユニットのパワー＋2000。",
+        "clan": "バミューダ△",
+        "race": "マーメイド",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0443.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 7000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0443"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0443",
+          "fetchedAt": "2026-11-30T22:46:58.873Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0575",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0575",
+        "name": "献身の騎士 ジャンヌ",
+        "text": "【永】【(R)】勇敢（あなたの手札が３枚以下で有効）：あなたの「アルトマイル」を含むヴァンガードがいるなら、このユニットは後列からインターセプトできる。\n【自】【Gブレイク】(1)勇敢：このユニットが(R)に登場した時、あなたの「アルトマイル」を含むヴァンガードがいるなら、そのターン中、このユニットのパワー＋5000し、そのターンの終了時、あなたの、ユニットのいない後列の(R)を１つ選び、このユニットを移動する。（このユニットが(R)にいるなら移動する）",
+        "clan": "ロイヤルパラディン",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0575.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 9000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0575"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0575",
+          "fetchedAt": "2026-11-30T22:49:03.737Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0576",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0576",
+        "name": "竜刻魔道士 ウスキアス",
+        "text": "【起】【(R)】【ターン1回】儀式３（あなたのドロップゾーンにグレード１が３枚以上で有効）：[【カウンターブラスト】(1)]あなたの「ルアード」を含むヴァンガードがいるなら、ドロップゾーンからグレード１のカードを１枚選び、そのターン中、このユニットのパワーを増やす。増やす数値は、選んだカードのパワーである。そのカードを山札の下に置いてよい。\n【自】【(R)】【Gブレイク】(1)：[他のあなたのリアガードを１枚選び、退却させる]このユニットのアタックがヒットした時、コストを払ってよい。払ったら、１枚引く。",
+        "clan": "シャドウパラディン",
+        "race": "エルフ",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0576.png"
+      },
+      "en": {
+        "number": "PR/0338EN",
+        "name": "Dragwizard, Uscias",
+        "text": "[ACT](RC)[1/turn]Ritual 3 (Active if there are three or more grade 1 cards in your drop zone):[Counter-Blast 1] If you have a vanguard with \"Luard\" in its card name, choose a grade 1 card from your drop zone, and increase this unit's [Power] by the chosen card's [Power] until end of turn. You may put that card on the bottom of your deck.\n[AUTO](RC)[Generation Break 1]:[Choose one of your other rear-guards, and retire it] When this unit's attack hits, you may pay the cost. If you do, draw a card.",
+        "clan": "Shadow Paladin",
+        "race": "Elf",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0338.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 9000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0576", "PR/0338EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0576",
+          "fetchedAt": "2026-11-30T22:49:02.067Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0338EN",
+          "fetchedAt": "2026-11-04T17:34:26.391Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0577",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0577",
+        "name": "春陽の騎士 コナヌス",
+        "text": "【永】【(R)】【Gブレイク】(1)結束（このターン中、あなたが(R)か(G)に２枚以上コールしていれば有効）：あなたの結束能力を持つユニット１枚につき、このユニットのパワー＋1000。",
+        "clan": "ゴールドパラディン",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0577.png"
+      },
+      "en": {
+        "number": "PR/0341EN",
+        "name": "Knight of Spring Sun, Conanus",
+        "text": "[CONT](RC)[Generation Break 1]Unite (Active if you have called two or more cards to (RC) or (GC) during this turn):This unit gets [Power] +1000 for each of your units with the unite ability.",
+        "clan": "Gold Paladin",
+        "race": "Human",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0341.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 7000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0577", "PR/0669", "PR/0341EN", "PR/0387EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0577",
+          "fetchedAt": "2026-11-30T22:49:00.627Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0341EN",
+          "fetchedAt": "2026-11-04T17:34:29.485Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0578",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0578",
+        "name": "衝竜 チャージングパキケファロ",
+        "text": "【自】【(V)/(R)】：暴喰（アタック時、他のあなたのリアガードを１枚以上退却させてよい。退却させたら、そのターン中、暴喰状態になる）\n【永】【(R)】：このユニットが暴喰状態なら、このユニットのパワー＋2000。\n【自】：[【ソウルブラスト】(1)]あなたの「ガイア」を含むユニットの、効果かコストで、このユニットが(R)から退却した時、コストを払ってよい。払ったら、１枚引く。",
+        "clan": "たちかぜ",
+        "race": "ディノドラゴン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0578.png"
+      },
+      "en": {
+        "number": "PR/0340EN",
+        "name": "Collision Dragon, Charging Pachycephalo",
+        "text": "[AUTO](VC/RC):Engorge (When this unit attacks, you may retire one or more of your other rear-guards. If you do, it is engorged until end of turn)\n[CONT](RC):If this unit is engorged, this unit gets [Power] +2000.\n[AUTO]:[Soul-Blast 1] When this unit is retired from (RC) for the effect or cost of your unit with \"Gaia\" in its card name, you may pay the cost. If you do, draw a card.",
+        "clan": "Tachikaze",
+        "race": "Dinodragon",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0340.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 7000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0578", "PR/0340EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0578",
+          "fetchedAt": "2026-11-30T22:48:59.238Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0340EN",
+          "fetchedAt": "2026-11-04T17:34:28.544Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0579",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0579",
+        "name": "秘匿の忍鬼 タンバ",
+        "text": "影縫-【自】【(R)】：[あなたのドロップゾーンからノーマルユニットを１枚選び、山札の下に置く]あなたのユニットがヴァンガードにアタックしたバトルの終了時、アタックがヒットしていなかったら、コストを払ってよい。払ったら、そのターン中、このユニットのパワー＋3000。",
+        "clan": "むらくも",
+        "race": "デーモン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0579.png"
+      },
+      "en": {
+        "number": "PR/0371EN",
+        "name": "Stealth Rogue of Concealment, Tanba",
+        "text": "Shadowstitch-[AUTO](RC):[Choose a normal unit from your drop zone, and put it on the bottom of your deck] At the end of the battle that your unit attacked a vanguard, if the attack did not hit, you may pay the cost. If you do, this unit gets [Power] +3000 until end of turn.",
+        "clan": "Murakumo",
+        "race": "Demon",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0371.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 7000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0579", "PR/0371EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0579",
+          "fetchedAt": "2026-11-30T22:48:57.211Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0371EN",
+          "fetchedAt": "2026-11-04T17:35:06.345Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0581",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0581",
+        "name": "散水の乙女  スターシャ",
+        "text": "開花-【自】【(R)】：[【ソウルブラスト】(1)，このユニットを【レスト】する]このユニットと同名の他のあなたのユニットが(R)に登場した時、コストを払ってよい。払ったら、【カウンターチャージ】(1)し、あなたのユニットを２枚まで選び、そのターン中、パワー＋4000。\n【永】【前列の(R)】【Gブレイク】(1)：あなたの「ラナンキュラス」を含むヴァンガードがいるなら、このユニットのパワー＋2000。",
+        "clan": "ネオネクタール",
+        "race": "バイオロイド",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0581.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 7000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0581"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0581",
+          "fetchedAt": "2026-11-30T22:48:54.996Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0582",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0582",
+        "name": "テーパリング・ビーバー",
+        "text": "【自】【(R)】：達成20000（あなたのリアガードがパワー20000以上になった時、そのあなたのターン中、このユニットを達成状態にする）\n【自】【(R)】：[【ソウルブラスト】(1)]このユニットが達成状態になった時、コストを払ってよい。払ったら、そのターン中、このユニットのパワーを増やす。増やす数値は、このユニットのパワーである。そのターンの終了時、このユニットを退却させる。",
+        "clan": "グレートネイチャー",
+        "race": "ハイビースト",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0582.png"
+      },
+      "en": {
+        "number": "PR/0409EN",
+        "name": "Tapering Beaver",
+        "text": "[AUTO](RC):Success 20000(When your rear-guard's [Power] becomes 20000 or greater, this unit becomes successful until end of turn)\n[AUTO](RC):[Soul-Blast 1] When this unit becomes successful, you may pay the cost. If you do, increase this unit's [Power] by this unit's [Power] until end of turn. At the end of that turn, retire this unit.",
+        "clan": "Great Nature",
+        "race": "High Beast",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0409h.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 5000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0582", "PR/0409EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0582",
+          "fetchedAt": "2026-11-30T22:49:04.477Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0409EN",
+          "fetchedAt": "2026-11-04T17:35:48.284Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0583",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0583",
+        "name": "画策の賢者 メール",
+        "text": "【起】【(R)】【Gブレイク】(1)：[このユニットを【レスト】する，手札から１枚選び、捨てる]あなたのリアガードを１枚選び、そのターン中、パワー＋4000し、『【自】【(R)】：あなたのターンの終了時、１枚引く。』を与える。",
+        "clan": "ロイヤルパラディン",
+        "race": "ジャイアント",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0583.png"
+      },
+      "en": {
+        "number": "PR/0375EN",
+        "name": "Sage of Plans, Mail",
+        "text": "[ACT](RC)[Generation Break 1]:[[Rest] this unit, choose a card from your hand, and discard it] Choose one of your rear-guards, and until end of turn, it gets [Power] +4000, and \"[AUTO](RC):At the end of your turn, draw a card.\".",
+        "clan": "Royal Paladin",
+        "race": "Giant",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0375.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 7000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0583", "PR/0375EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0583",
+          "fetchedAt": "2026-11-30T22:48:52.391Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0375EN",
+          "fetchedAt": "2026-11-04T17:35:10.739Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0584",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0584",
+        "name": "青閃の騎士 アドルフ",
+        "text": "【自】【(R)】【Gブレイク】(1)：このユニットのアタックがヴァンガードにヒットした時、【カウンターチャージ】(2)。",
+        "clan": "シャドウパラディン",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0584.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 9000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0584"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0584",
+          "fetchedAt": "2026-11-30T22:48:50.873Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0585",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0585",
+        "name": "Raychell",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0585.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0585"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0585",
+          "fetchedAt": "2026-11-30T22:48:50.122Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0587",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0587",
+        "name": "あいさいちゃん2017",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0587.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0587"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0587",
+          "fetchedAt": "2026-11-30T22:48:23.515Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0588",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0588",
+        "name": "迫撃の騎士 ディパテル",
+        "text": "【自】【(R)】【Gブレイク】(1)：[【カウンターブラスト】(1)]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットのパワー＋5000。",
+        "clan": "ロイヤルパラディン",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0588.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 3,
+      "power": 11000,
+      "shield": 0,
+      "critical": 1,
+      "skillIcon": "twin_drive",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0588"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0588",
+          "fetchedAt": "2026-11-30T22:48:22.045Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0592",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0592",
+        "name": "戸倉ミサキ役 能條愛未(乃木坂46)",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0592.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0592"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0592",
+          "fetchedAt": "2026-11-30T22:48:41.572Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0593",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0593",
+        "name": "葛木カムイ役 相馬眞太",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0593.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0593"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0593",
+          "fetchedAt": "2026-11-30T22:48:40.117Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0594",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0594",
+        "name": "三和タイシ役 石渡真修",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0594.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0594"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0594",
+          "fetchedAt": "2026-11-30T22:48:39.374Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0595",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0595",
+        "name": "鳴海アサカ役 柴 小聖",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0595.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0595"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0595",
+          "fetchedAt": "2026-11-30T22:48:37.696Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0596",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0596",
+        "name": "新城テツ役 坂垣怜次",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0596.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0596"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0596",
+          "fetchedAt": "2026-11-30T22:48:33.826Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0597",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0597",
+        "name": "新田シン役 森嶋秀太",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0597.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0597"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0597",
+          "fetchedAt": "2026-11-30T22:48:32.650Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0598",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0598",
+        "name": "石田ナオキ役 佐川大樹",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0598.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0598"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0598",
+          "fetchedAt": "2026-11-30T22:48:31.471Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0599",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0599",
+        "name": "小茂井シンゴ役 佐野真白",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0599.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0599"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0599",
+          "fetchedAt": "2026-11-30T22:48:30.715Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0600",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0600",
+        "name": "立凪タクト役 上村海成",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0600.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0600"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0600",
+          "fetchedAt": "2026-11-30T22:48:29.338Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0601",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0601",
+        "name": "蒼龍レオン役 丸目聖人",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0601.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0601"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0601",
+          "fetchedAt": "2026-11-30T22:48:28.573Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0602",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0602",
+        "name": "ジリアン・チェン役 MIO",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0602.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0602"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0602",
+          "fetchedAt": "2026-11-30T22:48:27.824Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0603",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0603",
+        "name": "シャーリーン・チェン役 YAE",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0603.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0603"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0603",
+          "fetchedAt": "2026-11-30T22:48:26.630Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0606",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0606",
+        "name": "Pleasure Stride　三森すずこ",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0606.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0606"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0606",
+          "fetchedAt": "2026-11-30T22:47:20.821Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0607",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0607",
+        "name": "Pleasure Stride　徳井青空",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0607.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0607"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0607",
+          "fetchedAt": "2026-11-30T22:47:19.650Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0608",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0608",
+        "name": "Pleasure Stride　佐々木未来",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0608.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0608"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0608",
+          "fetchedAt": "2026-11-30T22:47:18.914Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0609",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0609",
+        "name": "Pleasure Stride　橘田いずみ",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0609.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0609"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0609",
+          "fetchedAt": "2026-11-30T22:47:18.165Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0610",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0610",
+        "name": "わいどがる",
+        "text": "【自】：このユニットが(V)か(R)に登場した時、【ソウルチャージ】(1)。",
+        "clan": "ロイヤルパラディン",
+        "race": "ハイビースト",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0610.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 7000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0610"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0610",
+          "fetchedAt": "2026-11-30T22:48:45.229Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0612",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0612",
+        "name": "Milla Jovovich",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0612.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0612"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0612",
+          "fetchedAt": "2026-11-30T22:48:19.659Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0613",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0613",
+        "name": "オカダ・カズチカ",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0613.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0613"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0613",
+          "fetchedAt": "2026-11-30T22:48:07.403Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0642",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0642",
+        "name": "スチームスカラー シン・マギル",
+        "text": "【自】：[【ソウルブラスト】(2)]このユニットが(R)に登場した時、コストを払ってよい。払ったら、１枚引く。",
+        "clan": "ギアクロニクル",
+        "race": "ギアロイド",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0643.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 5000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0642"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0642",
+          "fetchedAt": "2026-11-30T22:47:25.540Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0649",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0649",
+        "name": "スイーティ・サーティーン",
+        "text": "【永】【(V)/(R)】深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：あなたのターン中、あなたのソウル１枚につき、このユニットのパワー＋1000。\n【自】【(R)】：あなたのターンの終了時、あなたのソウルが13枚以上なら、このユニットを退却させる。",
+        "clan": "ダークイレギュラーズ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0650.png"
+      },
+      "en": {
+        "number": "PR/0382EN",
+        "name": "Sweetie Thirteen",
+        "text": "[CONT](VC/RC)Darkness (Active if cards have been put into your soul during this turn):During your turn, this unit gets [Power] +1000 for each card in your soul.\n[AUTO](RC):At the end of your turn, if the number of cards in your soul is thirteen or more, retire this unit.",
+        "clan": "Dark Irregulars",
+        "race": "Human",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0382.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 3000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0649", "PR/0382EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0649",
+          "fetchedAt": "2026-11-30T22:47:15.830Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0382EN",
+          "fetchedAt": "2026-11-04T17:35:19.104Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0650",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0650",
+        "name": "マリンアスリート ララージャ",
+        "text": "【自】【(R)】【Gブレイク】(1)：このユニットがヴァンガードにアタックした時、そのターン中、このユニットのパワー＋2000し、そのターンの終了時、このユニットを手札に戻す。",
+        "clan": "バミューダ△",
+        "race": "マーメイド",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0651.png"
+      },
+      "en": {
+        "number": "PR/0418EN",
+        "name": "Marine Athlete, Larraya",
+        "text": "[AUTO](RC)[Generation Break 1]:When this unit attacks a vanguard, this unit gets [Power] +2000 until end of turn, and at the end of that turn, return this unit to your hand.",
+        "clan": "Bermuda Triangle",
+        "race": "Mermaid",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0418.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 9000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0650", "PR/0418EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0650",
+          "fetchedAt": "2026-11-30T22:47:05.345Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0418EN",
+          "fetchedAt": "2026-11-04T17:35:58.795Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0651",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0651",
+        "name": "バトルシスター もんぶらん",
+        "text": "【自】【Gブレイク】(1)：[【カウンターブラスト】(2)]このユニットが(R)に登場した時、コストを払ってよい。払ったら、あなたの山札の上から３枚をドロップゾーンに置き、それらのカードのグレード１種類につき、１枚引く。",
+        "clan": "オラクルシンクタンク",
+        "race": "エルフ",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0652.png"
+      },
+      "en": {
+        "number": "PR/0385EN",
+        "name": "Battle Sister, Mont Blanc",
+        "text": "[AUTO][Generation Break 1]:[Counter-Blast 2] When this unit is placed on (RC), you may pay the cost. If you do, put three cards from the top of your deck into your drop zone, and draw a card for each different grade among them.",
+        "clan": "Oracle Think Tank",
+        "race": "Elf",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0385.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 9000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0651", "PR/0385EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0651",
+          "fetchedAt": "2026-11-30T22:47:04.617Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0385EN",
+          "fetchedAt": "2026-11-04T17:35:22.494Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0653",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0653",
+        "name": "ダイモス・ベアー",
+        "text": "【自】【(R)】【Gブレイク】(1)：[このユニットを【レスト】し、呪縛する]あなたの他のユニットがアタックした時、コストを払ってよい。払ったら、そのバトル中、アタックしたユニットのパワー＋5000。",
+        "clan": "リンクジョーカー",
+        "race": "サイバービースト",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0653.png"
+      },
+      "en": {
+        "number": "PR/0309EN",
+        "name": "Deimos Bear",
+        "text": "[AUTO](RC)[Generation Break 1]:[Rest this unit, and lock it] When your other unit attacks, you may pay the cost. If you do, the unit that attacked gets [Power] +5000 until end of that battle.",
+        "clan": "Link Joker",
+        "race": "Cyber Beast",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0309.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 9000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0653", "PR/0309EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0653",
+          "fetchedAt": "2026-11-30T22:46:56.528Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0309EN",
+          "fetchedAt": "2026-11-04T17:33:54.245Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0660",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0660",
+        "name": "メサイアニック・ロード・ブラスター",
+        "text": "【自】【(V)】：あなたのドライブチェックで「ブラスター」を含むグレード２以上のカードがでた時、そのカードを(R)にコールしてよい。コールしたら、そのターン中、このユニットはそのユニットの元々のパワーを得る。「ブラスター・ブレード」を含むユニットをコールしたら、そのターン中、このユニットのクリティカル＋１。",
+        "clan": "ロイヤルパラディン",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0660.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 4,
+      "power": 13000,
+      "shield": 0,
+      "critical": 1,
+      "skillIcon": "twin_drive",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0660"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0660",
+          "fetchedAt": "2026-11-30T22:46:48.458Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0661",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0661",
+        "name": "遊星骸王者 ブラント",
+        "text": "【自】【(V)】：[【カウンターブラスト】(2)]このユニットが、アタックした時か、アタックされた時、あなたのダメージゾーンの枚数が相手のダメージゾーンの枚数以上なら、コストを払ってよい。払ったら、そのバトル中、相手のトリガー効果のうち、パワー＋5000以外の効果を『【クリティカル】あなたのヴァンガードすべてを選び、そのバトル中、クリティカル－１。』『【引】あなたのリアガードを１枚選び、退却させる。』『【醒】あなたの【スタンド】しているリアガードを１枚選び、【レスト】する。』『【治】あなたのヴァンガードに１ダメージ。（ダメージチェックは行う）』に変更する。",
+        "clan": "リンクジョーカー",
+        "race": "エイリアン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0661.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 3,
+      "power": 11000,
+      "shield": 0,
+      "critical": 1,
+      "skillIcon": "twin_drive",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0661"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0661",
+          "fetchedAt": "2026-11-30T22:46:47.279Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0662",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0662",
+        "name": "時を掴むギアキャット",
+        "text": "【永】【山札】【Gブレイク】(1)：タイムリープで、このカードを山札からコールする際、グレードを無視してコールできる。\n【永】【(R)】：タイムリープで、このユニットは山札の下に置かなくてもよい。",
+        "clan": "ギアクロニクル",
+        "race": "ギアビースト",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0662.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 6000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0662"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0662",
+          "fetchedAt": "2026-11-30T22:46:46.074Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0663",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0663",
+        "name": "炎の料理人 ディー",
+        "text": "【自】【Gブレイク】(1)：[【カウンターブラスト】(1)，あなたの手札から１枚選び、捨てる]あなたのカードの、効果かコストで、このユニットが(R)から退却した時、コストを払ってよい。払ったら、１枚引き、あなたのリアガードを１枚選び、そのターン中、パワー＋2000。",
+        "clan": "グランブルー",
+        "race": "ゾンビ",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0663.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 7000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0663"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0663",
+          "fetchedAt": "2026-11-30T22:46:44.892Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0668",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0668",
+        "name": "敏速医療 イロウエル",
+        "text": "【自】【(R)】【Gブレイク】(1)：[【カウンターブラスト】(1)，あなたの手札から１枚選び、ダメージゾーンに表で置く]このユニットがアタックした時、このユニットがブーストされているなら、コストを払ってよい。払ったら、あなたのダメージゾーンから１枚選び、手札に加える。",
+        "clan": "エンジェルフェザー",
+        "race": "エンジェル",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0668.png"
+      },
+      "en": {
+        "number": "PR/0386EN",
+        "name": "Brisk Medical, Iruel",
+        "text": "[AUTO](RC)[Generation Break 1]:[Counter-Blast 1 & Choose a card from your hand, and put it into your damage zone face up] When this unit attacks, if this unit is boosted ([Boost]), you may pay the cost. If you do, choose a card from your damage zone, and put it into your hand.",
+        "clan": "Angel Feather",
+        "race": "Angel",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0386.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 9000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0668", "PR/0386EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0668",
+          "fetchedAt": "2026-11-30T22:46:53.375Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0386EN",
+          "fetchedAt": "2026-11-04T17:35:23.822Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0672",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0672",
+        "name": "蒼波兵 スコープ・セイラー",
+        "text": "【自】【(R)】【Gブレイク】(1)：[【ソウルブラスト】(1)，このユニットを手札に戻す]あなたの「蒼波」を含むヴァンガードが【スタンド】した時、コストを払ってよい。払ったら、あなたの「蒼波」を含むユニットを１枚選び、そのターン中、パワー＋4000。",
+        "clan": "アクアフォース",
+        "race": "アクアロイド",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0672.png"
+      },
+      "en": {
+        "number": "PR/0310EN",
+        "name": "Blue Wave Soldier, Scope Sailor",
+        "text": "[AUTO](RC)[Generation Break 1]:[Soul-Blast 1 & Return this unit to your hand] When your vanguard with \"Blue Wave\" in its card name [Stand], you may pay the cost. If you do, choose one of your units with \"Blue Wave\" in its card name, and it gets [Power] +4000 until end of turn.",
+        "clan": "Aqua Force",
+        "race": "Aquaroid",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0310.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 1,
+      "power": 6000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "boost",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0672", "PR/0310EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0672",
+          "fetchedAt": "2026-11-30T22:46:49.960Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0310EN",
+          "fetchedAt": "2026-11-04T17:33:55.354Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0673",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0673",
+        "name": "ブリリアント・ハニー",
+        "text": "【自】【(R)】【Gブレイク】(1)：[【ソウルブラスト】(1)]このユニットがアタックした時、コストを払ってよい。払ったら、あなたの他の開花能力を持つリアガード１枚につき、そのバトル中、このユニットのパワー＋2000。あなたの開花能力を持つリアガードが３枚以上なら、【カウンターチャージ】(1)。",
+        "clan": "ネオネクタール",
+        "race": "インセクト",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0673.png"
+      },
+      "en": {
+        "number": "PR/0406EN",
+        "name": "Brilliant Honey",
+        "text": "[AUTO](RC)[Generation Break 1]:[Soul-Blast 1] When this unit attacks, you may pay the cost. If you do, this unit gets [Power] +2000 until end of that battle for each of your other rear-guards with the bloom ability. If the number of your rear-guards with the bloom ability is three or more, [Counter-Charge 1].",
+        "clan": "Neo Nectar",
+        "race": "Insect",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0406.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 9000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0673", "PR/0406EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0673",
+          "fetchedAt": "2026-11-30T22:46:49.212Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0406EN",
+          "fetchedAt": "2026-11-04T17:35:45.219Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0675",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0675",
+        "name": "一色日和-朧月夜-",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0675.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0675"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0675",
+          "fetchedAt": "2026-11-30T22:46:39.149Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0676",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0676",
+        "name": "一色日和-情ノ華-",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0676.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0676"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0676",
+          "fetchedAt": "2026-11-30T22:46:38.413Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0677",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0677",
+        "name": "遠海准司-朧月夜-",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0677.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0677"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0677",
+          "fetchedAt": "2026-11-30T22:46:37.226Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0678",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0678",
+        "name": "遠海准司-情ノ華-",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0678.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0678"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0678",
+          "fetchedAt": "2026-11-30T22:46:35.911Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0679",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0679",
+        "name": "黒崎眞弥-朧月夜-",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0679.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0679"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0679",
+          "fetchedAt": "2026-11-30T22:46:35.170Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0680",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0680",
+        "name": "黒崎眞弥-情ノ華-",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0680.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0680"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0680",
+          "fetchedAt": "2026-11-30T22:46:34.014Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0681",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0681",
+        "name": "酒井参輝-朧月夜-",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0681.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0681"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0681",
+          "fetchedAt": "2026-11-30T22:46:33.268Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0682",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0682",
+        "name": "酒井参輝-情ノ華-",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0682.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0682"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0682",
+          "fetchedAt": "2026-11-30T22:46:31.409Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0683",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0683",
+        "name": "九条武政-朧月夜-",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0683.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0683"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0683",
+          "fetchedAt": "2026-11-30T22:46:30.233Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0684",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0684",
+        "name": "九条武政-情ノ華-",
+        "text": "",
+        "clan": "エトランジェ",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0684.png"
+      },
+      "en": null,
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 10000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0684"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0684",
+          "fetchedAt": "2026-11-30T22:46:28.855Z",
+          "regulation": ""
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": false,
+        "mismatches": ["only on the Japanese site"],
+        "reviewed": "This card was never printed in English. Japanese text and stats are used (like BT11-055).",
+        "statsFrom": "jp"
+      }
+    },
+    {
+      "id": "PR17-0685",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0685",
+        "name": "仮面の奇術王 ハリー",
+        "text": "【超越】-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを(V)に【超越】する。\n奇術-【自】【(V)】：[【カウンターブラスト】(1)，あなたの、Ｇゾーンからこのユニットと同名の裏のカードを１枚選び、表にし、他のサークルのカードを２枚選び、ソウルに置く]このユニットがアタックした時、コストを払ってよい。払ったら、あなたのソウルから３枚まで選び、別々の(R)にコールし、そのターンの終了時、それらをソウルに置く。\n【永】【(V)】：あなたのＧゾーンの表の「ハリー」を含むカード１枚につき、あなたの奇術能力を持つリアガードすべてのパワー＋3000。",
+        "clan": "ペイルムーン",
+        "race": "エルフ",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0685.png"
+      },
+      "en": {
+        "number": "PR/0414EN",
+        "name": "Masquerade Master, Harri",
+        "text": "[Stride]-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] [Stride] this card on your (VC) from face down. \"Magia-[AUTO](VC):[Counter-Blast 1 & Choose a face down card with the same card name as this unit from your G zone, turn it face up, choose two cards in your other circles, and put them into your soul] When this unit attacks, you may pay the cost. If you do, choose up to three cards from your soul, call them to separate (RC), and at the end of that turn, put them into your soul.\"[CONT](VC):All of your rear-guards with the magia ability get [Power] +3000 for each face up card with \"Harri\" in its card name in your G zone.",
+        "clan": "Pale Moon",
+        "race": "Elf",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0414.png"
+      },
+      "cardType": "g_unit",
+      "grade": 4,
+      "power": 15000,
+      "shield": 0,
+      "critical": 1,
+      "skillIcon": "triple_drive",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0685", "PR/0414EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0685",
+          "fetchedAt": "2026-11-30T22:46:43.630Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0414EN",
+          "fetchedAt": "2026-11-04T17:35:54.119Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0686",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0686",
+        "name": "夜薔薇の海賊王 ナイトローゼ",
+        "text": "【超越】-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを(V)に【超越】する。\n【起】【(V)】【ターン1回】：[【カウンターブラスト】(1)，あなたのＧゾーンからこのユニットと同名の裏のカードを１枚選び、表にする]あなたの、ドロップゾーンからＧゾーンの表のカードの枚数＋１枚まで選び、亡霊状態で別々の(R)にコールし、３枚以上コールしたら、このユニットのクリティカル＋１。\n【自】【(V)】：あなたのバトルフェイズ開始時、あなたのドロップゾーンの「ナイトローゼ」を含むカード１枚につき、あなたのユニットを１枚選び、そのターン中、パワー＋5000。",
+        "clan": "グランブルー",
+        "race": "ヴァンパイア",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0686.png"
+      },
+      "en": {
+        "number": "PR/0415EN",
+        "name": "Pirate King of the Roseate Twilight, Nightrose",
+        "text": "[Stride]-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] [Stride] this card on your (VC) from face down. \"[ACT](VC)[1/turn]:[Counter-Blast 1 & Choose a face down card with the same card name as this unit from your G zone, and turn it face up] Choose up to the number of cards in your drop zone as the number of face up cards in your G zone +1, call them to separate (RC) as hollowed, and if you called three or more cards, this unit gets [Critical] +1.\"[AUTO](VC):At the beginning of your battle phase, choose one of your units for each card with \"Nightrose\" in its card name in your drop zone, and they get [Power] +5000 until end of turn.",
+        "clan": "Granblue",
+        "race": "Vampire",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0415.png"
+      },
+      "cardType": "g_unit",
+      "grade": 4,
+      "power": 15000,
+      "shield": 0,
+      "critical": 1,
+      "skillIcon": "triple_drive",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0686", "PR/0415EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0686",
+          "fetchedAt": "2026-11-30T22:46:42.447Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0415EN",
+          "fetchedAt": "2026-11-04T17:35:55.462Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "PR17-0688",
+      "set": "PR17",
+      "jp": {
+        "number": "PR/0688",
+        "name": "振武の騎士 ドルイス",
+        "text": "【永】【(R)】【Gブレイク】(1)結束（このターンにあなたがユニットを２枚以上コールしていれば有効）：あなたの他のリアガードすべては『ブースト』を得る。",
+        "clan": "ゴールドパラディン",
+        "race": "ヒューマン",
+        "image": "/wordpress/wp-content/images/cardlist/PR/pr_0688.png"
+      },
+      "en": {
+        "number": "PR/0311EN",
+        "name": "Knight of Trembling Prowess, Druis",
+        "text": "[CONT](RC)[Generation Break 1]Unite (Active if you have called two or more cards during this turn):All of your other rear-guards get \"Boost ([Boost])\".",
+        "clan": "Gold Paladin",
+        "race": "Human",
+        "image": "/wordpress/wp-content/images/cardlist/s/pr_0311h.png"
+      },
+      "cardType": "normal_unit",
+      "grade": 2,
+      "power": 9000,
+      "shield": 5000,
+      "critical": 1,
+      "skillIcon": "intercept",
+      "trigger": null,
+      "sentinel": false,
+      "rarity": "PR",
+      "printings": ["PR/0688", "PR/0311EN"],
+      "sources": {
+        "jp": {
+          "url": "https://cf-vanguard.com/manage/card-list-user/detail?cardno=PR%2F0688",
+          "fetchedAt": "2026-11-30T22:46:26.869Z",
+          "regulation": ""
+        },
+        "en": {
+          "url": "https://en.cf-vanguard.com/cardlist/?cardno=PR/0311EN",
+          "fetchedAt": "2026-11-04T17:33:56.524Z",
+          "regulation": "G-Regulation"
+        }
+      },
+      "checks": {
+        "jpEnStatsMatch": true,
+        "mismatches": []
+      }
+    }
+  ],
+  "reprints": [
+    {
+      "number": "PR/0405",
+      "id": "G-TD01-002"
+    },
+    {
+      "number": "PR/0406",
+      "id": "G-TD02-002"
+    },
+    {
+      "number": "PR/0407",
+      "id": "G-TD03-002"
+    },
+    {
+      "number": "PR/0494",
+      "id": "G-BT04-002"
+    },
+    {
+      "number": "PR/0495",
+      "id": "G-BT04-003"
+    },
+    {
+      "number": "PR/0496",
+      "id": "G-BT04-010"
+    },
+    {
+      "number": "PR/0517",
+      "id": "BT04-015"
+    },
+    {
+      "number": "PR/0518",
+      "id": "G-BT03-012"
+    },
+    {
+      "number": "PR/0519",
+      "id": "G-BT06-035"
+    },
+    {
+      "number": "PR/0520",
+      "id": "G-BT06-051"
+    },
+    {
+      "number": "PR/0527",
+      "id": "BT02-059"
+    },
+    {
+      "number": "PR/0528",
+      "id": "G-BT06-050"
+    },
+    {
+      "number": "PR/0529",
+      "id": "EB05-031"
+    },
+    {
+      "number": "PR/0530",
+      "id": "G-CHB02-028"
+    },
+    {
+      "number": "PR/0531",
+      "id": "BT09-083"
+    },
+    {
+      "number": "PR/0532",
+      "id": "G-BT07-053"
+    },
+    {
+      "number": "PR/0533",
+      "id": "G-LD01-015"
+    },
+    {
+      "number": "PR/0534",
+      "id": "G-BT06-065"
+    },
+    {
+      "number": "PR/0535",
+      "id": "EB03-032"
+    },
+    {
+      "number": "PR/0536",
+      "id": "G-BT07-061"
+    },
+    {
+      "number": "PR/0537",
+      "id": "EB12-034"
+    },
+    {
+      "number": "PR/0538",
+      "id": "G-BT08-065"
+    },
+    {
+      "number": "PR/0539",
+      "id": "BT02-064"
+    },
+    {
+      "number": "PR/0540",
+      "id": "G-BT07-072"
+    },
+    {
+      "number": "PR/0541",
+      "id": "G-TCB01-051"
+    },
+    {
+      "number": "PR/0542",
+      "id": "G-TCB01-053"
+    },
+    {
+      "number": "PR/0543",
+      "id": "G-TCB01-064"
+    },
+    {
+      "number": "PR/0544",
+      "id": "G-TCB01-063"
+    },
+    {
+      "number": "PR/0545",
+      "id": "BT09-054"
+    },
+    {
+      "number": "PR/0546",
+      "id": "G-BT03-081"
+    },
+    {
+      "number": "PR/0547",
+      "id": "BT12-060"
+    },
+    {
+      "number": "PR/0548",
+      "id": "G-BT02-060"
+    },
+    {
+      "number": "PR/0549",
+      "id": "BT13-067"
+    },
+    {
+      "number": "PR/0550",
+      "id": "G-BT01-096"
+    },
+    {
+      "number": "PR/0551",
+      "id": "BT13-076"
+    },
+    {
+      "number": "PR/0552",
+      "id": "G-CHB02-035"
+    },
+    {
+      "number": "PR/0553",
+      "id": "G-TD05-019"
+    },
+    {
+      "number": "PR/0554",
+      "id": "BT17-091"
+    },
+    {
+      "number": "PR/0555",
+      "id": "BT16-093"
+    },
+    {
+      "number": "PR/0556",
+      "id": "G-TCB01-075"
+    },
+    {
+      "number": "PR/0557",
+      "id": "BT05-077"
+    },
+    {
+      "number": "PR/0558",
+      "id": "G-BT03-103"
+    },
+    {
+      "number": "PR/0559",
+      "id": "BT03-054"
+    },
+    {
+      "number": "PR/0560",
+      "id": "G-BT05-090"
+    },
+    {
+      "number": "PR/0561",
+      "id": "G-TD01-019"
+    },
+    {
+      "number": "PR/0562",
+      "id": "G-BT05-103"
+    },
+    {
+      "number": "PR/0563",
+      "id": "BT13-087"
+    },
+    {
+      "number": "PR/0564",
+      "id": "G-BT06-094"
+    },
+    {
+      "number": "PR/0565",
+      "id": "EB06-034"
+    },
+    {
+      "number": "PR/0566",
+      "id": "G-CB03-027"
+    },
+    {
+      "number": "PR/0567",
+      "id": "BT13-098"
+    },
+    {
+      "number": "PR/0568",
+      "id": "G-BT09-103"
+    },
+    {
+      "number": "PR/0569",
+      "id": "G-TCB02-063"
+    },
+    {
+      "number": "PR/0570",
+      "id": "G-BT04-099"
+    },
+    {
+      "number": "PR/0571",
+      "id": "BT09-092"
+    },
+    {
+      "number": "PR/0572",
+      "id": "G-TCB02-075"
+    },
+    {
+      "number": "PR/0573",
+      "id": "BT16-102"
+    },
+    {
+      "number": "PR/0574",
+      "id": "G-TD03-019"
+    },
+    {
+      "number": "PR/0580",
+      "id": "G-EB03-025"
+    },
+    {
+      "number": "PR/0586",
+      "id": "G-FC01-001"
+    },
+    {
+      "number": "PR/0589",
+      "id": "G-BT11-026"
+    },
+    {
+      "number": "PR/0590",
+      "id": "PR16-0381"
+    },
+    {
+      "number": "PR/0591",
+      "id": "PR16-0382"
+    },
+    {
+      "number": "PR/0604",
+      "id": "PR16-0383"
+    },
+    {
+      "number": "PR/0605",
+      "id": "PR16-0384"
+    },
+    {
+      "number": "PR/0611",
+      "id": "BT01-016"
+    },
+    {
+      "number": "PR/0614",
+      "id": "G-BT11-051"
+    },
+    {
+      "number": "PR/0615",
+      "id": "BT02-068"
+    },
+    {
+      "number": "PR/0616",
+      "id": "BT06-058"
+    },
+    {
+      "number": "PR/0617",
+      "id": "G-BT03-053"
+    },
+    {
+      "number": "PR/0618",
+      "id": "BT06-087"
+    },
+    {
+      "number": "PR/0619",
+      "id": "BT10-073"
+    },
+    {
+      "number": "PR/0620",
+      "id": "TD02-016"
+    },
+    {
+      "number": "PR/0621",
+      "id": "G-BT11-082"
+    },
+    {
+      "number": "PR/0622",
+      "id": "BT03-061"
+    },
+    {
+      "number": "PR/0623",
+      "id": "BT09-057"
+    },
+    {
+      "number": "PR/0624",
+      "id": "BT06-096"
+    },
+    {
+      "number": "PR/0625",
+      "id": "BT02-074"
+    },
+    {
+      "number": "PR/0626",
+      "id": "BT08-057"
+    },
+    {
+      "number": "PR/0627",
+      "id": "G-BT05-076"
+    },
+    {
+      "number": "PR/0628",
+      "id": "BT02-048"
+    },
+    {
+      "number": "PR/0629",
+      "id": "BT07-092"
+    },
+    {
+      "number": "PR/0630",
+      "id": "BT07-079"
+    },
+    {
+      "number": "PR/0631",
+      "id": "G-CB04-027"
+    },
+    {
+      "number": "PR/0632",
+      "id": "BT02-055"
+    },
+    {
+      "number": "PR/0633 B",
+      "id": "G-CB01-023"
+    },
+    {
+      "number": "PR/0633 W",
+      "id": "G-CB01-023"
+    },
+    {
+      "number": "PR/0634",
+      "id": "BT09-062"
+    },
+    {
+      "number": "PR/0635",
+      "id": "G-BT04-098"
+    },
+    {
+      "number": "PR/0636",
+      "id": "BT07-065"
+    },
+    {
+      "number": "PR/0637",
+      "id": "G-BT08-103"
+    },
+    {
+      "number": "PR/0638",
+      "id": "G-BT05-022"
+    },
+    {
+      "number": "PR/0639",
+      "id": "G-BT11-037"
+    },
+    {
+      "number": "PR/0640",
+      "id": "G-CB01-007"
+    },
+    {
+      "number": "PR/0641",
+      "id": "G-BT02-052"
+    },
+    {
+      "number": "PR/0643",
+      "id": "G-BT01-024"
+    },
+    {
+      "number": "PR/0644",
+      "id": "G-BT09-029"
+    },
+    {
+      "number": "PR/0645",
+      "id": "G-BT03-028"
+    },
+    {
+      "number": "PR/0646",
+      "id": "G-BT01-041"
+    },
+    {
+      "number": "PR/0647",
+      "id": "G-BT02-041"
+    },
+    {
+      "number": "PR/0648",
+      "id": "G-TCB01-026"
+    },
+    {
+      "number": "PR/0652",
+      "id": "BT05-016"
+    },
+    {
+      "number": "PR/0656",
+      "id": "G-BT03-025"
+    },
+    {
+      "number": "PR/0657",
+      "id": "G-BT05-035"
+    },
+    {
+      "number": "PR/0658",
+      "id": "BT13-038"
+    },
+    {
+      "number": "PR/0659",
+      "id": "G-BT06-043"
+    },
+    {
+      "number": "PR/0670",
+      "id": "PR15-0316"
+    },
+    {
+      "number": "PR/0671",
+      "id": "PR15-0372"
+    },
+    {
+      "number": "PR/0674",
+      "id": "G-TD15-014"
+    },
+    {
+      "number": "PR/0687",
+      "id": "G-TD09-002"
+    }
+  ],
+  "enOnly": []
+}

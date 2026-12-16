@@ -32,13 +32,29 @@ export function normalRide(d: Draft, player: PlayerId, cardId: InstanceId): void
  * Legion (CR 10.1.24.1): put `mate` next to the vanguard `leader`, in the same orientation,
  * making them a Legion Leader and Legion Mate. Placing by legion is not a ride (10.1.5.1.3).
  */
-export function legion(d: Draft, player: PlayerId, leader: InstanceId, mate: InstanceId): void {
+export function legion(
+  d: Draft,
+  player: PlayerId,
+  leader: InstanceId,
+  mate: InstanceId,
+  /** A legion of heart cards (CR 1.48.1 10.25.18): the one of the two that is put onto (VC). */
+  newHeart?: InstanceId,
+): void {
   const s = d.state;
-  const orientation = s.cards[leader]!.orientation;
-  moveCard(d, mate, { player, zone: 'circle', circle: 'vanguard' }, 'legion', { orientation });
+  const to = { player, zone: 'circle', circle: 'vanguard' } as const;
+  if (newHeart !== undefined) moveCard(d, newHeart, to, 'legion', { asHeart: true });
+  else moveCard(d, mate, to, 'legion', { orientation: s.cards[leader]!.orientation });
   s.players[player].legion = { leader, mate };
   s.turnFlags.legioned = [...(s.turnFlags.legioned ?? []), leader];
   for (const id of [leader, mate]) if (!s.everInLegion.includes(id)) s.everInLegion.push(id);
+  // Delayed Legion (house rule): every legion, by Seek Mate or by another effect (Thing Saver
+  // Dragon legions again), loses its mate at the player's next stand phase. A player has one
+  // legion at a time, so this replaces the record of one that has already ended.
+  if (s.customRules?.delayedLegion)
+    s.delayedLegions = [
+      ...(s.delayedLegions ?? []).filter((x) => x.player !== player),
+      { player, leader, mate },
+    ];
   emit(d, { type: 'LEGION', player, leader, mate });
 }
 

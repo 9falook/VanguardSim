@@ -67,6 +67,42 @@ describe('C1: 9K grade 3 bonus', () => {
     expect(basePower(g, ctx, unitAt(g, 0, 'vanguard'))).toBe(9000);
   });
 
+  // owner feedback 2026-11-30: the picker offered the rule in Original Era - Expanded, but the
+  // engine only applied it in Original Era
+  it.each([1000, 2000] as const)(
+    'Original Era - Expanded: +%i on (VC) for a printed 9000 grade 3, same limits',
+    (bonus) => {
+      const ex = (st: GameState): GameState => ({
+        ...withRules(st, { nineKGrade3: bonus }),
+        formatId: 'ORIGINAL_EXPANDED',
+      });
+      const s = ex(vanguardScene(NINE_K, NINE_K));
+      expect(basePower(s, ctx, unitAt(s, 0, 'vanguard'))).toBe(9000 + bonus);
+      expect(basePower(s, ctx, unitAt(s, 0, 'front_left'))).toBe(9000);
+      const ten = ex(vanguardScene(TEN_K));
+      expect(basePower(ten, ctx, unitAt(ten, 0, 'vanguard'))).toBe(10000);
+      // other power effects add on top; the bonus is counted once
+      const vc = unitAt(s, 0, 'vanguard');
+      const pumped: GameState = {
+        ...s,
+        modifiers: [{ target: vc, stat: 'power', amount: 3000, until: 'end_of_turn' }],
+      };
+      expect(basePower(pumped, ctx, vc)).toBe(12000 + bonus);
+      const reduced = ex(vanguardScene(TEN_K));
+      const rvc = unitAt(reduced, 0, 'vanguard');
+      expect(
+        basePower(
+          {
+            ...reduced,
+            modifiers: [{ target: rvc, stat: 'power', amount: -1000, until: 'end_of_turn' }],
+          },
+          ctx,
+          rvc,
+        ),
+      ).toBe(9000);
+    },
+  );
+
   it('a printed 10000 reduced to 9000 by an effect does not qualify', () => {
     const s = withRules(vanguardScene(TEN_K), { nineKGrade3: 1000 });
     const vc = unitAt(s, 0, 'vanguard');

@@ -107,7 +107,6 @@ export function validateAbilities(
           case 'extra_phases':
           case 'shuffle':
           case 'extra_turn':
-          case 'delay_legion_end':
           case 'look_top_place':
           case 'end_normal_ride':
           case 'no_normal_ride_next':
@@ -125,6 +124,9 @@ export function validateAbilities(
             break;
           case 'as_opponent':
             checkSteps(st.steps, here);
+            break;
+          case 'choose_opponent_circle':
+            bound.add(st.as);
             break;
           case 'top_to':
             if (!Number.isInteger(st.n) || st.n < 1) report(`${here}: n must be ≥ 1`);

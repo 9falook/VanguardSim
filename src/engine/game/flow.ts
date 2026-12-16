@@ -8,6 +8,7 @@ import { lostIcon } from '../abilities/catalog';
 import { continuousDrive, hasPermission, isRestricted } from '../abilities/continuous';
 import type { Task } from '../state/tasks';
 import {
+  attackersOf,
   type BattleState,
   circleCards,
   other,
@@ -311,7 +312,13 @@ export function runFlowTask(d: Draft, task: FlowTask): void {
       // CR 7.6.1.9: "when attack hits" abilities trigger after retirement (once per unit hit).
       for (const t of hitUnits) {
         const targetWasVanguard = t.circle === 'vanguard';
-        emit(d, { type: 'ATTACK_HIT', attacker: b.attacker, target: t.id, targetWasVanguard });
+        emit(d, {
+          type: 'ATTACK_HIT',
+          attacker: b.attacker,
+          attackerMate: b.attackerMate,
+          target: t.id,
+          targetWasVanguard,
+        });
       }
       return;
     }
@@ -322,7 +329,7 @@ export function runFlowTask(d: Draft, task: FlowTask): void {
       if (b?.retireAttacker && isOnCircle(s, b.attacker, b.attackerCircle)) {
         moveCard(d, b.attacker, { player: s.cards[b.attacker]!.owner, zone: 'drop' }, 'retire');
       }
-      if (b) s.turnFlags.battled = [...(s.turnFlags.battled ?? []), b.attacker];
+      if (b) s.turnFlags.battled = [...(s.turnFlags.battled ?? []), ...attackersOf(b)];
       // CR 7.7.1.2: the battle ends and "until end of battle" effects cease.
       expire(d, 'end_of_battle');
       s.battle = null;
@@ -356,7 +363,7 @@ function damageStep(d: Draft): void {
       attackerThere &&
       targetThere &&
       (defensePower <= attackPower ||
-        hasPermission(s, d.ctx, b.attacker, 'hit_regardless_of_power')) &&
+        attackersOf(b).some((id) => hasPermission(s, d.ctx, id, 'hit_regardless_of_power'))) &&
       !isRestricted(s, d.ctx, t.id, 'cannot_be_hit');
     if (hit) b.hits.push(t.id);
     emit(d, { type: 'ATTACK_RESOLVED', target: t.id, hit, attackPower, defensePower });
@@ -367,7 +374,8 @@ function damageStep(d: Draft): void {
   const vanguardHit = battleTargets(b).some(
     (t) => t.circle === 'vanguard' && b.hits.includes(t.id),
   );
-  if (vanguardHit && !isRestricted(s, d.ctx, b.attacker, 'no_damage')) {
+  // CR 1.48.1 10.25.6.1: if either unit of a legion cannot deal damage, neither does
+  if (vanguardHit && !attackersOf(b).some((id) => isRestricted(s, d.ctx, id, 'no_damage'))) {
     const defender = other(s.activePlayer);
     const damage = currentCritical(s, d.ctx, b.attacker);
     if (damage > 0) {

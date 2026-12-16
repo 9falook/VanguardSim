@@ -679,6 +679,103 @@ const PR_PAIRS: Readonly<Record<string, Readonly<Record<string, string>>>> = {
     '0291': '0163', // 真・究極次元ロボ グレートダイカイザー True Ultimate Dimensional Robo, Great Daikaiser
     '0293': '0164', // アモンの主謀者 アスタロト Amon's Leader, Astaroth
   },
+  // G era (owner 2026-11-30), checked by name; no English printing: 0308 魔獣 デゴル, 0309 人型魔導具 阿号,
+  // 0310 黄金騎士ガロ翔 (the scan's "Knight of Endurance, Lucan" is wrong), 0334 もずやん, 0338
+  // ゲイシャライザー, 0346 ヴァンガ郎, 0352 KIRIMIちゃん., 0353 護衛艦「いずも」
+  PR15: {
+    '0278': '0186', // ナイト・オブ・シンセリティ Knight of Sincerity
+    '0280': '0188', // デザートガンナー ショウラン Desert Gunner, Shoran
+    '0281': '0189', // ディヴァージェンス・ドラゴン Divergence Dragon
+    '0297': '0207', // スチームソルジャー アル Steam Soldier, Alu
+    '0298': '0201', // くーるがる Coolgal
+    '0299': '0202', // 荘厳の騎士 バルベリト Knight of Solemnity, Balberith
+    '0300': '0203', // 忍妖 ニュードークラウド Stealth Fiend, Nyudo Cloud
+    '0301': '0204', // 次元ロボ・オペレーター ユウカ Dimensional Robo Operator, Yuka
+    '0302': '0205', // 轟脚のブラストモンク Blast Monk of the Thundering Foot
+    '0303': '0206', // ヴィジョナリー・ジェミニ Visionary Gemini
+    '0304': '0193', // 暗黒騎士 グリム・リクルーター Dark Knight, Grim Recruiter
+    '0311': '0194', // サーブミュー Sabmyu
+    '0312': '0210', // フィアスバウ Fiercebau
+    '0314': '0195', // 禁書を読み解く者 Decipherer of Prohibited Books
+    '0315': '0196', // ふぁーむがる Fhamgal
+    '0316': '0197', // リザードソルジャー ベローグ Lizard Soldier, Bellog
+    '0319': '0200', // フライング・ライブラリアン Flying Librarian
+    '0320': '0228', // 三日月宗近 Mikazuki Munechika
+    '0321': '0208', // 魔法の応援 ニナ Magical Yell, Nina
+    '0322': '0220', // メディカルボマー・ナース Medical Bomber Nurse
+    '0323': '0221', // 鍛冶の神 ヘパイストス Deity of Smithing, Hephaestus
+    '0324': '0222', // 宇宙勇機 グランレンジャー Cosmic Hero, Grandranger
+    '0325': '0223', // ブラスチェイン・ドラゴン Brasschain Dragon
+    '0326': '0225', // ブリリアン・ブリスター Brillian Blister
+    '0335': '0227', // ライトエレメンタル サニー Light Elemental, Sunny
+    '0337': '0229', // 波動する根絶者 グレイドール Waving Deletor, Greidhol
+    '0343': '0236', // 蒼嵐戦姫 コーラリア Blue Storm Battle Princess, Koralia
+    '0344': '0235', // 白昼夢の音色 アーニー Daydream Tone, Arny
+    '0354': '0152', // 時空竜 ロストエイジ・ドラゴン Interdimensional Dragon, Lost Age Dragon
+    '0372': '0238', // 星輝兵 ミューレプトン Star-vader, Mulepton
+  },
+  // checked by name; wrong scan candidates left out: 0478 禁忌の凶眼 ブラン (not Dragwizard, Uscias),
+  // 0491 あいさいちゃん (not Knight of Spring Sun, Conanus). No English page: 0433, 0440, 0445, 0482,
+  // 0486, 0521 and the "no candidate" cards (unofficial English, data/translations/unofficial.json)
+  PR16: {
+    '0369': '0257', // 甘い魔法使い ロンネ Chocolatier, Ronne
+    '0373': '0239', // チアガール ルーシー Cheer Girl, Lucy
+    '0375': '0240', // 駆け出し忍鬼 イチノセ Stealth Rogue of Running Off, Ichinose
+    '0376': '0241', // サベイジ・フォクシー Savage Foxy
+    '0378': '0248', // 黄金竜 ライジングシャイン・ドラゴン Golden Dragon, Rising Shine Dragon
+    '0388': '0243', // デビルダム・ケミスト Devildom Chemist
+    '0394': '0263', // そにっくがる Soniccgal
+    '0400': '0260', // Duo 空前絶後の妹 メーア Duo Absolute Sister, Meer
+    '0401': '0261', // 夢への階段 シズク Dreaming Step, Shizuku
+    '0402': '0262', // 華踊る綺羅星 オリヴィア Cheerfully Etoile, Olyvia
+    '0404': '0256', // ドラゴンダンサー カリン Dragon Dancer, Karin
+    '0434': '0258', // 朝陽の騎士 エダドゥス Knight of Morning Sun, Edadus
+    '0438': '0252', // 宇宙勇機 グランレディ Cosmic Hero, Grandlady
+    '0439': '0253', // エキセントリック・ディセクター Eccentric Dissector
+    '0441': '0259', // ワンダーフリル ナノカ Wonder Frill, Nanoka
+    '0442': '0176', // スチームファイター メスヘデ Steam Fighter, Mesh-he
+    '0448': '0269', // サンダーエレメンタル ゴロロ Thunder Elemental, Gororo
+    '0479': '0268', // フューリーミニッツ・ドラゴン Furyminute Dragon
+    '0489': '0271', // 竜刻魔道士 キアン Dragwizard, Cian
+    '0512': '0273', // 赤閃の騎士 フェルディア Knight of Red Flash, Ferdiad
+    '0513': '0276', // 魔剣海賊 ディアーヌ Demonic Sword Pirate, Dianne
+    '0514': '0274', // 戦場の歌姫 パンテア Battle Siren, Pantea
+    '0525': '0275', // カタルシス・ビビッド Catharsis Vivid
+    '0526': '0278', // 黒衣の調合 ヒニエル Black Mixer, Hiniel
+  },
+  // checked by name; wrong scan candidates left out: 0393 ヒドゥンエッジ・クロウ (not Blazebau), 0642
+  // スチームスカラー シン・マギル (not Ladinas), 0662 時を掴むギアキャット (not Richard). The "no
+  // candidate" cards have no English page (unofficial English)
+  PR17: {
+    '0395': '0264', // エンドレスフレア・ドラゴン Endless Flare Dragon
+    '0576': '0338', // 竜刻魔道士 ウスキアス Dragwizard, Uscias
+    '0577': '0341', // 春陽の騎士 コナヌス Knight of Spring Sun, Conanus
+    '0578': '0340', // 衝竜 チャージングパキケファロ Collision Dragon, Charging Pachycephalo
+    '0579': '0371', // 秘匿の忍鬼 タンバ Stealth Rogue of Concealment, Tanba
+    '0582': '0409', // テーパリング・ビーバー Tapering Beaver
+    '0583': '0375', // 画策の賢者 メール Sage of Plans, Mail
+    '0649': '0382', // スイーティ・サーティーン Sweetie Thirteen
+    '0650': '0418', // マリンアスリート ララージャ Marine Athlete, Larraya
+    '0651': '0385', // バトルシスター もんぶらん Battle Sister, Mont Blanc
+    '0653': '0309', // ダイモス・ベアー Deimos Bear
+    '0668': '0386', // 敏速医療 イロウエル Brisk Medical, Iruel
+    '0672': '0310', // 蒼波兵 スコープ・セイラー Blue Wave Soldier, Scope Sailor
+    '0673': '0406', // ブリリアント・ハニー Brilliant Honey
+    '0685': '0414', // 仮面の奇術王 ハリー Masquerade Master, Harri
+    '0686': '0415', // 夜薔薇の海賊王 ナイトローゼ Pirate King of the Roseate Twilight, Nightrose
+    '0688': '0311', // 振武の騎士 ドルイス Knight of Trembling Prowess, Druis
+  },
+  // checked by name; wrong scan candidates left out: 0691 忍獣 ムソウビャッコ (not Higanguma), 0704
+  // Chouchou パラル and 0706 Chouchou ナナネ (not the Duo Falling Heart cards), 0750 熊時計 (not
+  // Agleam); 0694 is Pulsar, Poppins Pony (the scan offered Fwarlun)
+  PR18: {
+    '0694': '0416', // 刻獣 ポピンズ・ポニー Pulsar, Poppins Pony
+    '0699': '0413', // 宇宙勇機 グランエイダー Cosmic Hero, Grandaider
+    '0737': '0448', // バトルシスター ぽるぼろん Battle Sister, Polvoron
+    '0738': '0451', // 豊穣の抹消者 ヨウキ Fertility Eradicator, Youki
+    '0739': '0452', // ホッピング・バルーン Hopping Balloon
+    '0740': '0449', // お化けのでゅーい Dewey the Ghostie
+  },
 };
 /**
  * G-era cards on a PR list: not Original Era cards, so they are left out of the list's set and wait
@@ -708,7 +805,7 @@ const refresh = args.includes('--refresh');
 const images = args.includes('--images');
 // boosters, trial decks and the side sets of DECISIONS D-029
 // …and the G era's products (DECISIONS D-034): G-BT01, G-TD01, G-EB01, G-CB01, G-CHB01, G-FC01, …
-if (!set || !/^((BT|TD|EB|FC|DG|MBT|MTD)\d{2}|G-[A-Z]{2,4}\d{2}|PR1[1-4]|VZ01)$/.test(set)) {
+if (!set || !/^((BT|TD|EB|FC|DG|MBT|MTD)\d{2}|G-[A-Z]{2,4}\d{2}|PR1[1-8]|VZ01)$/.test(set)) {
   console.error(
     'usage: npm run cards:import -- BT01|TD01|EB01|FC01|MBT01|G-TD01|G-BT01|PR11|… [--refresh] [--images]',
   );
@@ -881,7 +978,12 @@ async function fetchEnPr(): Promise<Fetched[]> {
 
 /** PR lists hold a card several times (other art): the lowest number is the base, the rest printings. */
 function groupPr(site: Site, fetched: Fetched[]): ReturnType<typeof group> {
-  const key = (f: Fetched) => /^(?:PR|VZ)\/(\d{3,4}[A-Z]?)(?:EN.*)?$/.exec(f.card.number)![1]!;
+  // "PR/0471 B" / "PR/0471 W" (2016, colour variants): the letter joins the number like "0195B"
+  const key = (f: Fetched) => {
+    const m = /^(?:PR|VZ)\/(\d{3,4}) ?([A-Z]?)(?:EN.*)?$/.exec(f.card.number);
+    if (!m) throw new Error(`${site}: unexpected PR number "${f.card.number}"`);
+    return `${m[1]}${m[2]}`;
+  };
   const bases = new Map<string, Fetched>();
   const printings = new Map<string, string[]>();
   for (const f of [...fetched].sort((a, b) => key(a).localeCompare(key(b)))) {
@@ -1091,6 +1193,20 @@ const STRIDE_LINE =
 const NO_OFFICIAL_ARCHIVE: Readonly<
   Record<string, { text: string; shield?: number; url: string; stamp: string }>
 > = {
+  // 時空竜 ロストエイジ・ドラゴン (PR/0354, English PR/0152EN; MB/025 in the owner's workbook): no
+  // pre-2020 archive of the official page, checked against the archived wiki page
+  'PR15-0354': {
+    text: `${STRIDE_LINE}\n[AUTO](VC):When this unit's attack hits a vanguard, choose one of your opponent's rear-guards, and your opponent puts that unit on the bottom of his or her deck.`,
+    url: 'https://web.archive.org/web/20191023215534/https://cardfight.fandom.com/wiki/Interdimensional_Dragon,_Lost_Age_Dragon',
+    stamp: '2019-10-23T21:55:34.000Z',
+  },
+  // 豊穣の抹消者 ヨウキ (PR/0738, English PR/0451EN): no pre-2020 archive of the official page,
+  // checked against the archived wiki page
+  'PR18-0738': {
+    text: '[AUTO]:[Bind this card face up & Choose another card with "Heal" from your drop zone, and bind it face up] When this card is discarded from your hand for the cost of calling a [G Guardian], you may pay the cost. If you do, [Counter-Charge 1] or [Soul-Charge 1].',
+    url: 'https://web.archive.org/web/20191121204553/https://cardfight.fandom.com/wiki/Fertility_Eradicator,_Youki',
+    stamp: '2019-11-21T20:45:53.000Z',
+  },
   'G-TD03-001': {
     text: `${STRIDE_LINE}\n[AUTO](VC):When this unit's attack hits a vanguard, choose one of your rear-guards, search your deck for up to one card with the same name as that unit, call it to (RC), shuffle your deck, and the unit called with this effect gets [Power] +2000 until end of turn.`,
     url: 'https://web.archive.org/web/20190721000620/https://cardfight.fandom.com/wiki/Flower_Princess_of_Spring,_Arborea',

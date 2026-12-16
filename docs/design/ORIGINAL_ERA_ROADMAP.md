@@ -54,6 +54,10 @@ product's 19 cards. No official source found gives the copy counts, so those are
 | 2012 | 38 → done: set `PR12`                                                                       |
 | 2013 | 58 printings → done: 50 cards, set `PR13` (A/B promos are one card)                         |
 | 2014 | 79 printings → done: 66 cards, set `PR14`; PR/0250, 0258 and 0271 wait for the Expanded Era |
+| 2015 | 69 printings → done (2026-11-30): 39 cards, set `PR15` (G era, collection G-PR)             |
+| 2016 | 160 printings → done: 48 cards, set `PR16`; 8 pending (needsReview, collection PR-PENDING)  |
+| 2017 | 170 printings → done: 59 cards, set `PR17`; 9 pending                                       |
+| 2018 | 69 printings → done: 26 cards, set `PR18`; 3 pending                                        |
 
 | No.      | Japanese name                             | Grade | Clan                 |
 | -------- | ----------------------------------------- | ----- | -------------------- |

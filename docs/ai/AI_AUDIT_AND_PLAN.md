@@ -226,6 +226,17 @@ already stopped, rear-guard attacks below the target's power, and the one-turn l
 for abilities that pay off in later battles. The next step is the same as for the Original Era: a real
 search over a turn (stage 6), and the AI off the UI thread first.
 
+## 4d. Passing up a free legion (2026-12-15)
+
+A recorded game (Phantom Blaster Abyss against Thing Saver, seed 2026, Delayed Legion) showed the Hard
+AI with Seek Mate legal on turns 10 and 12 and never using it. Its lookahead saw a win after every
+command, so all of them scored `terminal` and ending the phase won the tie; the opponent then guarded.
+`pressWhenWinning`: when ending the phase already looks won, the commands that also look won are
+compared by the position right after them (`standing`, no battle played), and the best improvement is
+played. Measured against the same AI without it, library decks, seeds 51000/52000/53000: 39, 39 and 45
+of 70, together **123 of 210 = 58.6%** (95% CI about 52 to 65%), same decision time. Not measured for
+the G Era. `smart-nopress` in `scripts/ai-bench.ts` is the AI without it.
+
 ## 5. Running the benchmark
 
 ```

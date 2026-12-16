@@ -106,7 +106,8 @@ export function circleState(
   const unit = topUnit(s, player, circle);
   const ch = legal.choose;
   if (ch) {
-    const key = isCircleChoice(ch) ? (player === ME ? circle : null) : unit;
+    // `opp:<circle>`: a circle on the opponent's field (Mulepton's choose_opponent_circle)
+    const key = isCircleChoice(ch) ? (player === ME ? circle : `opp:${circle}`) : unit;
     if (key && ch.options.includes(key)) {
       return { mark: 'choice', selected: choiceSel.includes(key) ? 'choice' : null };
     }
@@ -171,7 +172,8 @@ export function clickCircle(
   const unit = topUnit(s, player, circle);
   const ch = legal.choose;
   if (ch) {
-    const key = isCircleChoice(ch) ? (player === ME ? circle : null) : unit;
+    // `opp:<circle>`: a circle on the opponent's field (Mulepton's choose_opponent_circle)
+    const key = isCircleChoice(ch) ? (player === ME ? circle : `opp:${circle}`) : unit;
     if (key && ch.options.includes(key)) return { do: 'toggle_choice', option: key };
     return unit ? { do: 'details', id: unit } : { do: 'nothing' };
   }

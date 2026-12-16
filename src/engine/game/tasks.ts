@@ -1,4 +1,11 @@
-import { callOne, checkTiming, chooseStandby, endFrame, runStep } from '../abilities/runtime';
+import {
+  callOne,
+  checkTiming,
+  chooseStandby,
+  endFrame,
+  runStep,
+  showLooked,
+} from '../abilities/runtime';
 import { limitedStand } from './limitedStand';
 import type { Task } from '../state/tasks';
 import { chooseAttackTargets, effectAttack } from './battle';
@@ -60,6 +67,7 @@ function handle(d: Draft, task: Task): boolean {
     case 'limited_stand':
       return limitedStand(d, task);
     case 'end_frame':
+      if (!showLooked(d, task)) return false;
       endFrame(d, task.frame);
       return true;
     case 'g_assist':

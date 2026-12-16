@@ -102,21 +102,16 @@ export function DemoSummary({
         </div>
       </div>
       <div className="buttons" style={{ display: 'flex', gap: 14 }}>
-        <button
-          className="menu-btn"
-          style={{ width: 240 }}
-          onClick={onRestart}
-          data-testid="demo-again"
-        >
+        <button className="menu-btn" onClick={onRestart} data-testid="demo-again">
           WATCH AGAIN
         </button>
-        <button className="menu-btn" style={{ width: 240 }} onClick={onNewSeed}>
+        <button className="menu-btn" onClick={onNewSeed}>
           NEW SEED
         </button>
-        <button className="menu-btn" style={{ width: 240 }} onClick={onLog}>
+        <button className="menu-btn" onClick={onLog}>
           HISTORY
         </button>
-        <button className="menu-btn" style={{ width: 240 }} onClick={onDecks}>
+        <button className="menu-btn" onClick={onDecks}>
           DECKS
         </button>
       </div>

@@ -47,6 +47,8 @@ const CONTROLLERS: Record<string, ControllerFactory> = {
   random: (_ctx, _deck, seed) => new RandomController(seed),
   basic: (c) => new BasicController(c),
   smart: (c, deck) => new SmartController(c, deck),
+  /** Without the v0.51 change: passes up a free legion when the lookahead already sees a win. */
+  'smart-nopress': (c, deck) => new SmartController(c, deck, { pressWhenWinning: false }),
   /** The Hard AI as released up to v0.29. */
   'smart-v29': (c, deck) => new SmartController(c, deck, SMART_V29),
   /** The Hard AI as of the stage 1 baseline (0.13.0). */

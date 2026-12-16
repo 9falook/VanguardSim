@@ -1,6 +1,6 @@
 /**
- * Delayed Legion (custom rule, off unless chosen at game creation; see CustomRules). A legion made
- * by Seek Mate under this rule lasts until the beginning of that player's next stand phase, when
+ * Delayed Legion (custom rule, off unless chosen at game creation; see CustomRules). A legion
+ * made under this rule (by Seek Mate or another effect; recorded by `legion` in play.ts) lasts until the beginning of that player's next stand phase, when
  * the player puts the Legion Mate into their soul or drop zone. Moving the mate ends the legion
  * (CR 1.36 10.1.24.2, in moveCard); the leader stays and, having been in a legion, cannot use
  * Seek Mate again (CR 1.36 10.2.9.2).

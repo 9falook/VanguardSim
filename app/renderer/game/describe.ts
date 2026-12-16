@@ -23,7 +23,8 @@ const CIRCLE_NAMES: Record<string, string> = {
   front_right: 'front-right RC',
   back_right: 'back-right RC',
 };
-export const circleName = (c: string) => CIRCLE_NAMES[c] ?? c;
+export const circleName = (c: string): string =>
+  c.startsWith('opp:') ? `opponent's ${circleName(c.slice(4))}` : (CIRCLE_NAMES[c] ?? c);
 
 /**
  * `seats`: names for both seats instead of "You" / "Opponent" (a CPU demonstration, v0.28:
@@ -69,7 +70,13 @@ export function describe(
       };
     case 'ATTACK_DECLARED':
       return {
-        text: `${n(e.attacker)} attacks ${n(e.target)}${e.booster ? ` (boosted by ${n(e.booster)})` : ''}`,
+        // a legion attacks as both cards; a multi-target attack names every unit it battles
+        text: `${n(e.attacker)}${e.attackerMate ? ` & ${n(e.attackerMate)}` : ''} attacks ${[
+          e.target,
+          ...(e.extraTargets ?? []),
+        ]
+          .map(n)
+          .join(', ')}${e.booster ? ` (boosted by ${n(e.booster)})` : ''}`,
         tone: tone(e.player),
       };
     case 'GUARDIAN_CALLED':
@@ -93,7 +100,15 @@ export function describe(
       };
     case 'ATTACK_RESOLVED':
       return {
-        text: `${e.attackPower} vs ${e.defensePower} — ${e.hit ? 'HIT' : 'no hit'}`,
+        // enough power and still no hit: a perfect guard or another "cannot be hit" (a power of 0
+        // is a unit that left its circle)
+        text: `${e.attackPower} vs ${e.defensePower} — ${
+          e.hit
+            ? 'HIT'
+            : e.defensePower > 0 && e.attackPower >= e.defensePower
+              ? 'no hit (it cannot be hit)'
+              : 'no hit'
+        }`,
         tone: e.hit ? 'hit' : 'neutral',
       };
     case 'DAMAGE_DEALT':
@@ -103,6 +118,30 @@ export function describe(
         text: `${n(e.source)}: ${e.kind === 'ACT' ? 'activated' : 'ability'}`,
         tone: tone(e.master),
       };
+    // what the ability did, one line each (2026-12-15 play test: "X: ability" alone said nothing)
+    case 'COST_PAID': {
+      // cards put into the deck as a cost have their own line
+      const cards = e.cards.filter(
+        (id) => !([0, 1] as const).some((p) => s.players[p].deck.includes(id)),
+      );
+      return cards.length > 0
+        ? { text: `Cost paid with ${cards.map(n).join(', ')}`, tone: 'neutral' }
+        : null;
+    }
+    case 'MODIFIER_ADDED': {
+      const { target, stat, amount } = e.modifier;
+      if (amount === 0 || !s.cards[target]) return null;
+      return {
+        text: `${n(target)}: ${amount > 0 ? '+' : '−'}${Math.abs(amount)} ${stat}`,
+        tone: tone(s.cards[target].owner),
+      };
+    }
+    case 'UNIT_STOOD':
+      return e.by === undefined ? null : { text: `${n(e.instanceId)} stood`, tone: tone(e.player) };
+    case 'UNIT_RESTED':
+      return e.by === undefined
+        ? null
+        : { text: `${n(e.instanceId)} was rested`, tone: tone(e.player) };
     case 'ABILITY_FIZZLED':
       return { text: `Ability had no effect (${e.reason})`, tone: 'neutral' };
     case 'CARD_MOVED':
@@ -112,11 +151,26 @@ export function describe(
         return { text: `${who(e.to.player)} healed ${n(e.instanceId)}`, tone: 'trigger' };
       if (e.reason === 'draw' && e.to.player === ME)
         return { text: `${seats ? seats[ME] : 'You'} drew ${n(e.instanceId)}`, tone: 'me' };
+      if (e.reason === 'soul_charge')
+        return {
+          text: `${who(e.to.player)} Soul-Charged ${n(e.instanceId)}`,
+          tone: tone(e.to.player),
+        };
+      if (e.to.zone === 'hand' && e.reason === 'effect') {
+        // the opponent's card from their deck stays unnamed (a revealed one has its own line)
+        const hidden = e.to.player !== ME && e.from.zone === 'deck';
+        return {
+          text: `${who(e.to.player)} put ${hidden ? 'a card' : n(e.instanceId)} into ${
+            e.to.player === ME && !seats ? 'your' : 'their'
+          } hand`,
+          tone: tone(e.to.player),
+        };
+      }
       if (e.to.zone === 'deck' && (e.reason === 'effect' || e.reason === 'cost')) {
         // the opponent's cards from a hidden zone (their hand or deck) stay unnamed
         const hidden = e.to.player !== ME && (e.from.zone === 'hand' || e.from.zone === 'deck');
         const card = hidden ? 'a card' : n(e.instanceId);
-        const deck = e.to.player === ME ? 'your deck' : 'their deck';
+        const deck = e.to.player === ME && !seats ? 'your deck' : 'their deck';
         const where = e.position ? `on the ${e.position} of ${deck}` : `into ${deck}`;
         return {
           text: `${who(e.to.player)} put ${card} ${where}`,

@@ -349,7 +349,12 @@ export interface PendingChoice {
     /** A card name to declare (options are card names). */
     | 'name'
     /** Delayed Legion: where the Legion Mate goes (options 'soul', 'drop'). */
-    | 'soul_or_drop';
+    | 'soul_or_drop'
+    /**
+     * Cards the player looked at (`shown`) that no other prompt showed them, before the ability
+     * ends (Circle Magus, owner feedback 2026-11-30). One option, 'ok'.
+     */
+    | 'look';
   /**
    * Card instance IDs, or 'yes'/'no', circle names, standby IDs, or `${instanceId}/${abilityId}`
    * (kind 'ability'), depending on `kind`.
@@ -382,7 +387,7 @@ export interface CustomRules {
    */
   readonly delayedLegion?: boolean;
   /**
-   * 9K grade 3 (the user's house rule C1, Original era only): the vanguard whose printed grade is 3
+   * 9K grade 3 (the user's house rule C1, both Original era formats): the vanguard whose printed grade is 3
    * and printed power exactly 9000 gets this much power while it is on (VC). Eligibility comes from
    * the card's printed values, never from its current power. In legion, the leader only.
    */
@@ -489,6 +494,17 @@ export const vanguardOf = (p: PlayerState): InstanceId | null =>
  */
 export const activeLegion = (p: PlayerState): PlayerState['legion'] =>
   p.hearts.length > 0 ? null : p.legion;
+
+/**
+ * Every attacking unit of an attack, the Legion Leader first: "when a unit that is in legion
+ * attacks … both of them become the attacking unit" (CR 1.36 10.1.24.5, CR 1.48.1 10.25.5). Each
+ * keeps its own identity and abilities. What belongs to the leader alone reads `attacker`: the
+ * drive checks (CR 1.48.1 7.6.1.2.1), the critical and the summed power (10.25.6).
+ */
+export const attackersOf = (b: {
+  readonly attacker: InstanceId;
+  readonly attackerMate?: InstanceId | null | undefined;
+}): InstanceId[] => (b.attackerMate ? [b.attacker, b.attackerMate] : [b.attacker]);
 
 /** CR 10.27.3: is this card a heart (under a strided G unit)? Hearts are not units. */
 export const isHeart = (state: GameState, id: InstanceId): boolean =>

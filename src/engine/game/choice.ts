@@ -1,6 +1,9 @@
 import type { DeckOrder, PendingChoice, PlayerId } from '../state/types';
 import { emit, type Draft } from './context';
 
+/** Frame binding: the cards an ability's prompts have shown its master so far. */
+export const SHOWN = '__shown';
+
 export interface ChoiceSpec {
   readonly player: PlayerId;
   readonly kind: PendingChoice['kind'];
@@ -40,6 +43,15 @@ export function ask(d: Draft, task: { selection?: string[] }, spec: ChoiceSpec):
   // an ability's step: name the card whose ability asks (3.6, several prompts in a row)
   const frameId = (task as { frame?: number }).frame;
   const frame = frameId === undefined ? undefined : s.frames.find((f) => f.id === frameId);
+  // remember what this ability has shown its chooser, so the end of the ability does not show the
+  // same looked-at cards again (`look`, runtime.ts showLooked)
+  if (frame && frame.master === spec.player) {
+    frame.bindings[SHOWN] = [
+      ...(frame.bindings[SHOWN] ?? []),
+      ...spec.options,
+      ...(spec.shown ?? []),
+    ];
+  }
   s.pendingChoice = {
     id,
     ...spec,

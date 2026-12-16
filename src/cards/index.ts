@@ -105,6 +105,10 @@ import pr11Data from '../../data/cards/PR11.json';
 import pr12Data from '../../data/cards/PR12.json';
 import pr13Data from '../../data/cards/PR13.json';
 import pr14Data from '../../data/cards/PR14.json';
+import pr15Data from '../../data/cards/PR15.json';
+import pr16Data from '../../data/cards/PR16.json';
+import pr17Data from '../../data/cards/PR17.json';
+import pr18Data from '../../data/cards/PR18.json';
 import vz01Data from '../../data/cards/VZ01.json';
 import { BT01 } from './BT01';
 import { BT02 } from './BT02';
@@ -204,6 +208,10 @@ import { PR11 } from './PR11';
 import { PR12 } from './PR12';
 import { PR13 } from './PR13';
 import { PR14 } from './PR14';
+import { PR15 } from './PR15';
+import { PR16 } from './PR16';
+import { PR17 } from './PR17';
+import { PR18 } from './PR18';
 import { VZ01 } from './VZ01';
 import { registryFor, type SetAbilities } from './load';
 import type { SetFile } from './record';
@@ -264,6 +272,10 @@ export const SETS: readonly { readonly file: SetFile; readonly abilities: SetAbi
   { file: pr12Data as SetFile, abilities: PR12 },
   { file: pr13Data as SetFile, abilities: PR13 },
   { file: pr14Data as SetFile, abilities: PR14 },
+  { file: pr15Data as SetFile, abilities: PR15 },
+  { file: pr16Data as SetFile, abilities: PR16 },
+  { file: pr17Data as SetFile, abilities: PR17 },
+  { file: pr18Data as SetFile, abilities: PR18 },
   { file: vz01Data as SetFile, abilities: VZ01 },
   { file: gbt01Data as SetFile, abilities: G_BT01 },
   { file: gbt02Data as SetFile, abilities: G_BT02 },

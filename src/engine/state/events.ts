@@ -110,6 +110,10 @@ export type GameEvent =
       readonly attacker: InstanceId;
       readonly target: InstanceId;
       readonly booster: InstanceId | null;
+      /** the Legion Mate attacking with a legion leader (CR 10.1.24) */
+      readonly attackerMate?: InstanceId | null;
+      /** the other units the same attack battles (front row, all units, ...) */
+      readonly extraTargets?: readonly InstanceId[];
     }
   | { readonly type: 'GUARDIAN_CALLED'; readonly player: PlayerId; readonly instanceId: InstanceId }
   | { readonly type: 'INTERCEPTED'; readonly player: PlayerId; readonly instanceId: InstanceId }
@@ -162,6 +166,8 @@ export type GameEvent =
   | {
       /** CR 7.6.1.9: "when attack hits" abilities trigger now. */
       readonly type: 'ATTACK_HIT';
+      /** the Legion Mate attacking with a legion leader (CR 10.1.24.5) */
+      readonly attackerMate?: InstanceId | null;
       readonly attacker: InstanceId;
       readonly target: InstanceId;
       readonly targetWasVanguard: boolean;

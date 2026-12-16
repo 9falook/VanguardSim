@@ -121,6 +121,20 @@ function roleHolder(state: GameState, role: BattleRole): InstanceId | null {
   }
 }
 
+/**
+ * Every unit holding a role. A legion attacks as both units (CR 10.1.24.5) and its booster boosts
+ * either of them (CR 1.48.1 7.4.1.10), so the mate is an attacking and a boosted unit too.
+ * `roleHolder` stays the one unit an effect on "the attacking unit" applies to (the leader).
+ */
+function roleHolders(state: GameState, role: BattleRole): InstanceId[] {
+  const one = roleHolder(state, role);
+  const mate = state.battle?.attackerMate ?? null;
+  const ids = one === null ? [] : [one];
+  if (role !== 'attacker' && role !== 'boosted') return ids;
+  if (role === 'boosted' && one === null) return ids;
+  return mate !== null && isOnCircle(state, mate, 'vanguard') ? [...ids, mate] : ids;
+}
+
 /** A card with two races is printed "Gear Beast/Zodiac Time Beast": it has each of them. */
 export const hasRace = (
   race: string | null | undefined,
@@ -189,6 +203,7 @@ const CHARACTERISTIC_FILTERS: readonly (keyof CardFilter)[] = [
   'sameGradeAsVanguard',
   'canLegionWithVanguard',
   'vanguardCanLegionWith',
+  'canLegionWithHeart',
 ];
 const hasCharacteristicFilter = (f: CardFilter): boolean =>
   CHARACTERISTIC_FILTERS.some((k) => f[k] !== undefined);
@@ -394,6 +409,15 @@ export function matches(ec: EvalContext, id: InstanceId, filter: CardFilter = {}
     const mates = vc === null ? [] : seekMateNames(state, ctx, vc);
     if (!names.some((n) => mates.includes(n))) return false;
   }
+  if (filter.canLegionWithHeart) {
+    const mine = seekMateNames(state, ctx, id);
+    const able = state.players[ec.master].hearts.some(
+      (h) =>
+        names.some((n) => seekMateNames(state, ctx, h).includes(n)) ||
+        namesOf(state, ctx, h).some((n) => mine.includes(n)),
+    );
+    if (!able) return false;
+  }
   if (filter.name !== undefined && !hasName(filter.name)) return false;
   if (filter.nameIn !== undefined && !filter.nameIn.some(hasName)) return false;
   if (filter.notName !== undefined && hasName(filter.notName)) return false;
@@ -453,7 +477,7 @@ export function matches(ec: EvalContext, id: InstanceId, filter: CardFilter = {}
   }
   if (
     filter.attacking !== undefined &&
-    (roleHolder(state, 'attacker') === id) !== filter.attacking
+    roleHolders(state, 'attacker').includes(id) !== filter.attacking
   ) {
     return false;
   }
@@ -550,6 +574,10 @@ export function evaluate(ec: EvalContext, condition: Condition): boolean {
     case 'count':
       return inRange(select(ec, condition.of).length, condition.range);
     case 'is': {
+      // "if the attacking / boosted unit is …": true if either unit of a legion is
+      const role = condition.of.sel === 'role' ? condition.of.role : null;
+      if (role === 'attacker' || role === 'boosted')
+        return roleHolders(ec.state, role).some((id) => matches(ec, id, condition.filter));
       const ids = select(ec, condition.of);
       return ids.length > 0 && ids.every((id) => matches(ec, id, condition.filter));
     }

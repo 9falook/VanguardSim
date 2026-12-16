@@ -402,8 +402,8 @@ export const G_CHB02: SetAbilities = {
       text: text('G-CHB02-010', 1),
     }),
   ],
-  // Hyper Metalborg, Guilt Digger: the Legion Mate is searched as a card that can Legion with
-  // your vanguard (UNRESOLVED_RULINGS "G-CHB02 notes")
+  // Hyper Metalborg, Guilt Digger: the Legion is between the heart card and the searched card,
+  // both hearts under this G unit (CR 1.48.1 10.25.18)
   'G-CHB02-014': [
     ab.act({
       id: '1',
@@ -416,8 +416,8 @@ export const G_CHB02: SetAbilities = {
           [ab.power(ab.self(), 20000), ab.critical(ab.self(), 1)],
           [
             ab.if_(heart('Metalborg'), [
-              ab.search('lm', { canLegionWithVanguard: true }),
-              ab.legion(bound('lm')),
+              ab.search('lm', { canLegionWithHeart: true }),
+              ab.legionWithHeart(bound('lm')),
               ab.shuffle(),
               ab.draw(1),
             ]),

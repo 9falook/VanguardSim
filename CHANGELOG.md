@@ -1,5 +1,97 @@
 # Changelog
 
+## Unreleased
+
+## 0.51.0-alpha — 2026-12-15
+
+- **Hard CPU: no longer passes up a free Legion.** When its lookahead saw a win whatever it did,
+  every option scored the same and it went straight to battle, although the opponent could still
+  guard. It now plays what improves its position first.
+- **Battle log says what abilities do:** power and critical gained, what a cost was paid with, cards
+  put into the hand, Soul Charge, units stood or rested by an effect. An attack with enough power
+  that still misses says "it cannot be hit" (a perfect guard). A CPU demonstration no longer says
+  "your deck".
+- **Screens, from a recorded play test:** the attack and defence plates sit on the centre line
+  instead of over your vanguard, with larger text; the result screen is darker, so it reads over a
+  full board, and shows all its key moments; Back and Start stay in view in Game Setup and the CPU
+  demonstration's setup; "is thinking" has a solid background.
+- **Fix: a Legion Mate's own attack abilities work.** A legion attacks as both cards (CR 10.1.24.5),
+  but only the Legion Leader counted as the attacker, so the mate's "when this unit attacks", "when
+  this unit's attack hits" and "the battle that this unit attacked" never triggered. Fixed in the
+  shared engine: Dragonic Overlord the End stands again, Maiden of Trailing Rose calls, and Top
+  Idol, Riviere, CEO Amaterasu and Thundering Ripple, Genovious work in Legion. Boosters and other
+  cards that look for a name, clan or grade see both cards; abilities given to the mate work; a mate
+  that cannot deal damage or cannot attack a unit binds the legion. Drive checks and critical stay
+  the leader's. Audit of every possible mate: docs/design/LEGION_MATE_AUDIT.md.
+- **Fix: Delayed Legion and a second Legion (Seeker, Thing Saver Dragon).** The new Legion Mate is
+  now put into the soul or drop zone at your next turn too. The rule only covered legions made by
+  Seek Mate; it now covers every legion.
+- **Fix: Hyper Metalborg, Guilt Digger** really legions its heart card: the search finds a card that
+  can Legion with the heart, and the two are a legion when the G unit leaves.
+- **Fix: Star-vader, Mulepton (PR15-0372).** You now choose which of your opponent's open (RC) gets
+  the locked card, as the card says; your opponent still chooses the card from their hand. New
+  engine step `choose_opponent_circle` (circles on the opponent's field are offered as
+  `opp:<circle>` and glow on their side of the table) and `call` with `circleFrom`. Regression test
+  in tests/cards/PR15.test.ts.
+
+## 0.50.0-alpha — 2026-12-11
+
+- **Fix: Dragonic Kaiser Crimson + Vermillion attacked only one unit.** Vermillion's "battles every
+  unit in your opponent's front row" belongs to the Legion Mate; a legion attacks as one unit, so
+  the mate's attack shapes now apply to the legion's attack. The battle log names both legion cards
+  and every unit the attack battles.
+- **Fix: Heat Elemental, Juge** works when a legion whose Legion Mate is grade 2 attacks.
+- **Earth Elemental, Dogetts with Delayed Legion:** while Dogetts is on (RC) its printed cost
+  replaces the Legion cost; the two costs no longer add up. Delayed Legion's handling of the mate
+  stays.
+- **Deletors:** the G-CMB01 printings of Iggy, Jail, Guim and Nie use the official English names
+  of their BT16 originals, so the four-copy limit counts both printings together.
+- **Card pool sort:** set order or name A–Z in the Deck Builder and Card Database.
+- **House rule Negromarl:** the bonus applies on (VC) only.
+- **Legion layout (owner's screenshots):** the Legion Leader on the left and the Legion Mate on its
+  right on the vanguard circle, each with its own power plate; the leader's plate is never covered.
+  Mirrored on the opponent's side.
+- **Motion:** with Reduced motion on, three looping animations (ability goal text, CPU thinking
+  dots, attacked-unit ring) no longer flicker; battle buttons press in; dialogs and the draw sheen
+  follow Reduced motion; dropdowns open from their button.
+
+## 0.49.0-alpha — 2026-11-30
+
+- **Fix: "Something went wrong on screen — Unknown card ID HIDDEN" after Dark Queen of
+  Nightmareland** (and Rainbow Magician, BT03-061: same ability). The engine was right; the attack
+  preview kept adding the booster's power after she Soul-Charged and returned herself to the deck
+  mid-battle, where your view sees her as a hidden card. A booster now counts only while it is on
+  its circle (CR 7.3.1.7), for any booster that leaves the field during the battle.
+- **Fix: Circle Magus shows you the top card.** "Look at the top card … put it on top" only
+  remembered the card. Any ability that ends with looked-at cards still hidden on top of your deck,
+  not shown by one of its prompts, now shows them to you (an OK prompt; the opponent never sees
+  them). Revelation cards that already ask about the card are not shown it twice.
+- **Fix: no more card sticking out under the deck** after a bottom-of-deck effect (Murakumo, Dark
+  Irregulars, any clan). The known bottom card is a BOTTOM tag inside the pile (hover for its name
+  on Windows) instead of a tilted picture below it. Deck order and count were always right.
+- **Fix: 9K Grade 3 works in Original Era — Expanded.** The setup offered it there but the game
+  only applied it in Original Era, and the in-game Custom Rules panel showed it as off. Same limits
+  in both: printed grade 3 and printed power exactly 9000, on (VC), +1000 or +2000.
+- **Card-name search** in "Declare a card name" (Oracle Think Tank) and in any card list of 8 or
+  more (deck searches): type part of a name, any case, words in any order. It filters only the
+  cards the effect allows.
+- **OG Expanded card pool, OU list v1.2** (owner workbook "OG_Expanded_Era_Consolidated_Card_Pool"):
+  every card marked Yes / Auto Included that is in the game is now legal in Original Era —
+  Expanded (308 approved, up from 42). The cards marked No were reviewed one by one under the
+  corrected guidance (Counter Charge 2 is not an automatic exclusion): recommendations are stored as
+  "proposed" or "rejected" notes and none became legal without the owner's approval. Review files:
+  docs/ou/.
+- **G era PR cards 2015–2018** (sets PR15–PR18, shown as the G-PR collection): 172 new cards from
+  the official yearly PR lists, scripted and tested; the Japanese-only ones have unofficial English
+  (the owner's workbook names where it had them). 20 cards whose abilities the engine cannot do
+  exactly yet are imported but in no format (PR-PENDING) instead of playing with abilities missing.
+- **OU list v1.3:** the workbook's Yes cards among them are approved for Original Era — Expanded
+  (377 approved), plus Claude's Include picks on the owner's go-ahead: Energy Flame, Aethonic,
+  Paccgal, Training Therapist and Magical Yell, Nina.
+- Engine: a `removed_for_g_assist` trigger (Light Elemental, Sunny); `retired` triggers can require
+  your card's effect or cost (`byYou`) and a cause card (`causeFilter`); a shuffle forgets the cards
+  an ability looked at (no "look" prompt after it).
+
 ## 0.48.0-alpha — 2026-11-25
 
 - **Fix: the Hard CPU's perfect guards always stop the attack.** It decided "Pay the cost (Discard

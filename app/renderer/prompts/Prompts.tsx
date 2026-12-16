@@ -11,6 +11,7 @@ import { circleName } from '../game/describe';
 import { choiceReady, type Choose, type Legal } from '../game/interaction';
 import { CardView } from '../ui/CardView';
 import { Icon } from '../ui/svg';
+import { NameDeclarePrompt, useCardSearch } from './CardSearch';
 import { DockedPrompt } from './DockedPrompt';
 
 const onBoard = (s: GameState, id: string) =>
@@ -174,11 +175,14 @@ export function ChoicePrompt({
         </DockedPrompt>
       );
     case 'name':
+      // Oracle Think Tank declarations: a search box over the names (owner feedback 2026-11-30)
       return (
-        <div className="prompt" data-testid="choice">
-          <h3>{choose.prompt}</h3>
-          <div className="name-list">{buttons(choose.options.map((o) => [o, o]))}</div>
-        </div>
+        <NameDeclarePrompt
+          key={choose.choiceId}
+          prompt={choose.prompt}
+          options={choose.options}
+          onSubmit={onSubmit}
+        />
       );
     case 'top_or_bottom':
       return (
@@ -195,6 +199,25 @@ export function ChoicePrompt({
             </button>
           ))}
           {buttons(choose.options.map((o) => [o, o === 'top' ? 'Top of deck' : 'Bottom of deck']))}
+        </DockedPrompt>
+      );
+    case 'look':
+      // Circle Magus and other "look at the top card" effects with no question (2026-11-30)
+      return (
+        <DockedPrompt>
+          <h3>{choose.prompt}</h3>
+          {view.pendingChoice?.shown?.map((id) => (
+            <button
+              key={id}
+              className="looked-card"
+              onClick={() => onDetails?.(id)}
+              data-testid="looked-card"
+              aria-label="Look at this card"
+            >
+              <CardView definitionId={view.cards[id]!.definitionId} width={150} height={218} />
+            </button>
+          ))}
+          {buttons([['ok', 'OK']])}
         </DockedPrompt>
       );
     case 'soul_or_drop':
@@ -315,27 +338,13 @@ export function ChoicePrompt({
             {!single && ` · selected ${picked.length}`}
           </div>
           {offBoard.length > 0 && (
-            <div className="pick-grid">
-              {offBoard.map((id) => {
-                const d = defOf(view, id);
-                return (
-                  <div
-                    key={id}
-                    className={`pick ${picked.includes(id) ? 'selected' : ''}`}
-                    onClick={() => onToggle(id)}
-                    data-nav
-                    data-iid={id}
-                  >
-                    <CardView
-                      definitionId={d ? view.cards[id]!.definitionId : null}
-                      width={112}
-                      height={163}
-                    />
-                    <div className="cap">{d?.name ?? 'Face-down card'}</div>
-                  </div>
-                );
-              })}
-            </div>
+            <PickGrid
+              key={choose.choiceId}
+              view={view}
+              ids={offBoard}
+              picked={picked}
+              onToggle={onToggle}
+            />
           )}
           {!single && (
             <div className="buttons">
@@ -359,6 +368,56 @@ export function ChoicePrompt({
       );
     }
   }
+}
+
+/**
+ * Cards to pick that are not on the field or in the hand (a deck search, the drop zone, the soul).
+ * Long lists get a name search (owner feedback 2026-11-30); a picked card stays picked while the
+ * search hides it.
+ */
+function PickGrid({
+  view,
+  ids,
+  picked,
+  onToggle,
+}: {
+  view: GameState;
+  ids: readonly string[];
+  picked: readonly string[];
+  onToggle: (option: string) => void;
+}) {
+  const { shown, field } = useCardSearch(ids, (id) => defOf(view, id)?.name ?? '');
+  return (
+    <>
+      {field}
+      <div className="pick-grid">
+        {shown.map((id) => {
+          const d = defOf(view, id);
+          return (
+            <div
+              key={id}
+              className={`pick ${picked.includes(id) ? 'selected' : ''}`}
+              onClick={() => onToggle(id)}
+              data-nav
+              data-iid={id}
+            >
+              <CardView
+                definitionId={d ? view.cards[id]!.definitionId : null}
+                width={112}
+                height={163}
+              />
+              <div className="cap">{d?.name ?? 'Face-down card'}</div>
+            </div>
+          );
+        })}
+        {shown.length === 0 && (
+          <div className="hint" data-testid="card-search-none">
+            No card name matches
+          </div>
+        )}
+      </div>
+    </>
+  );
 }
 
 export function MulliganPrompt({ count, onSubmit }: { count: number; onSubmit: () => void }) {

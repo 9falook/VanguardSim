@@ -168,7 +168,8 @@ export type TaskBody =
       readonly timeLeap?: true;
       selection?: string[];
     }
-  | { readonly kind: 'end_frame'; readonly frame: number }
+  /** End of an ability's resolution; it may first show the master cards they looked at (`look`). */
+  | { readonly kind: 'end_frame'; readonly frame: number; selection?: string[] }
   /** Chronovisor Heritage (G-BT14): [Stride] this card on (VC) at the beginning of the main phase. */
   | { readonly kind: 'extra_turn_stride'; readonly card: InstanceId };
 
@@ -194,6 +195,7 @@ const CHOICE_TASKS: ReadonlySet<Task['kind']> = new Set([
   'og_assist',
   'og_assist_take',
   'og_assist_pay',
+  'end_frame',
 ]);
 
 export const isChoiceTask = (task: Task): task is ChoiceTask => CHOICE_TASKS.has(task.kind);

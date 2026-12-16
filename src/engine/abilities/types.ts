@@ -142,6 +142,8 @@ export interface CardFilter {
   readonly canLegionWithVanguard?: boolean;
   /** "a unit … that can [Legion] with your vanguard": your vanguard's Seek Mate names it. */
   readonly vanguardCanLegionWith?: boolean;
+  /** "a card that can Legion with that [heart] card": either one's Seek Mate names the other. */
+  readonly canLegionWithHeart?: boolean;
   /** Is a G unit (G era): "if you have a G unit on your (VC)". */
   readonly gUnit?: boolean;
   /** Is a G guardian ("a face down G guardian from your G zone", G-FC04). */
@@ -439,6 +441,8 @@ export type Step =
        * opponent's rear-guards you chose, EB11 witches). With `separate`, one card per circle.
        */
       readonly circlesOf?: string;
+      /** "puts it on that (RC)": only to the circle bound by `choose_opponent_circle` as this name. */
+      readonly circleFrom?: string;
       /** "call it to a front row (RC)" (G-BT06 Hoop Master). */
       readonly frontRow?: boolean;
       /** "call it to a (RC) this unit is not on" (G-BT06 Mighty Rogue, Nightstorm). */
@@ -467,6 +471,12 @@ export type Step =
   | { readonly op: 'redirect_attack'; readonly target: Selector }
   /** "Choose one of your (RC), and put the top card of your deck into that (RC) face down as a locked card." */
   | { readonly op: 'place_top_locked' }
+  /**
+   * "choose up to one of your opponent's open (RC)": the master picks a circle on the opponent's
+   * field; it is bound as `as` (a circle name, not a card) for a later `call` with `circleFrom`
+   * (PR15 Star-vader, Mulepton).
+   */
+  | { readonly op: 'choose_opponent_circle'; readonly as: string; readonly open?: boolean }
   /** Choose up to `count` cards one at a time whose grades add up to at most `maxGradeSum`. */
   | {
       readonly op: 'choose_grade_sum';
@@ -755,10 +765,14 @@ export type Step =
   /**
    * CR 10.1.24: put the target next to the source vanguard and enter the legion state.
    * `withVanguard`: next to the master's current vanguard instead ("ride it …, and [Legion]").
+   * `withHeart`: with the master's only heart card, as another heart card (CR 1.48.1 10.25.18).
    */
-  | { readonly op: 'legion'; readonly target: Selector; readonly withVanguard?: boolean }
-  /** Delayed Legion: if the source now leads a legion, its mate leaves at the next stand phase. */
-  | { readonly op: 'delay_legion_end' };
+  | {
+      readonly op: 'legion';
+      readonly target: Selector;
+      readonly withVanguard?: boolean;
+      readonly withHeart?: boolean;
+    };
 
 /** Costs (CR 3.1.1.5, 8.5.2.3, 10.1.15–10.1.16). */
 export type Cost =
@@ -891,7 +905,14 @@ export type TriggerCondition =
       readonly vanguard?: CardFilter;
     }
   /** CR 10.1.3: moved from the field to the drop zone. */
-  | { readonly on: 'retired'; readonly who: Subject }
+  /** `byYou`: "retired … for the effect or cost of your card" (PR/0512 Ferdiad). */
+  /** `causeFilter`: "… of your unit with X in its card name" (PR/0578 Charging Pachycephalo). */
+  | {
+      readonly on: 'retired';
+      readonly who: Subject;
+      readonly byYou?: boolean;
+      readonly causeFilter?: CardFilter;
+    }
   /** "At the beginning of …" (whose = whose turn it must be). */
   | {
       readonly on: 'step_start';
@@ -1017,6 +1038,8 @@ export type TriggerCondition =
   | { readonly on: 'becomes_blazing' }
   /** "When this card is put into the drop zone from your hand for the cost of [Stride]" (G-BT06). */
   | { readonly on: 'stride_discarded'; readonly who: Subject }
+  /** "When this card is removed from your hand for G assist" (PR/0335 Light Elemental, Sunny). */
+  | { readonly on: 'removed_for_g_assist'; readonly who: Subject }
   /** "When this card is discarded for the cost of calling a [G Guardian]" (G-BT13 heal triggers). */
   /** `called`: "for the cost of calling "<name>" from the G zone" (G-FC04): the G guardian's name. */
   | { readonly on: 'g_guardian_discarded'; readonly who: Subject; readonly called?: string }

@@ -43,6 +43,8 @@ export interface MoveOptions {
   readonly byTimeLeap?: true;
   /** …and the card whose ability it was. */
   readonly cause?: InstanceId;
+  /** Onto (VC) as another heart card, below the strided G unit (CR 1.48.1 10.25.18). */
+  readonly asHeart?: true;
 }
 
 /** The only way a card changes location. Emits CARD_MOVED. */
@@ -90,7 +92,10 @@ export function moveCard(
   const source = pileOf(s, from);
   source.splice(source.indexOf(id), 1);
   const target = pileOf(s, to);
-  if (to.zone === 'deck' && options.position !== 'bottom') target.unshift(id);
+  if (options.asHeart && to.zone === 'circle' && to.circle === 'vanguard') {
+    target.splice(-1, 0, id); // the G unit stays the circle's top card
+    s.players[to.player].hearts = [...s.players[to.player].hearts, id];
+  } else if (to.zone === 'deck' && options.position !== 'bottom') target.unshift(id);
   else target.push(id);
 
   card.faceUp = options.faceUp ?? to.zone !== 'deck';

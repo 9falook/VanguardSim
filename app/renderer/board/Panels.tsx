@@ -28,7 +28,8 @@ interface PileProps {
   readonly known?: DeckEnds;
 }
 
-const nameOf = (definitionId: string) => ctx.registry.get(definitionId).name;
+const nameOf = (definitionId: string) =>
+  ctx.registry.has(definitionId) ? ctx.registry.get(definitionId).name : 'a card';
 
 /** A compact zone tile: label, top card preview and count. */
 export function Pile({
@@ -59,9 +60,12 @@ export function Pile({
       <div className="panel-title">{title}</div>
       <div className={`panel-body ${big ? 'big' : ''}`}>
         {known?.bottom && (
-          <div className="deck-known bottom" title={`Bottom of the deck: ${nameOf(known.bottom)}`}>
-            <CardView definitionId={known.bottom} width={w} height={h} className="mini" />
-            <span className="deck-known-tag">BOTTOM</span>
+          // a tag inside the pile, not a picture below it: the tilted card stuck out of the deck
+          // (owner feedback 2026-11-30, Murakumo and Dark Irregulars bottom-of-deck effects)
+          <div className="deck-known bottom" data-testid="deck-known-bottom">
+            <span className="deck-known-tag" title={`Bottom of the deck: ${nameOf(known.bottom)}`}>
+              BOTTOM
+            </span>
           </div>
         )}
         {known?.top ? (
